@@ -27,3 +27,9 @@
   .greek-hint { text-decoration: none; }
   .greek-translation { display: none; }
 }
+
+/* Short optional Greek grammar explanations. */
+.grammar-hint { display:inline-block; vertical-align:middle; margin-inline-start:.3em; padding:.12em .42em; border:1px solid #687d92; border-radius:5px; font:600 .7rem/1.4 system-ui,sans-serif; color:#0a223a; background:#edf2f7; text-decoration:none; cursor:pointer; }
+.grammar-hint:hover,.grammar-hint[aria-expanded="true"] { color:#fff; background:#0a223a; }
+.greek-translation { overflow-wrap:anywhere; max-width:min(28rem,calc(100vw - 16px)); font-size:.95rem; line-height:1.55; }
+@media print { .grammar-hint { display:none; } }
