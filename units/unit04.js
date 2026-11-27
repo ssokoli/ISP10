@@ -1948,20 +1948,41 @@ window.ISP10_UNITS[4] = {
       ]
     },
     "sustantivas": {
-      "blocks": "<section class=\"lesson-block\"><h2>Elegir el modo verbal</h2><div class=\"past-cards\"><div class=\"example\" style=\"border-top:4px solid #36836c\"><h3>Indicativo</h3><p>Información presentada como cierta, conocida o sostenida por alguien.</p><p>Creo que <strong>funciona</strong>.<br>Sé que <strong>funciona</strong>.<br>Dice que <strong>funciona</strong>.</p></div><div class=\"example\" style=\"border-top:4px solid #527ba3\"><h3>Subjuntivo</h3><p>Deseos, influencia, sentimientos, dudas y valoraciones.</p><p>Espero que <strong>funcione</strong>.<br>Dudo que <strong>funcione</strong>.<br>Me alegra que <strong>funcione</strong>.</p></div></div><p>El subjuntivo no implica necesariamente irrealidad: «Me alegra que estés aquí» expresa una reacción ante un hecho.</p><div style=\"overflow-x:auto\"><table><thead><tr><th>Función</th><th>Expresiones</th><th>Ejemplo</th></tr></thead><tbody><tr><td>Pensamiento</td><td>Creer, pensar, considerar</td><td>Creo que tienes razón.</td></tr><tr><td>Comunicación</td><td>Afirmar, informar, explicar</td><td>Afirma que tiene razón.</td></tr><tr><td>Percepción</td><td>Ver, notar, observar</td><td>Noto que estás mejor.</td></tr><tr><td>Conocimiento</td><td>Saber, comprobar</td><td>Sé que estás mejor.</td></tr><tr><td>Certeza</td><td>Es evidente, está claro</td><td>Está claro que funciona.</td></tr><tr><td>Voluntad</td><td>Querer, desear, esperar</td><td>Quiero que vengas.</td></tr><tr><td>Influencia</td><td>Pedir, exigir, permitir</td><td>Te pido que vengas.</td></tr><tr><td>Sentimiento</td><td>Alegrarse, lamentar, temer</td><td>Me alegra que vengas.</td></tr><tr><td>Duda</td><td>Dudar, no estar seguro</td><td>Dudo que venga.</td></tr><tr><td>Valoración</td><td>Es importante, es una pena</td><td>Es importante que vengas.</td></tr><tr><td>Posibilidad</td><td>Es posible, es probable</td><td>Es posible que venga.</td></tr></tbody></table></div></section><section class=\"lesson-block\"><h2>Negación</h2><div style=\"overflow-x:auto\"><table><thead><tr><th>Indicativo</th><th>Subjuntivo</th></tr></thead><tbody><tr><td>Creo que funciona.</td><td>No creo que funcione.</td></tr><tr><td>Pienso que es necesario.</td><td>No pienso que sea necesario.</td></tr><tr><td>Está claro que hay una solución.</td><td>No está claro que haya una solución.</td></tr><tr><td>Es cierto que tiene razón.</td><td>No es cierto que tenga razón.</td></tr></tbody></table></div><p>La negación no determina por sí sola el modo: «No quiero que vengas» conserva el subjuntivo; «No sabía que estabas aquí» presenta tu presencia como un hecho; «No dudo de que tienes razón» admite indicativo porque expresa confianza.</p><h2>Un mismo verbo, distintos significados</h2><div style=\"overflow-x:auto\"><table><thead><tr><th>Información: indicativo</th><th>Influencia: subjuntivo</th></tr></thead><tbody><tr><td>Me dice que descansa.</td><td>Me dice que descanse.</td></tr><tr><td>Me escribe que viene mañana.</td><td>Me escribe que venga mañana.</td></tr><tr><td>Insiste en que tiene razón.</td><td>Insiste en que vayamos juntos.</td></tr><tr><td>Admite que ha cometido un error.</td><td>Admite que utilicemos su despacho.</td></tr></tbody></table></div></section><section class=\"lesson-block\"><h2>Infinitivo o subjuntivo</h2><div class=\"past-cards\"><div class=\"example\"><h3>Un mismo sujeto</h3><p>Yo quiero → <strong>participar</strong> (yo).</p></div><div class=\"example\"><h3>Sujetos diferentes</h3><p>Yo quiero → que tú <strong>participes</strong>.</p></div></div><div style=\"overflow-x:auto\"><table><thead><tr><th>Infinitivo</th><th>Que + subjuntivo</th></tr></thead><tbody><tr><td>Espero aprobar.</td><td>Espero que apruebes.</td></tr><tr><td>Prefiero salir temprano.</td><td>Prefiero que salgas temprano.</td></tr><tr><td>Me alegro de estar aquí.</td><td>Me alegro de que estés aquí.</td></tr><tr><td>Lamento llegar tarde.</td><td>Lamento que llegues tarde.</td></tr></tbody></table></div><p>Con ciertos verbos de influencia, el infinitivo puede referirse al destinatario: «Te permito salir», «Te aconsejo descansar».</p><h2>Contraste con el griego</h2><div style=\"overflow-x:auto\"><table><thead><tr><th>Griego</th><th>Español</th></tr></thead><tbody><tr><td>Νομίζω ότι έχεις δίκιο.</td><td>Creo que tienes razón.</td></tr><tr><td>Δεν νομίζω ότι έχεις δίκιο.</td><td>No creo que tengas razón.</td></tr><tr><td>Θέλω να φύγω.</td><td>Quiero irme.</td></tr><tr><td>Θέλω να φύγεις.</td><td>Quiero que te vayas.</td></tr><tr><td>Χαίρομαι που είσαι εδώ.</td><td>Me alegra que estés aquí.</td></tr><tr><td>Είναι σημαντικό να συμμετέχεις.</td><td>Es importante que participes.</td></tr><tr><td>Αμφιβάλλω αν θα έρθει.</td><td>Dudo que venga.</td></tr><tr><td>Μου λέει να περιμένω.</td><td>Me dice que espere.</td></tr></tbody></table></div><p>No hay una correspondencia automática entre ότι, που, να y los modos españoles.</p></section>",
+      "blocks": "<section class=\"lesson-block\"><h2>Las subordinadas sustantivas</h2><p>Una subordinada sustantiva desempeña una función propia de un sustantivo. «Necesito ayuda» → «Necesito que me ayudes».</p><div style=\"overflow-x:auto\"><table><thead><tr><th>Función</th><th>Ejemplo</th></tr></thead><tbody><tr><td>Sujeto</td><td>Me preocupa que falten plazas.</td></tr><tr><td>Complemento directo</td><td>Deseo que vengas.</td></tr><tr><td>Complemento de régimen</td><td>Confío en que todo salga bien.</td></tr></tbody></table></div><div class=\"past-cards\"><div class=\"example\" style=\"border-top:4px solid #36836c\"><h3>Indicativo</h3><p>Información, conocimiento, percepción, opinión o certeza.</p><p>El monitor confirma que la sala <strong>está</strong> abierta.</p></div><div class=\"example\" style=\"border-top:4px solid #527ba3\"><h3>Subjuntivo</h3><p>Voluntad, influencia, sentimiento, valoración, duda o posibilidad.</p><p>El monitor pide que la sala <strong>esté</strong> abierta.</p></div></div><p>Recuerda: «Creo que funciona» / «No creo que funcione». La negación no cambia siempre el modo: «No sabía que estabas aquí» presenta tu presencia como un hecho.</p></section><section class=\"lesson-block\"><h2>Voluntad e influencia</h2><div style=\"overflow-x:auto\"><table><thead><tr><th>Función</th><th>Verbos</th><th>Ejemplo</th></tr></thead><tbody><tr><td>Deseo o preferencia</td><td>querer, desear, preferir, esperar</td><td>Prefiero que vengas temprano.</td></tr><tr><td>Petición u orden</td><td>pedir, rogar, exigir, ordenar</td><td>Exigen que presentemos la documentación.</td></tr><tr><td>Permiso o prohibición</td><td>permitir, autorizar, prohibir</td><td>No permiten que entremos con comida.</td></tr><tr><td>Consejo o propuesta</td><td>aconsejar, recomendar, proponer</td><td>Propongo que cambiemos de horario.</td></tr><tr><td>Prevención</td><td>evitar, impedir</td><td>El cierre impide que utilicemos la sala.</td></tr><tr><td>Resultado conseguido</td><td>conseguir, lograr</td><td>Han conseguido que el centro amplíe el horario.</td></tr></tbody></table></div><p>El subjuntivo aparece tanto si la acción se realiza como si no: «Consiguieron que abriera» expresa un resultado logrado; «Pidieron que abriera» no confirma el resultado.</p></section><section class=\"lesson-block\"><h2>Sentimientos y valoraciones</h2><div class=\"past-cards\"><div class=\"example\"><h3>Información</h3><p>Sé que has conseguido una plaza.</p></div><div class=\"example\"><h3>Reacción al hecho</h3><p>Me alegra que hayas conseguido una plaza.</p></div></div><div style=\"overflow-x:auto\"><table><thead><tr><th>Función</th><th>Ejemplo</th></tr></thead><tbody><tr><td>Alegría</td><td>Me alegra que participes.</td></tr><tr><td>Preocupación</td><td>Me preocupa que no haya plazas.</td></tr><tr><td>Lamento</td><td>Lamento que no puedas venir.</td></tr><tr><td>Sorpresa</td><td>Me sorprende que siga cerrado.</td></tr><tr><td>Valoración</td><td>Es injusto que no todos tengan acceso.</td></tr><tr><td>Necesidad</td><td>Hace falta que alguien coordine el grupo.</td></tr><tr><td>Posibilidad</td><td>Es posible que cambie el horario.</td></tr></tbody></table></div><p>El subjuntivo no equivale a irrealidad: la información puede ser un hecho conocido que el hablante valora.</p></section><section class=\"lesson-block\"><h2>Un mismo verbo, distintos significados</h2><div style=\"overflow-x:auto\"><table><thead><tr><th>Verbo</th><th>Indicativo: información</th><th>Subjuntivo: influencia o intención</th></tr></thead><tbody><tr><td>Decir</td><td>Me dice que descansa.</td><td>Me dice que descanse.</td></tr><tr><td>Escribir</td><td>Me escribe que viene mañana.</td><td>Me escribe que venga mañana.</td></tr><tr><td>Insistir en</td><td>Insiste en que tiene razón.</td><td>Insiste en que vayamos juntos.</td></tr><tr><td>Admitir</td><td>Admite que ha cometido un error.</td><td>Admite que utilicemos su despacho.</td></tr><tr><td>Sentir</td><td>Siento que me falta el aire. (Percibo)</td><td>Siento que no puedas venir. (Lamento)</td></tr><tr><td>Temer</td><td>Me temo que no quedan plazas. (Sospecha)</td><td>Temo que no queden plazas. (Preocupación)</td></tr></tbody></table></div><p>Estas son interpretaciones habituales en los contextos indicados. El significado y la construcción, no solo el verbo, orientan la elección.</p></section><section class=\"lesson-block\"><h2>Infinitivo o que + subjuntivo</h2><div class=\"past-cards\"><div class=\"example\" style=\"border-top:4px solid #36836c\"><h3>Mismo sujeto</h3><p>Yo quiero → <strong>participar</strong> (yo).</p></div><div class=\"example\" style=\"border-top:4px solid #527ba3\"><h3>Sujetos diferentes</h3><p>Yo quiero → que tú <strong>participes</strong>.</p></div></div><div style=\"overflow-x:auto\"><table><thead><tr><th>Infinitivo</th><th>Que + subjuntivo</th></tr></thead><tbody><tr><td>Espero aprobar.</td><td>Espero que apruebes.</td></tr><tr><td>Prefiero salir temprano.</td><td>Prefiero que salgas temprano.</td></tr><tr><td>Me alegro de estar aquí.</td><td>Me alegro de que estés aquí.</td></tr><tr><td>Lamento llegar tarde.</td><td>Lamento que llegues tarde.</td></tr></tbody></table></div><h3>Infinitivo referido al destinatario</h3><p>Con ciertos verbos de influencia, el infinitivo puede tener un sujeto distinto del principal: «Te permito salir» / «Te permito que salgas»; «Nos prohibieron entrar» / «Nos prohibieron que entráramos».</p><h3>Construcciones impersonales</h3><p>«Es necesario reservar» (recomendación general) / «Es necesario que reservéis» (destinatario identificado).</p></section><section class=\"lesson-block\"><h2>Construcciones con preposición</h2><div style=\"overflow-x:auto\"><table><thead><tr><th>Infinitivo</th><th>Subordinada con que</th></tr></thead><tbody><tr><td>Me alegro de participar.</td><td>Me alegro de que participes.</td></tr><tr><td>Insisto en participar.</td><td>Insisto en que participes.</td></tr><tr><td>Confío en llegar a tiempo.</td><td>Confío en que llegues a tiempo.</td></tr><tr><td>Me conformo con participar.</td><td>Me conformo con que participes.</td></tr></tbody></table></div><p>Conserva la preposición exigida por el verbo: alegrarse de, insistir en, confiar en, conformarse con. En cambio: «Me alegra que vengas», sin de.</p><h2>Contraste con el griego</h2><div style=\"overflow-x:auto\"><table><thead><tr><th>Griego</th><th>Español</th></tr></thead><tbody><tr><td>Θέλω να φύγω.</td><td>Quiero irme.</td></tr><tr><td>Θέλω να φύγεις.</td><td>Quiero que te vayas.</td></tr><tr><td>Χαίρομαι που είσαι εδώ.</td><td>Me alegra que estés aquí.</td></tr><tr><td>Χαίρομαι που είμαι εδώ.</td><td>Me alegro de estar aquí.</td></tr><tr><td>Μου επιτρέπουν να μπω.</td><td>Me permiten entrar.</td></tr><tr><td>Μου λέει ότι περιμένει.</td><td>Me dice que está esperando.</td></tr><tr><td>Μου λέει να περιμένω.</td><td>Me dice que espere.</td></tr><tr><td>Επιμένει να πάμε μαζί.</td><td>Insiste en que vayamos juntos.</td></tr></tbody></table></div><p>Las partículas ότι, που y να no se corresponden de manera automática con los modos españoles.</p></section>",
       "exerciseTitle": "Ejercicios",
-      "exerciseNote": "Responde y pulsa «Corregir respuestas». En las actividades abiertas, compara tu respuesta con el modelo.",
+      "exerciseNote": "Responde y pulsa «Corregir respuestas». En las actividades abiertas, consulta el modelo después de escribir tu respuesta.",
       "questions": [
         {
           "type": "choice",
-          "q": "Sé que la piscina abre los domingos.",
+          "q": "En «Me preocupa que falten plazas», ¿qué produce la preocupación?",
           "options": [
-            "Conocimiento",
-            "Deseo",
-            "Duda"
+            "La falta de plazas",
+            "La persona que habla",
+            "El centro deportivo"
           ],
           "answer": 0,
-          "ex": "Saber presenta conocimiento."
+          "ex": "La subordinada funciona como sujeto de preocupa."
+        },
+        {
+          "type": "choice",
+          "q": "En «Deseo que participes», ¿qué desea el hablante?",
+          "options": [
+            "Que participe el interlocutor",
+            "Participar él mismo",
+            "Que se suspenda la actividad"
+          ],
+          "answer": 0,
+          "ex": "La subordinada expresa el contenido del deseo."
+        },
+        {
+          "type": "choice",
+          "q": "Completa la sustitución: «Confío en tu ayuda» → «Confío en que…».",
+          "options": [
+            "me ayudas siempre (constatación)",
+            "me ayudes (esperanza)"
+          ],
+          "answer": 1,
+          "ex": "Se mantiene en y se expresa confianza en una acción esperada."
         },
         {
           "type": "choice",
@@ -1998,17 +2019,6 @@ window.ISP10_UNITS[4] = {
         },
         {
           "type": "choice",
-          "q": "Considero que el programa es útil.",
-          "options": [
-            "Deseo",
-            "Opinión",
-            "Petición"
-          ],
-          "answer": 1,
-          "ex": "Considerar introduce una postura."
-        },
-        {
-          "type": "choice",
           "q": "Es injusto que algunos no puedan participar.",
           "options": [
             "Comunicación",
@@ -2017,17 +2027,6 @@ window.ISP10_UNITS[4] = {
           ],
           "answer": 2,
           "ex": "Injusto valora la situación."
-        },
-        {
-          "type": "choice",
-          "q": "He comprobado que los horarios coinciden.",
-          "options": [
-            "Conocimiento",
-            "Deseo",
-            "Duda"
-          ],
-          "answer": 0,
-          "ex": "Comprobar presenta un resultado conocido."
         },
         {
           "type": "choice",
@@ -2041,14 +2040,94 @@ window.ISP10_UNITS[4] = {
           "ex": "Esperar expresa aquí un deseo."
         },
         {
+          "type": "gap",
+          "q": "La organización exige que todos ___ (presentar, presente) su identificación.",
+          "answers": [
+            "presenten"
+          ],
+          "ex": "Exigir expresa influencia."
+        },
+        {
+          "type": "gap",
+          "q": "El cierre impide que los socios ___ (utilizar, presente) la sala.",
+          "answers": [
+            "utilicen"
+          ],
+          "ex": "Impedir introduce la acción obstaculizada."
+        },
+        {
+          "type": "gap",
+          "q": "La dirección permite que nosotros ___ (entrar, presente) antes.",
+          "answers": [
+            "entremos"
+          ],
+          "ex": "Permitir + que + subjuntivo."
+        },
+        {
+          "type": "gap",
+          "q": "El equipo ha logrado que la asociación ___ (financiar, presente) el proyecto.",
+          "answers": [
+            "financie"
+          ],
+          "ex": "Lograr que introduce un resultado alcanzado."
+        },
+        {
+          "type": "gap",
+          "q": "Preferimos que vosotros ___ (elegir, presente) el horario.",
+          "answers": [
+            "elijáis"
+          ],
+          "ex": "Preferir expresa voluntad."
+        },
+        {
+          "type": "gap",
+          "q": "Te ruego que me ___ (avisar, tú, presente) si hay cambios.",
+          "answers": [
+            "avises"
+          ],
+          "ex": "Rogar expresa petición."
+        },
+        {
           "type": "choice",
-          "q": "Creo que el centro ___ suficientes plazas.",
+          "q": "¿Cuál confirma que se obtuvo el resultado?",
           "options": [
-            "tiene",
-            "tenga"
+            "Pidieron que se abriera la sala.",
+            "Consiguieron que se abriera la sala.",
+            "Esperaban que se abriera la sala."
+          ],
+          "answer": 1,
+          "ex": "Conseguir expresa un resultado alcanzado."
+        },
+        {
+          "type": "choice",
+          "q": "¿Qué frase expresa una prohibición?",
+          "options": [
+            "Confirman que entramos.",
+            "No permiten que entremos.",
+            "Lamentan que entremos."
+          ],
+          "answer": 1,
+          "ex": "No permitir equivale aquí a prohibir."
+        },
+        {
+          "type": "choice",
+          "q": "«No quiero que ___ solo».",
+          "options": [
+            "vas",
+            "vayas"
+          ],
+          "answer": 1,
+          "ex": "Querer conserva el subjuntivo bajo negación."
+        },
+        {
+          "type": "choice",
+          "q": "«No sabía que ___ aquí». Se constata que el interlocutor está presente.",
+          "options": [
+            "estabas",
+            "estarás"
           ],
           "answer": 0,
-          "ex": "Creer afirmativo presenta una opinión."
+          "ex": "El indicativo presenta el hecho como establecido."
         },
         {
           "type": "choice",
@@ -2059,36 +2138,6 @@ window.ISP10_UNITS[4] = {
           ],
           "answer": 1,
           "ex": "La valoración exige aquí subjuntivo."
-        },
-        {
-          "type": "choice",
-          "q": "La directora afirma que el curso ___ mañana.",
-          "options": [
-            "empieza",
-            "empiece"
-          ],
-          "answer": 0,
-          "ex": "Afirma transmite información."
-        },
-        {
-          "type": "choice",
-          "q": "Dudo que este horario ___ adecuado.",
-          "options": [
-            "es",
-            "sea"
-          ],
-          "answer": 1,
-          "ex": "Dudar expresa incertidumbre."
-        },
-        {
-          "type": "choice",
-          "q": "Veo que la sala ___ llena.",
-          "options": [
-            "está",
-            "esté"
-          ],
-          "answer": 0,
-          "ex": "Ver introduce una constatación."
         },
         {
           "type": "choice",
@@ -2112,36 +2161,6 @@ window.ISP10_UNITS[4] = {
         },
         {
           "type": "choice",
-          "q": "Sabemos que el servicio ___ gratuito.",
-          "options": [
-            "es",
-            "sea"
-          ],
-          "answer": 0,
-          "ex": "Saber presenta conocimiento."
-        },
-        {
-          "type": "choice",
-          "q": "Te pido que me ___ cuando llegues.",
-          "options": [
-            "avisas",
-            "avises"
-          ],
-          "answer": 1,
-          "ex": "Pedir intenta influir en el destinatario."
-        },
-        {
-          "type": "choice",
-          "q": "Es evidente que ___ una dificultad.",
-          "options": [
-            "existe",
-            "exista"
-          ],
-          "answer": 0,
-          "ex": "Evidente presenta certeza."
-        },
-        {
-          "type": "choice",
           "q": "Temo que no ___ suficiente tiempo.",
           "options": [
             "tenemos",
@@ -2152,66 +2171,6 @@ window.ISP10_UNITS[4] = {
         },
         {
           "type": "choice",
-          "q": "El aviso informa de que la piscina ___ cerrada hoy.",
-          "options": [
-            "está",
-            "esté"
-          ],
-          "answer": 0,
-          "ex": "Informa comunica un hecho."
-        },
-        {
-          "type": "choice",
-          "q": "No creo que el centro ___ abierto.",
-          "options": [
-            "está",
-            "esté"
-          ],
-          "answer": 1,
-          "ex": "No creer expresa aquí falta de convicción."
-        },
-        {
-          "type": "choice",
-          "q": "No quiero que ___ solo.",
-          "options": [
-            "vas",
-            "vayas"
-          ],
-          "answer": 1,
-          "ex": "Querer mantiene el subjuntivo en negativo."
-        },
-        {
-          "type": "choice",
-          "q": "No está claro que la medida ___ suficiente.",
-          "options": [
-            "es",
-            "sea"
-          ],
-          "answer": 1,
-          "ex": "No está claro expresa incertidumbre."
-        },
-        {
-          "type": "choice",
-          "q": "No sabía que ___ aquí. La persona está efectivamente aquí.",
-          "options": [
-            "estabas",
-            "estuvieras"
-          ],
-          "answer": 0,
-          "ex": "El indicativo presenta el hecho como establecido."
-        },
-        {
-          "type": "choice",
-          "q": "No es cierto que todos ___ de acuerdo.",
-          "options": [
-            "están",
-            "estén"
-          ],
-          "answer": 1,
-          "ex": "Se rechaza la afirmación."
-        },
-        {
-          "type": "choice",
           "q": "No me alegra que ___ ese resultado.",
           "options": [
             "tienes",
@@ -2219,6 +2178,50 @@ window.ISP10_UNITS[4] = {
           ],
           "answer": 1,
           "ex": "Alegrar selecciona subjuntivo también en negativo."
+        },
+        {
+          "type": "gap",
+          "q": "Me sorprende que todavía no ___ (haber, presente) noticias.",
+          "answers": [
+            "haya"
+          ],
+          "ex": "La sorpresa introduce subjuntivo."
+        },
+        {
+          "type": "gap",
+          "q": "Es injusto que algunos usuarios no ___ (poder, presente) acceder.",
+          "answers": [
+            "puedan"
+          ],
+          "ex": "La valoración selecciona subjuntivo."
+        },
+        {
+          "type": "gap",
+          "q": "Hace falta que alguien ___ (coordinar, presente) la actividad.",
+          "answers": [
+            "coordine"
+          ],
+          "ex": "Hace falta que expresa necesidad."
+        },
+        {
+          "type": "choice",
+          "q": "«Me alegra que hayas aprobado». ¿Se presenta la aprobación como un hecho imposible?",
+          "options": [
+            "Sí",
+            "No"
+          ],
+          "answer": 1,
+          "ex": "Se expresa alegría ante un hecho."
+        },
+        {
+          "type": "choice",
+          "q": "¿Cuál expresa una valoración y no una constatación?",
+          "options": [
+            "El servicio es gratuito.",
+            "Es positivo que el servicio sea gratuito."
+          ],
+          "answer": 1,
+          "ex": "Positivo valora la gratuidad."
         },
         {
           "type": "choice",
@@ -2275,6 +2278,66 @@ window.ISP10_UNITS[4] = {
             "llevan"
           ],
           "ex": "Decir informativo introduce indicativo."
+        },
+        {
+          "type": "choice",
+          "q": "«Siento que me falta el aire». ¿Qué significa sentir aquí?",
+          "options": [
+            "Percibir una sensación",
+            "Lamentar una situación"
+          ],
+          "answer": 0,
+          "ex": "Falta está en indicativo: se comunica una percepción."
+        },
+        {
+          "type": "choice",
+          "q": "«Siento que no puedas asistir». ¿Qué significa sentir?",
+          "options": [
+            "Percibir una sensación",
+            "Lamentar una situación"
+          ],
+          "answer": 1,
+          "ex": "Siento expresa pesar."
+        },
+        {
+          "type": "choice",
+          "q": "«Admite que ha cometido un error».",
+          "options": [
+            "Reconoce un hecho",
+            "Autoriza una acción"
+          ],
+          "answer": 0,
+          "ex": "Admitir equivale aquí a reconocer."
+        },
+        {
+          "type": "choice",
+          "q": "«Admite que utilicemos su despacho».",
+          "options": [
+            "Reconoce una costumbre",
+            "Acepta o permite una acción"
+          ],
+          "answer": 1,
+          "ex": "El subjuntivo expresa la acción aceptada."
+        },
+        {
+          "type": "choice",
+          "q": "«Me temo que no quedan plazas».",
+          "options": [
+            "Expresa una sospecha",
+            "Ordena cerrar las inscripciones"
+          ],
+          "answer": 0,
+          "ex": "Me temo que introduce aquí una sospecha."
+        },
+        {
+          "type": "choice",
+          "q": "«Temo que no queden plazas».",
+          "options": [
+            "Expresa preocupación",
+            "Confirma que se han agotado"
+          ],
+          "answer": 0,
+          "ex": "Temer expresa preocupación sin confirmar el resultado."
         },
         {
           "type": "choice",
@@ -2350,12 +2413,103 @@ window.ISP10_UNITS[4] = {
           "ex": "Aconsejar admite infinitivo sin de."
         },
         {
-          "type": "gap",
-          "q": "— ¿Qué opinas del horario? — Creo que ___ (ser, presente) demasiado limitado.",
-          "answers": [
-            "es"
+          "type": "choice",
+          "q": "¿Quién realiza la acción en «Nos prohibieron entrar»?",
+          "options": [
+            "Quien formuló la prohibición",
+            "Nosotros"
           ],
-          "ex": "Se expresa una opinión afirmativa."
+          "answer": 1,
+          "ex": "El infinitivo se refiere al destinatario de la prohibición."
+        },
+        {
+          "type": "gap",
+          "q": "Nos permitieron ___ (utilizar) el gimnasio.",
+          "answers": [
+            "utilizar"
+          ],
+          "ex": "Permitir admite infinitivo referido al destinatario."
+        },
+        {
+          "type": "gap",
+          "q": "Nos permiten que ___ (utilizar, nosotros, presente) el gimnasio.",
+          "answers": [
+            "utilicemos"
+          ],
+          "ex": "La subordinada con que requiere subjuntivo."
+        },
+        {
+          "type": "choice",
+          "q": "Una instrucción general para cualquier usuario:",
+          "options": [
+            "Es necesario reservar.",
+            "Es necesario que reserves tú."
+          ],
+          "answer": 0,
+          "ex": "El infinitivo no identifica un destinatario concreto."
+        },
+        {
+          "type": "choice",
+          "q": "Me alegro ___ que estés mejor.",
+          "options": [
+            "de",
+            "en",
+            "sin preposición"
+          ],
+          "answer": 0,
+          "ex": "Alegrarse de que."
+        },
+        {
+          "type": "choice",
+          "q": "Me alegra ___ que estés mejor.",
+          "options": [
+            "de",
+            "en",
+            "sin preposición"
+          ],
+          "answer": 2,
+          "ex": "Alegrar no exige de."
+        },
+        {
+          "type": "choice",
+          "q": "Insisten ___ que nos quedemos.",
+          "options": [
+            "de",
+            "en",
+            "con"
+          ],
+          "answer": 1,
+          "ex": "Insistir en que."
+        },
+        {
+          "type": "choice",
+          "q": "Confío ___ que encuentres una solución.",
+          "options": [
+            "en",
+            "de",
+            "con"
+          ],
+          "answer": 0,
+          "ex": "Confiar en que."
+        },
+        {
+          "type": "choice",
+          "q": "Me conformo ___ que me avises.",
+          "options": [
+            "de",
+            "en",
+            "con"
+          ],
+          "answer": 2,
+          "ex": "Conformarse con que."
+        },
+        {
+          "type": "gap",
+          "q": "Me alegro ___ estar aquí. Completa con una preposición.",
+          "answers": [
+            "de"
+          ],
+          "ex": "Alegrarse de + infinitivo."
         },
         {
           "type": "gap",
@@ -2364,22 +2518,6 @@ window.ISP10_UNITS[4] = {
             "haya"
           ],
           "ex": "Me parece importante expresa valoración."
-        },
-        {
-          "type": "gap",
-          "q": "— ¿Sabes cuándo abre? — Han anunciado que ___ (abrir, presente) a las ocho.",
-          "answers": [
-            "abre"
-          ],
-          "ex": "Anunciar transmite información."
-        },
-        {
-          "type": "gap",
-          "q": "— ¿Estás seguro de que vendrán? — No creo que todos ___ (poder, presente) asistir.",
-          "answers": [
-            "puedan"
-          ],
-          "ex": "No creo que introduce subjuntivo."
         },
         {
           "type": "gap",
@@ -2407,11 +2545,35 @@ window.ISP10_UNITS[4] = {
         },
         {
           "type": "gap",
-          "q": "— ¿Has comprobado el precio? — Sí, he visto que ___ (costar, presente) veinte euros.",
+          "q": "— ¿Podemos usar esta sala? — Sí, nos autorizan a ___ (entrar).",
           "answers": [
-            "cuesta"
+            "entrar"
           ],
-          "ex": "Ver presenta una constatación."
+          "ex": "Autorizar a + infinitivo."
+        },
+        {
+          "type": "gap",
+          "q": "— ¿Qué pide el organizador? — Insiste en que todos ___ (confirmar, presente) la asistencia.",
+          "answers": [
+            "confirmen"
+          ],
+          "ex": "Insistir en que con sentido de petición."
+        },
+        {
+          "type": "gap",
+          "q": "— ¿Qué te parece la noticia? — Lamento que el centro ___ (cerrar, presente) tan pronto.",
+          "answers": [
+            "cierre"
+          ],
+          "ex": "Lamentar expresa una reacción."
+        },
+        {
+          "type": "gap",
+          "q": "— ¿Habéis conseguido algún cambio? — Sí, hemos logrado que el centro ___ (ofrecer, presente) más plazas.",
+          "answers": [
+            "ofrezca"
+          ],
+          "ex": "Lograr que expresa un resultado."
         },
         {
           "type": "choice",
@@ -2491,26 +2653,6 @@ window.ISP10_UNITS[4] = {
         },
         {
           "type": "choice",
-          "q": "Sé que el horario ___.",
-          "options": [
-            "cambia",
-            "cambie"
-          ],
-          "answer": 0,
-          "ex": "Conocimiento."
-        },
-        {
-          "type": "choice",
-          "q": "No creo que ___ suficiente tiempo.",
-          "options": [
-            "hay",
-            "haya"
-          ],
-          "answer": 1,
-          "ex": "Opinión negada."
-        },
-        {
-          "type": "choice",
           "q": "Quiero ___ más tiempo libre. (Yo)",
           "options": [
             "tener",
@@ -2561,16 +2703,6 @@ window.ISP10_UNITS[4] = {
         },
         {
           "type": "choice",
-          "q": "Πρέπει να φύγω.",
-          "options": [
-            "Tengo que me vaya.",
-            "Tengo que irme."
-          ],
-          "answer": 1,
-          "ex": "Tener que + infinitivo."
-        },
-        {
-          "type": "choice",
           "q": "Me alegro ___ que vengas.",
           "options": [
             "de",
@@ -2591,43 +2723,60 @@ window.ISP10_UNITS[4] = {
         },
         {
           "type": "choice",
-          "q": "Está claro que la propuesta ___ ventajas.",
+          "q": "¿Cuál confirma un resultado conseguido?",
           "options": [
-            "tiene",
-            "tenga"
+            "Esperan que haya plazas.",
+            "Han logrado que haya más plazas."
+          ],
+          "answer": 1,
+          "ex": "Lograr expresa un resultado alcanzado."
+        },
+        {
+          "type": "choice",
+          "q": "¿Quién entra en «Te permiten entrar»?",
+          "options": [
+            "Tú",
+            "Quienes dan permiso"
           ],
           "answer": 0,
-          "ex": "Constatación."
+          "ex": "El infinitivo se refiere al destinatario."
+        },
+        {
+          "type": "choice",
+          "q": "«Siento que no puedas venir». Sentir significa…",
+          "options": [
+            "Percibir",
+            "Lamentar"
+          ],
+          "answer": 1,
+          "ex": "El verbo expresa pesar."
+        },
+        {
+          "type": "choice",
+          "q": "«Confío ___ que todo salga bien».",
+          "options": [
+            "de",
+            "en",
+            "con"
+          ],
+          "answer": 1,
+          "ex": "Confiar en que."
         }
       ],
       "exerciseGroups": {
-        "0": "1. Identifica la función",
-        "8": "2. Selecciona el modo",
-        "20": "3. La negación y el modo · Selección",
-        "26": "4. Información o influencia · Selección",
-        "32": "5. Infinitivo o subjuntivo",
-        "40": "6. Completa conversaciones",
-        "48": "8. Comprensión lectora",
-        "54": "11. Autoevaluación"
+        "0": "1. Reconoce la función de la subordinada",
+        "8": "2. Voluntad, influencia y resultados",
+        "18": "3. Sentimientos, valoraciones y hechos",
+        "28": "4. Un verbo, dos interpretaciones",
+        "40": "6. Infinitivo o subjuntivo",
+        "52": "7. Conserva la preposición",
+        "58": "8. Completa conversaciones",
+        "66": "10. Comprensión lectora",
+        "72": "13. Autoevaluación"
       },
       "openGroups": [
         {
-          "title": "3. La negación y el modo · Aplicación",
-          "items": [
-            {
-              "type": "open",
-              "q": "Transforma: Creo que la propuesta es viable. → No creo que…",
-              "model": "No creo que la propuesta sea viable."
-            },
-            {
-              "type": "open",
-              "q": "Transforma: Está claro que hay plazas. → No está claro que…",
-              "model": "No está claro que haya plazas."
-            }
-          ]
-        },
-        {
-          "title": "4. Información o influencia · Aplicación",
+          "title": "5. Cambia de significado",
           "items": [
             {
               "type": "open",
@@ -2638,17 +2787,22 @@ window.ISP10_UNITS[4] = {
               "type": "open",
               "q": "Escribe dos frases con «decir que»: una información y una instrucción.",
               "model": "Dice que la puerta está abierta. / Dice que cerremos la puerta."
+            },
+            {
+              "type": "open",
+              "q": "Escribe dos frases con «sentir que»: una percepción y un lamento.",
+              "model": "Siento que me tiemblan las manos. / Siento que no puedas acompañarnos."
+            },
+            {
+              "type": "open",
+              "q": "Escribe dos frases con «admitir que»: reconocer un hecho y aceptar una acción.",
+              "model": "Admite que se ha equivocado. / Admite que cambiemos el horario."
             }
           ]
         },
         {
-          "title": "7. Corrige errores",
+          "title": "9. Corrige y reformula",
           "items": [
-            {
-              "type": "open",
-              "q": "Creo que la actividad sea útil.",
-              "model": "Creo que la actividad es útil. Opinión afirmativa."
-            },
             {
               "type": "open",
               "q": "Me alegra que estás mejor.",
@@ -2658,11 +2812,6 @@ window.ISP10_UNITS[4] = {
               "type": "open",
               "q": "Espero que aprobar yo el examen.",
               "model": "Espero aprobar el examen. Mismo sujeto."
-            },
-            {
-              "type": "open",
-              "q": "No creo que el horario es suficiente. Expresa una duda.",
-              "model": "No creo que el horario sea suficiente."
             },
             {
               "type": "open",
@@ -2676,33 +2825,38 @@ window.ISP10_UNITS[4] = {
             },
             {
               "type": "open",
-              "q": "Sé que el centro tenga instalaciones nuevas. Presenta un hecho conocido.",
-              "model": "Sé que el centro tiene instalaciones nuevas."
+              "q": "Me alegro que estés aquí. Usa la preposición exigida por alegrarse.",
+              "model": "Me alegro de que estés aquí."
             },
             {
               "type": "open",
-              "q": "Me alegro que estés aquí. Usa la preposición exigida por alegrarse.",
-              "model": "Me alegro de que estés aquí."
+              "q": "Insisto que vengas. Corrige la preposición.",
+              "model": "Insisto en que vengas."
+            },
+            {
+              "type": "open",
+              "q": "Te permito que salir. Usa primero infinitivo y después que + subjuntivo.",
+              "model": "Te permito salir. / Te permito que salgas."
+            },
+            {
+              "type": "open",
+              "q": "Me alegro de que yo participe. Reformula con infinitivo manteniendo el sujeto.",
+              "model": "Me alegro de participar."
+            },
+            {
+              "type": "open",
+              "q": "La dirección consiguió que todos participaron. Corrige el modo.",
+              "model": "La dirección consiguió que todos participaran/participasen."
             }
           ]
         },
         {
-          "title": "9. Mediación del griego al español",
+          "title": "11. Mediación del griego al español",
           "items": [
-            {
-              "type": "open",
-              "q": "Transmite: Δεν νομίζω ότι υπάρχει αρκετός χρόνος για όλες τις δραστηριότητες.",
-              "model": "No creo que haya tiempo suficiente para todas las actividades."
-            },
             {
               "type": "open",
               "q": "Είναι κρίμα που δεν μπορείς να έρθεις.",
               "model": "Es una pena que no puedas venir."
-            },
-            {
-              "type": "open",
-              "q": "Ξέρω ότι το κολυμβητήριο είναι ανοιχτό.",
-              "model": "Sé que la piscina está abierta."
             },
             {
               "type": "open",
@@ -2723,26 +2877,36 @@ window.ISP10_UNITS[4] = {
               "type": "open",
               "q": "Είναι πιθανό να αλλάξει το ωράριο.",
               "model": "Es posible que cambie el horario."
+            },
+            {
+              "type": "open",
+              "q": "Δεν μας επιτρέπουν να μπούμε χωρίς κράτηση.",
+              "model": "No nos permiten entrar sin reserva. / No permiten que entremos sin reserva."
+            },
+            {
+              "type": "open",
+              "q": "Χαίρομαι που κατάφερες να βρεις θέση.",
+              "model": "Me alegra que hayas conseguido encontrar una plaza."
+            },
+            {
+              "type": "open",
+              "q": "Επιμένουν να περιμένουμε έξω.",
+              "model": "Insisten en que esperemos fuera."
             }
           ]
         },
         {
-          "title": "10. Producción contextualizada",
+          "title": "12. Producción contextualizada",
           "items": [
             {
               "type": "open",
-              "q": "El horario del centro no te conviene. Expresa una opinión, una duda y un deseo.",
-              "model": "Creo que el horario es poco flexible. Dudo que todos puedan asistir. Espero que lo amplíen."
+              "q": "El centro ha cambiado sus horarios. Expresa una reacción, una valoración y una petición concreta.",
+              "model": "Me alegra que haya ampliado el horario. Es importante que todos tengan acceso. Pido que se mantengan las clases de tarde."
             },
             {
               "type": "open",
               "q": "Un compañero ha conseguido una plaza. Expresa alegría y formula una recomendación.",
               "model": "Me alegra que hayas conseguido una plaza. Te recomiendo que confirmes la inscripción."
-            },
-            {
-              "type": "open",
-              "q": "Explica algo que sabes sobre tu ciudad y algo que te gustaría cambiar.",
-              "model": "Sé que hay varios parques. Me gustaría que hubiera más carriles para bicicletas."
             },
             {
               "type": "open",
@@ -2756,68 +2920,73 @@ window.ISP10_UNITS[4] = {
             },
             {
               "type": "open",
-              "q": "Responde a alguien que afirma que el deporte siempre resuelve el estrés. Expresa acuerdo parcial y una reserva.",
-              "model": "Creo que puede ayudar, pero no creo que sea una solución para todas las situaciones."
+              "q": "Una amiga quiere utilizar tu material. Concédele permiso y establece una condición mediante una petición.",
+              "model": "Te permito utilizar mi material. Solo te pido que me lo devuelvas el viernes."
+            },
+            {
+              "type": "open",
+              "q": "Cuenta una dificultad que el grupo consiguió resolver. Usa «lograr que» o «conseguir que».",
+              "model": "Conseguimos que el centro instalara una rampa de acceso."
             }
           ]
         }
       ],
       "activityOrder": [
         {
-          "title": "1. Identifica la función",
+          "title": "1. Reconoce la función de la subordinada",
           "open": false
         },
         {
-          "title": "2. Selecciona el modo",
+          "title": "2. Voluntad, influencia y resultados",
           "open": false
         },
         {
-          "title": "3. La negación y el modo · Selección",
+          "title": "3. Sentimientos, valoraciones y hechos",
           "open": false
         },
         {
-          "title": "3. La negación y el modo · Aplicación",
+          "title": "4. Un verbo, dos interpretaciones",
+          "open": false
+        },
+        {
+          "title": "5. Cambia de significado",
           "open": true
         },
         {
-          "title": "4. Información o influencia · Selección",
+          "title": "6. Infinitivo o subjuntivo",
           "open": false
         },
         {
-          "title": "4. Información o influencia · Aplicación",
-          "open": true
-        },
-        {
-          "title": "5. Infinitivo o subjuntivo",
+          "title": "7. Conserva la preposición",
           "open": false
         },
         {
-          "title": "6. Completa conversaciones",
+          "title": "8. Completa conversaciones",
           "open": false
         },
         {
-          "title": "7. Corrige errores",
+          "title": "9. Corrige y reformula",
           "open": true
         },
         {
-          "title": "8. Comprensión lectora",
+          "title": "10. Comprensión lectora",
           "open": false
         },
         {
-          "title": "9. Mediación del griego al español",
+          "title": "11. Mediación del griego al español",
           "open": true
         },
         {
-          "title": "10. Producción contextualizada",
+          "title": "12. Producción contextualizada",
           "open": true
         },
         {
-          "title": "11. Autoevaluación",
+          "title": "13. Autoevaluación",
           "open": false
         }
       ],
       "readingGroups": {
-        "8. Comprensión lectora": "<h3>Un horario para todos</h3><p>El centro deportivo municipal ha realizado una encuesta porque muchos usuarios consideran que los horarios actuales dificultan su participación. Algunos afirman que necesitan actividades antes de trabajar; otros prefieren que se mantengan las clases de la tarde.</p><p>La directora reconoce que existe demanda, pero duda que haya personal suficiente para ampliar el horario todos los días. Sugiere que se pruebe una nueva distribución durante cuatro semanas. Es importante que nadie pierda su plaza mientras dure la prueba.</p><p>Los usuarios esperan que la medida facilite el acceso. La directora insiste en que se evalúen los resultados antes de adoptar una decisión definitiva.</p>"
+        "10. Comprensión lectora": "<h3>Un horario para todos</h3><p>El centro deportivo municipal ha realizado una encuesta porque muchos usuarios consideran que los horarios actuales dificultan su participación. Algunos afirman que necesitan actividades antes de trabajar; otros prefieren que se mantengan las clases de la tarde.</p><p>La directora reconoce que existe demanda, pero duda que haya personal suficiente para ampliar el horario todos los días. Sugiere que se pruebe una nueva distribución durante cuatro semanas. Es importante que nadie pierda su plaza mientras dure la prueba.</p><p>Los usuarios esperan que la medida facilite el acceso. La directora insiste en que se evalúen los resultados antes de adoptar una decisión definitiva.</p>"
       }
     },
     "correlacion": {
