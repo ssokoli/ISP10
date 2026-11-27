@@ -10,7 +10,7 @@ window.ISP10_UNITS[4] = {
       "id": "consejos",
       "title": "Dar consejos y recomendaciones",
       "icon": "❝",
-      "minutes": 25,
+      "minutes": 70,
       "type": "Comunicación",
       "index": "4.1"
     },
@@ -18,7 +18,7 @@ window.ISP10_UNITS[4] = {
       "id": "imperfecto",
       "title": "Pretérito imperfecto de subjuntivo",
       "icon": "◷",
-      "minutes": 35,
+      "minutes": 90,
       "type": "Gramática",
       "index": "4.2"
     },
@@ -73,161 +73,1877 @@ window.ISP10_UNITS[4] = {
   ],
   "pages": {
     "consejos": {
-      "blocks": "<section class=\"lesson-block\"><h2>Cómo dar consejos</h2><div style=\"overflow-x:auto\"><table><thead><tr><th>Estructura</th><th>Ejemplo</th></tr></thead><tbody><tr><td>Aconsejar / recomendar / sugerir + que + subjuntivo</td><td>Te sugiero que descanses.</td></tr><tr><td>Es / sería aconsejable + infinitivo</td><td>Sería aconsejable descansar.</td></tr><tr><td>Es / sería aconsejable + que + subjuntivo</td><td>Es aconsejable que descanses.</td></tr><tr><td>Imperativo</td><td>Descansa un rato.</td></tr><tr><td>Deber / tener que + infinitivo</td><td>Deberías descansar. / Tienes que descansar.</td></tr><tr><td>Yo que tú / Yo en tu lugar + condicional</td><td>Yo que tú descansaría.</td></tr><tr><td>Si (yo) fuera tú + condicional</td><td>Si fuera tú, descansaría.</td></tr><tr><td>¿Y si + presente de indicativo / imperfecto de subjuntivo?</td><td>¿Y si descansas? / ¿Y si descansaras?</td></tr></tbody></table></div><p>El infinitivo permite formular una recomendación general. Con «que» y subjuntivo podemos indicar quién debe realizar la acción. El condicional suele suavizar el consejo.</p></section>",
+      "blocks": "<section class=\"lesson-block\"><h2>Cómo dar consejos</h2><div style=\"overflow-x:auto\"><table><thead><tr><th>Estructura</th><th>Ejemplo</th></tr></thead><tbody><tr><td>Aconsejar / recomendar / sugerir + que + subjuntivo</td><td>Te sugiero que descanses.</td></tr><tr><td>Es / sería aconsejable + infinitivo</td><td>Sería aconsejable descansar.</td></tr><tr><td>Es / sería aconsejable + que + subjuntivo</td><td>Es aconsejable que descanses.</td></tr><tr><td>Imperativo</td><td>Descansa un rato.</td></tr><tr><td>Deber / tener que + infinitivo</td><td>Deberías descansar. / Tienes que descansar.</td></tr><tr><td>Yo que tú / Yo en tu lugar + condicional</td><td>Yo que tú descansaría.</td></tr><tr><td>Si (yo) fuera tú + condicional</td><td>Si fuera tú, descansaría.</td></tr><tr><td>¿Y si + presente de indicativo / imperfecto de subjuntivo?</td><td>¿Y si descansas? / ¿Y si descansaras?</td></tr></tbody></table></div><p>El infinitivo permite formular una recomendación general. Con «que» y subjuntivo podemos indicar quién debe realizar la acción. El condicional suele suavizar el consejo.</p></section><section class=\"lesson-block\"><h2>Intensidad del consejo</h2><p>Mayor fuerza o imposición</p><div style=\"margin:.65rem 0\"><strong>Tienes que descansar.</strong><div style=\"height:12px;width:100%;background:#b94c43;border-radius:4px\"></div></div><div style=\"margin:.65rem 0\"><strong>Debes descansar.</strong><div style=\"height:12px;width:86%;background:#c46e40;border-radius:4px\"></div></div><div style=\"margin:.65rem 0\"><strong>Descansa un poco.</strong><div style=\"height:12px;width:74%;background:#ca9144;border-radius:4px\"></div></div><div style=\"margin:.65rem 0\"><strong>Te aconsejo que descanses.</strong><div style=\"height:12px;width:62%;background:#b4a04a;border-radius:4px\"></div></div><div style=\"margin:.65rem 0\"><strong>Deberías descansar.</strong><div style=\"height:12px;width:49%;background:#83a16a;border-radius:4px\"></div></div><div style=\"margin:.65rem 0\"><strong>Yo que tú descansaría.</strong><div style=\"height:12px;width:37%;background:#57988c;border-radius:4px\"></div></div><div style=\"margin:.65rem 0\"><strong>¿Y si descansas?</strong><div style=\"height:12px;width:27%;background:#518da8;border-radius:4px\"></div></div><div style=\"margin:.65rem 0\"><strong>¿Y si descansaras?</strong><div style=\"height:12px;width:18%;background:#527ba3;border-radius:4px\"></div></div><p>Mayor atenuación de la sugerencia</p><p><strong>Escala orientativa y simplificada.</strong> La intensidad depende de la entonación, la situación y la relación entre los interlocutores. «Cuídate mucho» puede expresar cariño.</p></section><section class=\"lesson-block\"><h2>Infinitivo o subjuntivo</h2><div style=\"overflow-x:auto\"><table><thead><tr><th>Recomendación general</th><th>Destinatario específico</th></tr></thead><tbody><tr><td>Es recomendable descansar.</td><td>Es recomendable que descanses.</td></tr><tr><td>Es conveniente hacer ejercicio.</td><td>Es conveniente que hagas ejercicio.</td></tr><tr><td>Sería aconsejable dormir mejor.</td><td>Sería aconsejable que durmieras mejor.</td></tr></tbody></table></div><p>También: «Te recomiendo descansar» / «Te recomiendo que descanses».</p><h2>Del griego al español</h2><p>La partícula να no siempre corresponde al subjuntivo español.</p><div style=\"overflow-x:auto\"><table><thead><tr><th>Griego</th><th>Español</th></tr></thead><tbody><tr><td>Πρέπει να ξεκουραστείς.</td><td>Tienes que descansar.</td></tr><tr><td>Θα έπρεπε να ξεκουραστείς.</td><td>Deberías descansar.</td></tr><tr><td>Σου προτείνω να ξεκουραστείς.</td><td>Te sugiero que descanses.</td></tr><tr><td>Στη θέση σου θα ξεκουραζόμουν.</td><td>Yo en tu lugar descansaría.</td></tr><tr><td>Τι θα έλεγες να πάμε μια βόλτα;</td><td>¿Y si diéramos un paseo?</td></tr><tr><td>Καλό θα ήταν να ξεκουραστείς.</td><td>Sería conveniente que descansaras.</td></tr></tbody></table></div></section>",
       "exerciseTitle": "Ejercicios",
       "exerciseNote": "Responde y pulsa «Corregir respuestas».",
       "questions": [
         {
+          "type": "choice",
+          "q": "Te aconsejo que ___ más tiempo a tus aficiones.",
+          "options": [
+            "dedicar",
+            "dedicas",
+            "dediques"
+          ],
+          "answer": 2,
+          "ex": "Aconsejar que introduce subjuntivo."
+        },
+        {
+          "type": "choice",
+          "q": "Si fuera tú, ___ otra solución.",
+          "options": [
+            "buscaría",
+            "buscara",
+            "buscaré"
+          ],
+          "answer": 0,
+          "ex": "La consecuencia hipotética se expresa con condicional."
+        },
+        {
+          "type": "choice",
+          "q": "Es recomendable ___ con antelación.",
+          "options": [
+            "reservemos",
+            "reservar",
+            "reservamos"
+          ],
+          "answer": 1,
+          "ex": "Recomendación general con infinitivo."
+        },
+        {
+          "type": "choice",
+          "q": "Deberías ___ más atención a tu descanso.",
+          "options": [
+            "prestes",
+            "prestar",
+            "prestas"
+          ],
+          "answer": 1,
+          "ex": "Deber + infinitivo."
+        },
+        {
+          "type": "choice",
+          "q": "No te ___ tanto (imperativo negativo, tú).",
+          "options": [
+            "preocupas",
+            "preocupar",
+            "preocupes"
+          ],
+          "answer": 2,
+          "ex": "El imperativo negativo usa subjuntivo."
+        },
+        {
+          "type": "choice",
+          "q": "¿Y si ___ juntos? (Imperfecto de subjuntivo).",
+          "options": [
+            "fuéramos",
+            "iríamos",
+            "vamos"
+          ],
+          "answer": 0,
+          "ex": "Fuéramos atenúa la propuesta."
+        },
+        {
+          "type": "choice",
+          "q": "Sería conveniente que vosotros ___ el horario.",
+          "options": [
+            "revisáis",
+            "revisar",
+            "revisarais"
+          ],
+          "answer": 2,
+          "ex": "Aquí el condicional se combina con imperfecto de subjuntivo."
+        },
+        {
+          "type": "choice",
+          "q": "Yo que tú no ___ esa oferta.",
+          "options": [
+            "aceptara",
+            "aceptaría",
+            "acepte"
+          ],
+          "answer": 1,
+          "ex": "Yo que tú + condicional."
+        },
+        {
           "type": "gap",
-          "q": "Te sugiero que ____ (buscar, tú; presente de subjuntivo) una actividad que te guste.",
+          "q": "— Me cuesta concentrarme cuando estudio. — Te sugiero que ___ (apagar, tú) las notificaciones.",
           "answers": [
-            "busques"
+            "apagues"
           ],
           "ex": "Sugerir que + subjuntivo."
         },
         {
           "type": "gap",
-          "q": "Yo en tu lugar ____ (hablar; condicional simple) con el entrenador.",
+          "q": "— No sé si aceptar ese trabajo. — Yo en tu lugar ___ (pedir, yo) más información.",
           "answers": [
-            "hablaría"
+            "pediría"
           ],
-          "ex": "Yo en tu lugar + condicional."
-        },
-        {
-          "type": "choice",
-          "q": "¿Qué frase formula una recomendación general sin indicar quién debe realizarla?",
-          "options": [
-            "Es aconsejable organizar bien el tiempo.",
-            "Te aconsejo que organices bien el tiempo.",
-            "Organiza bien tu tiempo."
-          ],
-          "answer": 0,
-          "ex": "La construcción impersonal con infinitivo no especifica el destinatario."
+          "ex": "Condicional."
         },
         {
           "type": "gap",
-          "q": "Es recomendable que vosotros ____ (reservar, presente de subjuntivo) con antelación.",
+          "q": "— Me aburre correr solo. — ¿Y si ___ (ir, nosotros; imperfecto de subjuntivo) juntos mañana?",
           "answers": [
-            "reservéis"
+            "fuéramos",
+            "fuésemos"
           ],
-          "ex": "La recomendación introduce subjuntivo."
+          "ex": "Ambas variantes son válidas."
         },
         {
           "type": "gap",
-          "q": "No ____ (hacer, tú; imperativo negativo) esfuerzos innecesarios.",
+          "q": "— No tengo tiempo para todo. — Deberías ___ (aprender) a decir que no.",
           "answers": [
-            "hagas"
-          ],
-          "ex": "El imperativo negativo utiliza el subjuntivo."
-        },
-        {
-          "type": "gap",
-          "q": "¿Y si ____ (probar, tú; imperfecto de subjuntivo) una clase de baile?",
-          "answers": [
-            "probaras",
-            "probases"
-          ],
-          "ex": "¿Y si…? admite imperfecto de subjuntivo."
-        },
-        {
-          "type": "gap",
-          "q": "Deberías ____ (consultar) el horario antes de salir.",
-          "answers": [
-            "consultar"
+            "aprender"
           ],
           "ex": "Deber + infinitivo."
         },
         {
+          "type": "gap",
+          "q": "— ¿Qué necesitamos para la excursión? — Es importante que todos ___ (llevar) ropa adecuada.",
+          "answers": [
+            "lleven"
+          ],
+          "ex": "Valoración + subjuntivo."
+        },
+        {
+          "type": "gap",
+          "q": "— No estoy satisfecho con el gimnasio. — Si fuera tú, ___ (hablar, yo) con el responsable.",
+          "answers": [
+            "hablaría"
+          ],
+          "ex": "Consecuencia hipotética."
+        },
+        {
+          "type": "gap",
+          "q": "— Tengo miedo de equivocarme. — No te ___ (obsesionar, tú; imperativo negativo).",
+          "answers": [
+            "obsesiones"
+          ],
+          "ex": "Imperativo negativo."
+        },
+        {
+          "type": "gap",
+          "q": "— Queremos organizar una actividad. — Sería conveniente que primero ___ (consultar, vosotros; imperfecto de subjuntivo) a los demás.",
+          "answers": [
+            "consultarais",
+            "consultaseis"
+          ],
+          "ex": "Ambas variantes son válidas."
+        },
+        {
           "type": "choice",
-          "q": "¿Qué consejo utiliza un condicional?",
+          "q": "Un monitor explica una norma: «Tenéis que llevar casco durante toda la prueba».",
           "options": [
-            "Te recomiendo que camines.",
-            "Yo que tú caminaría.",
-            "Camina un poco."
+            "Consejo personal",
+            "Obligación",
+            "Sugerencia"
           ],
           "answer": 1,
-          "ex": "Caminaría es condicional."
+          "ex": "El contexto establece una norma obligatoria."
+        },
+        {
+          "type": "choice",
+          "q": "Una amiga propone un plan: «¿Y si probáramos una clase de baile?».",
+          "options": [
+            "Propuesta",
+            "Orden",
+            "Reproche"
+          ],
+          "answer": 0,
+          "ex": "Invita a una actividad conjunta."
+        },
+        {
+          "type": "choice",
+          "q": "Un compañero escucha problemas laborales: «Yo que tú hablaría con el jefe».",
+          "options": [
+            "Obligación",
+            "Petición",
+            "Consejo"
+          ],
+          "answer": 2,
+          "ex": "Expresa lo que haría en su situación."
+        },
+        {
+          "type": "choice",
+          "q": "Al despedirse de un amigo que atraviesa dificultades: «Cuídate mucho».",
+          "options": [
+            "Orden autoritaria",
+            "Deseo afectuoso de bienestar",
+            "Reproche"
+          ],
+          "answer": 1,
+          "ex": "El imperativo puede transmitir afecto."
+        },
+        {
+          "type": "choice",
+          "q": "Un padre critica que su hijo haya vuelto tarde: «¡Deberías ser más responsable!».",
+          "options": [
+            "Propuesta de ocio",
+            "Reproche",
+            "Petición de permiso"
+          ],
+          "answer": 1,
+          "ex": "El contexto expresa desaprobación."
+        },
+        {
+          "type": "choice",
+          "q": "«Sería conveniente que las empresas ofrecieran más flexibilidad».",
+          "options": [
+            "Valoración y recomendación",
+            "Obligación legal",
+            "Constatación"
+          ],
+          "answer": 0,
+          "ex": "Presenta una situación como deseable."
+        },
+        {
+          "type": "choice",
+          "q": "Una amiga expresa preocupación: «Deberías tomarte unos días libres».",
+          "options": [
+            "Reproche necesariamente",
+            "Consejo",
+            "Orden obligatoria"
+          ],
+          "answer": 1,
+          "ex": "En este contexto expresa preocupación."
+        },
+        {
+          "type": "choice",
+          "q": "«¿Te importaría que trabajara aquí esta tarde?».",
+          "options": [
+            "Consejo",
+            "Reproche",
+            "Petición de permiso"
+          ],
+          "answer": 2,
+          "ex": "Solicita autorización."
+        },
+        {
+          "type": "choice",
+          "q": "¿Por qué le molestan algunos consejos a la narradora?",
+          "options": [
+            "Considera inútil cualquier cambio.",
+            "Siente que aumentan la presión que experimenta.",
+            "Sus amigos desconocen su profesión."
+          ],
+          "answer": 1,
+          "ex": "Los consejos le producen agobio."
+        },
+        {
+          "type": "choice",
+          "q": "¿Qué presupone la primera amiga?",
+          "options": [
+            "Que no ha intentado organizarse mejor.",
+            "Que organizarse es imposible.",
+            "Que debería dejar su trabajo."
+          ],
+          "answer": 0,
+          "ex": "Dar por sentado es considerar algo cierto sin comprobarlo."
+        },
+        {
+          "type": "choice",
+          "q": "¿Qué diferencia la actitud del segundo amigo?",
+          "options": [
+            "Tiene conocimientos especializados.",
+            "Su consejo es gramaticalmente más correcto.",
+            "Escucha y ofrece ayuda concreta."
+          ],
+          "answer": 2,
+          "ex": "Se interesa por sus circunstancias."
+        },
+        {
+          "type": "choice",
+          "q": "¿Por qué le parece útil la propuesta de caminar?",
+          "options": [
+            "Promete resultados inmediatos.",
+            "Es un cambio asumible y compartido.",
+            "Elimina todas sus obligaciones."
+          ],
+          "answer": 1,
+          "ex": "La propuesta es gradual y compartida."
+        },
+        {
+          "type": "choice",
+          "q": "¿Cuál es la tesis principal?",
+          "options": [
+            "Los consejos deben ser originales.",
+            "Aconsejar es señalar errores.",
+            "Un buen consejo considera las circunstancias del destinatario."
+          ],
+          "answer": 2,
+          "ex": "Importan la escucha y la viabilidad."
+        },
+        {
+          "type": "choice",
+          "q": "¿Qué título alternativo refleja mejor el contenido?",
+          "options": [
+            "Escuchar antes de aconsejar",
+            "Las ventajas del teletrabajo",
+            "Cómo organizar una jornada deportiva"
+          ],
+          "answer": 0,
+          "ex": "Resume la idea central."
+        },
+        {
+          "type": "choice",
+          "q": "Una amiga está agotada y se siente culpable.",
+          "options": [
+            "Tienes que organizarte mejor.",
+            "Entiendo que estés agotada. ¿Y si redujeras algún compromiso?",
+            "Necesitas cambiar completamente de vida."
+          ],
+          "answer": 1,
+          "ex": "Reconoce sus sentimientos y propone un cambio gradual."
+        },
+        {
+          "type": "choice",
+          "q": "Un responsable comunica una norma de seguridad obligatoria.",
+          "options": [
+            "Sería interesante que llevarais casco.",
+            "Yo que vosotros utilizaría casco.",
+            "Tenéis que llevar casco para participar."
+          ],
+          "answer": 2,
+          "ex": "La obligación debe comunicarse sin ambigüedad."
+        },
+        {
+          "type": "choice",
+          "q": "Un compañero pide opinión sobre una decisión que solo él puede tomar.",
+          "options": [
+            "Yo en tu lugar estudiaría las dos ofertas.",
+            "Tienes que aceptar la segunda.",
+            "Acepta la primera."
+          ],
+          "answer": 0,
+          "ex": "Respeta su autonomía."
+        },
+        {
+          "type": "choice",
+          "q": "Quieres proponer una actividad sin imponer tu preferencia.",
+          "options": [
+            "Os aconsejo que vengáis conmigo.",
+            "¿Y si buscáramos una actividad que nos gustara a todos?",
+            "Deberíais aceptar mi propuesta."
+          ],
+          "answer": 1,
+          "ex": "Invita a negociar."
+        },
+        {
+          "type": "choice",
+          "q": "Aconseja a un usuario tratándolo de usted.",
+          "options": [
+            "Te recomiendo que pruebes una clase.",
+            "Le recomiendo que pruebe una clase.",
+            "Prueba una clase."
+          ],
+          "answer": 1,
+          "ex": "Mantiene el tratamiento de usted."
+        },
+        {
+          "type": "choice",
+          "q": "Un amigo ya te ha dicho que no le gusta correr.",
+          "options": [
+            "Deberías correr igualmente.",
+            "¿Y si buscaras otro deporte que te gustara más?",
+            "Tienes que acostumbrarte a correr."
+          ],
+          "answer": 1,
+          "ex": "Adapta el consejo a sus preferencias."
+        },
+        {
+          "type": "choice",
+          "q": "No te ___ tanto por los errores (imperativo negativo, tú).",
+          "options": [
+            "preocupas",
+            "preocupes",
+            "preocuparías"
+          ],
+          "answer": 1,
+          "ex": "Imperativo negativo."
+        },
+        {
+          "type": "choice",
+          "q": "Si yo fuera tú, ___ más información.",
+          "options": [
+            "pediría",
+            "pidiera",
+            "pida"
+          ],
+          "answer": 0,
+          "ex": "Condicional en la consecuencia."
+        },
+        {
+          "type": "choice",
+          "q": "Te sugiero que ___ con tus compañeros.",
+          "options": [
+            "hablar",
+            "hablas",
+            "hables"
+          ],
+          "answer": 2,
+          "ex": "Sugerir que + subjuntivo."
+        },
+        {
+          "type": "choice",
+          "q": "¿Qué expresa una recomendación general?",
+          "options": [
+            "Es conveniente informarse.",
+            "Te aconsejo que te informes.",
+            "Infórmate."
+          ],
+          "answer": 0,
+          "ex": "Impersonal con infinitivo."
+        },
+        {
+          "type": "choice",
+          "q": "¿Qué frase atenúa una propuesta?",
+          "options": [
+            "Tienes que venir.",
+            "¿Y si vinieras?",
+            "Ven inmediatamente."
+          ],
+          "answer": 1,
+          "ex": "Interrogación con imperfecto de subjuntivo."
+        },
+        {
+          "type": "choice",
+          "q": "Πρέπει να ξεκουραστείς.",
+          "options": [
+            "Tienes que descanses.",
+            "Tienes descansar.",
+            "Tienes que descansar."
+          ],
+          "answer": 2,
+          "ex": "Tener que + infinitivo."
+        },
+        {
+          "type": "choice",
+          "q": "¿Qué frase es incorrecta?",
+          "options": [
+            "Yo que tú hablaría.",
+            "Si sería tú, hablaría.",
+            "Si fuera tú, hablaría."
+          ],
+          "answer": 1,
+          "ex": "La hipótesis requiere fuera o fuese."
+        },
+        {
+          "type": "choice",
+          "q": "Sería conveniente que nosotros ___ una solución.",
+          "options": [
+            "buscáramos",
+            "buscamos",
+            "buscaremos"
+          ],
+          "answer": 0,
+          "ex": "Imperfecto de subjuntivo."
+        },
+        {
+          "type": "choice",
+          "q": "¿Puede un imperativo expresar cariño?",
+          "options": [
+            "Sí, según contexto y entonación.",
+            "No, nunca.",
+            "Solo en tercera persona."
+          ],
+          "answer": 0,
+          "ex": "La intención depende del contexto."
+        },
+        {
+          "type": "choice",
+          "q": "¿Qué frase respeta mejor la autonomía de un amigo indeciso?",
+          "options": [
+            "Haz lo que te digo.",
+            "Tienes que decidir como yo.",
+            "Yo en tu lugar valoraría las alternativas."
+          ],
+          "answer": 2,
+          "ex": "Orienta sin imponer."
+        }
+      ],
+      "exerciseGroups": {
+        "0": "1. Elige la estructura correcta",
+        "8": "2. Completa los diálogos",
+        "16": "3. Identifica la intención",
+        "24": "6. Comprensión lectora",
+        "30": "8. El consejo más adecuado",
+        "36": "10. Autoevaluación"
+      },
+      "openGroups": [
+        {
+          "title": "4. Reformula el consejo",
+          "items": [
+            {
+              "type": "open",
+              "q": "Organiza mejor tu horario. → Te aconsejo que…",
+              "model": "Te aconsejo que organices mejor tu horario."
+            },
+            {
+              "type": "open",
+              "q": "Deberías hablar con tus compañeros. → Si yo fuera tú…",
+              "model": "Si yo fuera tú, hablaría con mis compañeros."
+            },
+            {
+              "type": "open",
+              "q": "No aceptes todos los compromisos. → Yo que tú…",
+              "model": "Yo que tú no aceptaría todos los compromisos."
+            },
+            {
+              "type": "open",
+              "q": "Te recomiendo que pruebes otra actividad. → ¿Y si + imperfecto de subjuntivo?",
+              "model": "¿Y si probaras/probases otra actividad?"
+            },
+            {
+              "type": "open",
+              "q": "Es conveniente descansar de vez en cuando. → Es conveniente que vosotros…",
+              "model": "Es conveniente que vosotros descanséis de vez en cuando."
+            },
+            {
+              "type": "open",
+              "q": "Intenta desconectar del trabajo. → Deberías…",
+              "model": "Deberías intentar desconectar del trabajo."
+            },
+            {
+              "type": "open",
+              "q": "Te aconsejo que pidas ayuda. → Te aconsejo + infinitivo",
+              "model": "Te aconsejo pedir ayuda."
+            },
+            {
+              "type": "open",
+              "q": "Dedica más tiempo a tus aficiones. → Sería recomendable que + imperfecto de subjuntivo",
+              "model": "Sería recomendable que dedicaras/dedicases más tiempo a tus aficiones."
+            }
+          ]
+        },
+        {
+          "title": "5. Detecta y corrige el error",
+          "items": [
+            {
+              "type": "open",
+              "q": "Te sugiero que pruebas otra actividad.",
+              "model": "Te sugiero que pruebes otra actividad. Sugerir que + subjuntivo."
+            },
+            {
+              "type": "open",
+              "q": "Si sería tú, cambiaría de horario.",
+              "model": "Si fuera/fuese tú, cambiaría de horario. Si + imperfecto de subjuntivo."
+            },
+            {
+              "type": "open",
+              "q": "Deberías que hablar con él.",
+              "model": "Deberías hablar con él. Deber + infinitivo."
+            },
+            {
+              "type": "open",
+              "q": "Tienes que aprendas a organizarte.",
+              "model": "Tienes que aprender a organizarte. Tener que + infinitivo."
+            },
+            {
+              "type": "open",
+              "q": "Yo que tú pediría que me cambian de grupo.",
+              "model": "Yo que tú pediría que me cambiaran/cambiasen de grupo. Petición hipotética."
+            },
+            {
+              "type": "open",
+              "q": "Te recomiendo de buscar una alternativa.",
+              "model": "Te recomiendo buscar una alternativa. Sin de."
+            }
+          ]
+        },
+        {
+          "title": "7. Mediación del griego al español",
+          "items": [
+            {
+              "type": "open",
+              "q": "Transmite a un amigo: Πρέπει να έχετε μαζί σας αρκετό νερό και κατάλληλα παπούτσια. Καλό θα ήταν να έρθετε λίγο νωρίτερα.",
+              "model": "Tienes que llevar suficiente agua y calzado adecuado. Sería conveniente que llegaras un poco antes."
+            },
+            {
+              "type": "open",
+              "q": "Θα σου πρότεινα να οργανώσεις καλύτερα τον χρόνο σου και να κάνεις μικρά διαλείμματα.",
+              "model": "Te sugeriría que organizaras mejor tu tiempo y que hicieras pequeñas pausas."
+            },
+            {
+              "type": "open",
+              "q": "Γιατί δεν γράφεσαι σε κάποιον πολιτιστικό σύλλογο; Έτσι θα γνωρίσεις κόσμο.",
+              "model": "¿Y si te apuntas a alguna asociación cultural? Así conocerás gente."
+            },
+            {
+              "type": "open",
+              "q": "Στη θέση σου θα ζητούσα περισσότερες πληροφορίες πριν αποφασίσω. Δεν χρειάζεται να βιαστείς.",
+              "model": "Yo en tu lugar pediría más información antes de decidir. No hace falta que te precipites."
+            },
+            {
+              "type": "open",
+              "q": "Μην προσπαθείς να αποστηθίσεις τα πάντα. Καλύτερα να κρατήσεις μερικές σημειώσεις και να κάνεις πρόβα.",
+              "model": "No intentes memorizarlo todo. Es mejor que prepares algunas notas y que ensayes."
+            }
+          ]
+        },
+        {
+          "title": "9. Resuelve las situaciones",
+          "items": [
+            {
+              "type": "open",
+              "q": "Me distraigo con el móvil al estudiar. Da dos consejos distintos y justifica uno.",
+              "model": "Te sugiero que dejes el móvil en otra habitación. Yo que tú empezaría con periodos cortos de estudio, porque así te resultará más fácil concentrarte."
+            },
+            {
+              "type": "open",
+              "q": "Llevo tres meses viviendo aquí y no conozco a nadie.",
+              "model": "¿Y si te apuntaras a alguna actividad de grupo? Te recomiendo que busques algo relacionado con tus aficiones, porque tendrás temas de conversación en común."
+            },
+            {
+              "type": "open",
+              "q": "Mis compañeros me escriben durante el fin de semana y necesito desconectar.",
+              "model": "Deberías hablar con ellos sobre los horarios. Sería conveniente que acordarais cuándo es necesario responder."
+            },
+            {
+              "type": "open",
+              "q": "Quiero hacer ejercicio, pero siempre abandono después de una semana.",
+              "model": "Yo en tu lugar buscaría una actividad que me divirtiera. Te aconsejo que empieces con objetivos realistas para mantener la rutina."
+            },
+            {
+              "type": "open",
+              "q": "Mis amigos quieren organizar un viaje demasiado caro para mí.",
+              "model": "Te aconsejo que les expliques tu situación. ¿Y si propusieras un destino más económico para que todos pudierais participar?"
+            }
+          ]
+        }
+      ],
+      "readingGroups": {
+        "6. Comprensión lectora": "<h3>Cuando los consejos no ayudan</h3><p>Desde que empecé a trabajar desde casa, me resulta difícil separar mi vida profesional de la personal. Mis amigos insisten en que debería salir más, hacer deporte y acostarme antes. Sé que tienen buenas intenciones, pero a veces sus recomendaciones me producen más agobio que tranquilidad.</p><p>El otro día, una amiga me dijo que tenía que organizarme mejor. Probablemente tenía razón, pero me molestó que diera por sentado que no lo había intentado. En cambio, otro amigo me preguntó cómo era mi jornada y qué dificultades encontraba. Después me sugirió que empezáramos a dar un paseo juntos dos tardes a la semana.</p><p>No era un consejo especialmente original. Sin embargo, me pareció mucho más útil que los anteriores porque no me exigía transformar mi vida de un día para otro. Además, mi amigo estaba dispuesto a acompañarme.</p><p>Creo que, cuando alguien atraviesa una etapa complicada, no siempre necesita que le expliquemos lo que debe hacer. A veces resulta más importante escuchar, comprender sus circunstancias y ayudarle a encontrar una solución que pueda llevar a la práctica.</p>"
+      },
+      "activityOrder": [
+        {
+          "title": "1. Elige la estructura correcta",
+          "open": false
+        },
+        {
+          "title": "2. Completa los diálogos",
+          "open": false
+        },
+        {
+          "title": "3. Identifica la intención",
+          "open": false
+        },
+        {
+          "title": "4. Reformula el consejo",
+          "open": true
+        },
+        {
+          "title": "5. Detecta y corrige el error",
+          "open": true
+        },
+        {
+          "title": "6. Comprensión lectora",
+          "open": false
+        },
+        {
+          "title": "7. Mediación del griego al español",
+          "open": true
+        },
+        {
+          "title": "8. El consejo más adecuado",
+          "open": false
+        },
+        {
+          "title": "9. Resuelve las situaciones",
+          "open": true
+        },
+        {
+          "title": "10. Autoevaluación",
+          "open": false
         }
       ]
     },
     "imperfecto": {
-      "blocks": "<section class=\"lesson-block\"><h2>Formación</h2><p>Quita <strong>-ron</strong> de la tercera persona del plural del pretérito indefinido: hablaron → habla-, comieron → comie-, vivieron → vivie-. Añade las terminaciones en -ra o -se.</p><div style=\"overflow-x:auto\"><table><thead><tr><th>Persona</th><th>Hablar</th><th>Comer</th><th>Vivir</th></tr></thead><tbody><tr><td>yo</td><td>hablara / hablase</td><td>comiera / comiese</td><td>viviera / viviese</td></tr><tr><td>tú</td><td>hablaras / hablases</td><td>comieras / comieses</td><td>vivieras / vivieses</td></tr><tr><td>él / ella / usted</td><td>hablara / hablase</td><td>comiera / comiese</td><td>viviera / viviese</td></tr><tr><td>nosotros/as</td><td>habláramos / hablásemos</td><td>comiéramos / comiésemos</td><td>viviéramos / viviésemos</td></tr><tr><td>vosotros/as</td><td>hablarais / hablaseis</td><td>comierais / comieseis</td><td>vivierais / vivieseis</td></tr><tr><td>ellos / ellas / ustedes</td><td>hablaran / hablasen</td><td>comieran / comiesen</td><td>vivieran / viviesen</td></tr></tbody></table></div><h3>Irregulares</h3><p>Tuvieron → tuviera; fueron → fuera; dijeron → dijera; durmieron → durmiera; leyeron → leyera. También son válidas las formas en -se en estos usos del subjuntivo.</p><h2>Usos</h2><div style=\"overflow-x:auto\"><table><thead><tr><th>Valor</th><th>Ejemplo</th></tr></thead><tbody><tr><td>Pasado</td><td>Me sorprendió que estuvieras allí.</td></tr><tr><td>Posterioridad respecto al pasado</td><td>Me pidió que volviera mañana.</td></tr><tr><td>Deseo o cortesía</td><td>Me gustaría que me ayudaras.</td></tr><tr><td>Hipótesis</td><td>Si tuviera tiempo, iría contigo.</td></tr></tbody></table></div></section>",
+      "blocks": "<section class=\"lesson-block\"><h2>Formación</h2><p>Elimina <strong>-ron</strong> de la tercera persona del plural del pretérito indefinido y añade las terminaciones.</p><div class=\"example\" style=\"display:flex;flex-wrap:wrap;gap:1rem;align-items:center\"><strong>habla<span style=\"color:#b94c43\">ron</span></strong><span>→</span><strong>habla-</strong><span>→</span><strong style=\"color:#36836c\">hablara</strong><strong style=\"color:#527ba3\">hablase</strong></div><div class=\"example\" style=\"display:flex;flex-wrap:wrap;gap:1rem;align-items:center\"><strong>comie<span style=\"color:#b94c43\">ron</span></strong><span>→</span><strong>comie-</strong><span>→</span><strong style=\"color:#36836c\">comiera</strong><strong style=\"color:#527ba3\">comiese</strong></div><div class=\"example\" style=\"display:flex;flex-wrap:wrap;gap:1rem;align-items:center\"><strong>vivie<span style=\"color:#b94c43\">ron</span></strong><span>→</span><strong>vivie-</strong><span>→</span><strong style=\"color:#36836c\">viviera</strong><strong style=\"color:#527ba3\">viviese</strong></div><div style=\"overflow-x:auto\"><table><thead><tr><th>Persona</th><th>Hablar</th><th>Comer</th><th>Vivir</th></tr></thead><tbody><tr><td>yo</td><td>hablara / hablase</td><td>comiera / comiese</td><td>viviera / viviese</td></tr><tr><td>tú</td><td>hablaras / hablases</td><td>comieras / comieses</td><td>vivieras / vivieses</td></tr><tr><td>él / ella / usted</td><td>hablara / hablase</td><td>comiera / comiese</td><td>viviera / viviese</td></tr><tr><td>nosotros/as</td><td>habláramos / hablásemos</td><td>comiéramos / comiésemos</td><td>viviéramos / viviésemos</td></tr><tr><td>vosotros/as</td><td>hablarais / hablaseis</td><td>comierais / comieseis</td><td>vivierais / vivieseis</td></tr><tr><td>ellos / ustedes</td><td>hablaran / hablasen</td><td>comieran / comiesen</td><td>vivieran / viviesen</td></tr></tbody></table></div><p>En estos usos del subjuntivo ambas terminaciones son equivalentes. Las formas en -ra son más frecuentes. Atención a la tilde en nosotros.</p><h2>Verbos irregulares</h2><div style=\"overflow-x:auto\"><table><thead><tr><th>Infinitivo</th><th>Indefinido (ellos)</th><th>Imperfecto de subjuntivo (yo)</th></tr></thead><tbody><tr><td>Tener</td><td>tuvieron</td><td>tuviera / tuviese</td></tr><tr><td>Estar</td><td>estuvieron</td><td>estuviera / estuviese</td></tr><tr><td>Andar</td><td>anduvieron</td><td>anduviera / anduviese</td></tr><tr><td>Poder</td><td>pudieron</td><td>pudiera / pudiese</td></tr><tr><td>Poner</td><td>pusieron</td><td>pusiera / pusiese</td></tr><tr><td>Saber</td><td>supieron</td><td>supiera / supiese</td></tr><tr><td>Querer</td><td>quisieron</td><td>quisiera / quisiese</td></tr><tr><td>Hacer</td><td>hicieron</td><td>hiciera / hiciese</td></tr><tr><td>Venir</td><td>vinieron</td><td>viniera / viniese</td></tr><tr><td>Decir</td><td>dijeron</td><td>dijera / dijese</td></tr><tr><td>Traer</td><td>trajeron</td><td>trajera / trajese</td></tr><tr><td>Conducir</td><td>condujeron</td><td>condujera / condujese</td></tr><tr><td>Ser / ir</td><td>fueron</td><td>fuera / fuese</td></tr><tr><td>Dar</td><td>dieron</td><td>diera / diese</td></tr><tr><td>Haber</td><td>hubieron</td><td>hubiera / hubiese</td></tr><tr><td>Dormir</td><td>durmieron</td><td>durmiera / durmiese</td></tr><tr><td>Pedir</td><td>pidieron</td><td>pidiera / pidiese</td></tr><tr><td>Sentir</td><td>sintieron</td><td>sintiera / sintiese</td></tr><tr><td>Preferir</td><td>prefirieron</td><td>prefiriera / prefiriese</td></tr><tr><td>Leer</td><td>leyeron</td><td>leyera / leyese</td></tr><tr><td>Oír</td><td>oyeron</td><td>oyera / oyese</td></tr><tr><td>Construir</td><td>construyeron</td><td>construyera / construyese</td></tr></tbody></table></div><h3>Conjugador</h3><div data-conjugator></div></section><section class=\"lesson-block\"><h2>Usos</h2><div style=\"overflow-x:auto\"><table><thead><tr><th>Presente</th><th>Pasado</th></tr></thead><tbody><tr><td>Quiero que vengas.</td><td>Quería que vinieras.</td></tr><tr><td>Te aconsejo que descanses.</td><td>Te aconsejé que descansaras.</td></tr><tr><td>Me alegra que estés aquí.</td><td>Me alegró que estuvieras allí.</td></tr><tr><td>Te pido que esperes.</td><td>Te pedí que esperaras.</td></tr></tbody></table></div><h3>Deseos y peticiones atenuadas</h3><div style=\"overflow-x:auto\"><table><thead><tr><th>Ejemplo</th><th>Función</th></tr></thead><tbody><tr><td>Me gustaría que vinieras mañana.</td><td>Deseo</td></tr><tr><td>Preferiría que no fumaras aquí.</td><td>Preferencia</td></tr><tr><td>¿Te importaría que abriera la ventana?</td><td>Petición de permiso</td></tr><tr><td>Sería conveniente que descansaras.</td><td>Recomendación</td></tr><tr><td>¿Y si fuéramos a caminar?</td><td>Propuesta</td></tr></tbody></table></div><h3>Hipótesis</h3><div class=\"past-cards\"><div class=\"example\"><strong>Si tuviera más tiempo</strong><p>Imperfecto de subjuntivo</p></div><div class=\"example\"><strong>haría más ejercicio.</strong><p>Condicional simple</p></div></div><p>Si viviera cerca del trabajo, iría andando. Si pudieras elegir, ¿qué actividad practicarías?</p><h3>Deseos poco probables o contrarios a la realidad</h3><div style=\"overflow-x:auto\"><table><thead><tr><th>Situación</th><th>Deseo</th></tr></thead><tbody><tr><td>No tengo tiempo.</td><td>Ojalá tuviera más tiempo.</td></tr><tr><td>Vivo lejos.</td><td>Ojalá viviera más cerca.</td></tr><tr><td>No puedo acompañarte.</td><td>Ojalá pudiera acompañarte.</td></tr><tr><td>Mañana probablemente lloverá.</td><td>Ojalá no lloviera mañana.</td></tr></tbody></table></div><h2>No siempre expresa pasado</h2><div class=\"past-cards\"><div class=\"example\" style=\"border-top:4px solid #527ba3\"><strong>PASADO</strong><p>Me alegró que vinieras ayer.</p></div><div class=\"example\" style=\"border-top:4px solid #36836c\"><strong>PRESENTE</strong><p>Ojalá estuvieras aquí ahora.</p></div><div class=\"example\" style=\"border-top:4px solid #bc8a42\"><strong>FUTURO</strong><p>Me gustaría que vinieras mañana.</p></div></div><p>La interpretación temporal depende de la construcción y del contexto.</p><h2>Contraste con el griego</h2><div style=\"overflow-x:auto\"><table><thead><tr><th>Griego</th><th>Español</th></tr></thead><tbody><tr><td>Ήθελα να έρθεις.</td><td>Quería que vinieras.</td></tr><tr><td>Σου πρότεινα να ξεκουραστείς.</td><td>Te sugerí que descansaras.</td></tr><tr><td>Θα ήθελα να με βοηθήσεις.</td><td>Me gustaría que me ayudaras.</td></tr><tr><td>Αν είχα χρόνο, θα πήγαινα.</td><td>Si tuviera tiempo, iría.</td></tr><tr><td>Μακάρι να ήσουν εδώ.</td><td>Ojalá estuvieras aquí.</td></tr><tr><td>Τι θα έλεγες να πηγαίναμε μια βόλτα;</td><td>¿Y si diéramos un paseo?</td></tr></tbody></table></div></section>",
       "exerciseTitle": "Ejercicios",
       "exerciseNote": "Responde y pulsa «Corregir respuestas».",
       "questions": [
         {
           "type": "gap",
-          "q": "Escribe la primera persona del plural del imperfecto de subjuntivo de tener.",
+          "q": "hablaron → primera persona del singular del imperfecto de subjuntivo.",
           "answers": [
-            "tuviéramos",
-            "tuviésemos"
+            "hablara",
+            "hablase"
           ],
-          "ex": "Tuvieron → tuviéramos/tuviésemos."
+          "ex": "Elimina -ron y añade -ra o -se."
         },
         {
           "type": "gap",
-          "q": "Escribe la tercera persona del singular del imperfecto de subjuntivo de dormir.",
+          "q": "comieron → primera persona del singular del imperfecto de subjuntivo.",
+          "answers": [
+            "comiera",
+            "comiese"
+          ],
+          "ex": "Elimina -ron y añade -ra o -se."
+        },
+        {
+          "type": "gap",
+          "q": "escribieron → primera persona del singular del imperfecto de subjuntivo.",
+          "answers": [
+            "escribiera",
+            "escribiese"
+          ],
+          "ex": "Elimina -ron y añade -ra o -se."
+        },
+        {
+          "type": "gap",
+          "q": "tuvieron → primera persona del singular del imperfecto de subjuntivo.",
+          "answers": [
+            "tuviera",
+            "tuviese"
+          ],
+          "ex": "Elimina -ron y añade -ra o -se."
+        },
+        {
+          "type": "gap",
+          "q": "hicieron → primera persona del singular del imperfecto de subjuntivo.",
+          "answers": [
+            "hiciera",
+            "hiciese"
+          ],
+          "ex": "Elimina -ron y añade -ra o -se."
+        },
+        {
+          "type": "gap",
+          "q": "dijeron → primera persona del singular del imperfecto de subjuntivo.",
+          "answers": [
+            "dijera",
+            "dijese"
+          ],
+          "ex": "Elimina -ron y añade -ra o -se."
+        },
+        {
+          "type": "gap",
+          "q": "pudieron → primera persona del singular del imperfecto de subjuntivo.",
+          "answers": [
+            "pudiera",
+            "pudiese"
+          ],
+          "ex": "Elimina -ron y añade -ra o -se."
+        },
+        {
+          "type": "gap",
+          "q": "fueron → primera persona del singular del imperfecto de subjuntivo.",
+          "answers": [
+            "fuera",
+            "fuese"
+          ],
+          "ex": "Elimina -ron y añade -ra o -se."
+        },
+        {
+          "type": "gap",
+          "q": "durmieron → primera persona del singular del imperfecto de subjuntivo.",
           "answers": [
             "durmiera",
             "durmiese"
           ],
-          "ex": "Durmieron → durmiera/durmiese."
+          "ex": "Elimina -ron y añade -ra o -se."
+        },
+        {
+          "type": "gap",
+          "q": "pidieron → primera persona del singular del imperfecto de subjuntivo.",
+          "answers": [
+            "pidiera",
+            "pidiese"
+          ],
+          "ex": "Elimina -ron y añade -ra o -se."
+        },
+        {
+          "type": "gap",
+          "q": "leyeron → primera persona del singular del imperfecto de subjuntivo.",
+          "answers": [
+            "leyera",
+            "leyese"
+          ],
+          "ex": "Elimina -ron y añade -ra o -se."
+        },
+        {
+          "type": "gap",
+          "q": "trajeron → primera persona del singular del imperfecto de subjuntivo.",
+          "answers": [
+            "trajera",
+            "trajese"
+          ],
+          "ex": "Elimina -ron y añade -ra o -se."
+        },
+        {
+          "type": "gap",
+          "q": "El entrenador nos pidió que ___ (hacer, nosotros) el calentamiento.",
+          "answers": [
+            "hiciéramos",
+            "hiciésemos"
+          ],
+          "ex": "Ambas variantes del imperfecto de subjuntivo son válidas."
+        },
+        {
+          "type": "gap",
+          "q": "Me gustaría que vosotros ___ (venir) a la excursión.",
+          "answers": [
+            "vinierais",
+            "vinieseis"
+          ],
+          "ex": "Ambas variantes del imperfecto de subjuntivo son válidas."
+        },
+        {
+          "type": "gap",
+          "q": "Nos sorprendió que Ana ___ (saber) tanto sobre nutrición.",
+          "answers": [
+            "supiera",
+            "supiese"
+          ],
+          "ex": "Ambas variantes del imperfecto de subjuntivo son válidas."
+        },
+        {
+          "type": "gap",
+          "q": "La profesora quería que todos ___ (participar) en el debate.",
+          "answers": [
+            "participaran",
+            "participasen"
+          ],
+          "ex": "Ambas variantes del imperfecto de subjuntivo son válidas."
+        },
+        {
+          "type": "gap",
+          "q": "¿Te importaría que yo ___ (poner) música?",
+          "answers": [
+            "pusiera",
+            "pusiese"
+          ],
+          "ex": "Ambas variantes del imperfecto de subjuntivo son válidas."
+        },
+        {
+          "type": "gap",
+          "q": "Ojalá nosotros ___ (poder) reunirnos más a menudo.",
+          "answers": [
+            "pudiéramos",
+            "pudiésemos"
+          ],
+          "ex": "Ambas variantes del imperfecto de subjuntivo son válidas."
+        },
+        {
+          "type": "gap",
+          "q": "Me recomendaron que ___ (dormir, yo) más.",
+          "answers": [
+            "durmiera",
+            "durmiese"
+          ],
+          "ex": "Ambas variantes del imperfecto de subjuntivo son válidas."
+        },
+        {
+          "type": "gap",
+          "q": "Preferiría que tú me ___ (decir) la verdad.",
+          "answers": [
+            "dijeras",
+            "dijeses"
+          ],
+          "ex": "Ambas variantes del imperfecto de subjuntivo son válidas."
+        },
+        {
+          "type": "gap",
+          "q": "Era necesario que vosotros ___ (traer) vuestra documentación.",
+          "answers": [
+            "trajerais",
+            "trajeseis"
+          ],
+          "ex": "Ambas variantes del imperfecto de subjuntivo son válidas."
+        },
+        {
+          "type": "gap",
+          "q": "El monitor quería que los participantes ___ (estar) preparados.",
+          "answers": [
+            "estuvieran",
+            "estuviesen"
+          ],
+          "ex": "Ambas variantes del imperfecto de subjuntivo son válidas."
+        },
+        {
+          "type": "gap",
+          "q": "Si tú ___ (querer), podríamos organizarlo juntos.",
+          "answers": [
+            "quisieras",
+            "quisieses"
+          ],
+          "ex": "Ambas variantes del imperfecto de subjuntivo son válidas."
+        },
+        {
+          "type": "gap",
+          "q": "Nos pidió que ___ (leer, nosotros) las instrucciones.",
+          "answers": [
+            "leyéramos",
+            "leyésemos"
+          ],
+          "ex": "Ambas variantes del imperfecto de subjuntivo son válidas."
+        },
+        {
+          "type": "gap",
+          "q": "tuvieras → variante equivalente, misma persona y número.",
+          "answers": [
+            "tuvieses"
+          ],
+          "ex": "Conserva la persona y el número."
+        },
+        {
+          "type": "gap",
+          "q": "hiciésemos → variante equivalente, misma persona y número.",
+          "answers": [
+            "hiciéramos"
+          ],
+          "ex": "Conserva la persona y el número."
+        },
+        {
+          "type": "gap",
+          "q": "vinieran → variante equivalente, misma persona y número.",
+          "answers": [
+            "viniesen"
+          ],
+          "ex": "Conserva la persona y el número."
+        },
+        {
+          "type": "gap",
+          "q": "pudieseis → variante equivalente, misma persona y número.",
+          "answers": [
+            "pudierais"
+          ],
+          "ex": "Conserva la persona y el número."
+        },
+        {
+          "type": "gap",
+          "q": "fuéramos → variante equivalente, misma persona y número.",
+          "answers": [
+            "fuésemos"
+          ],
+          "ex": "Conserva la persona y el número."
+        },
+        {
+          "type": "gap",
+          "q": "dijese → variante equivalente, misma persona y número.",
+          "answers": [
+            "dijera"
+          ],
+          "ex": "Conserva la persona y el número."
+        },
+        {
+          "type": "gap",
+          "q": "sintieras → variante equivalente, misma persona y número.",
+          "answers": [
+            "sintieses"
+          ],
+          "ex": "Conserva la persona y el número."
+        },
+        {
+          "type": "gap",
+          "q": "leyeran → variante equivalente, misma persona y número.",
+          "answers": [
+            "leyesen"
+          ],
+          "ex": "Conserva la persona y el número."
+        },
+        {
+          "type": "gap",
+          "q": "durmiésemos → variante equivalente, misma persona y número.",
+          "answers": [
+            "durmiéramos"
+          ],
+          "ex": "Conserva la persona y el número."
+        },
+        {
+          "type": "gap",
+          "q": "supierais → variante equivalente, misma persona y número.",
+          "answers": [
+            "supieseis"
+          ],
+          "ex": "Conserva la persona y el número."
         },
         {
           "type": "choice",
-          "q": "En «Me pidió que regresara al día siguiente», regresar es…",
+          "q": "Me sorprendió que estuvieras ayer en la reunión.",
           "options": [
-            "Anterior a la petición",
-            "Posterior a la petición",
-            "Necesariamente simultáneo a la petición"
+            "Pasado",
+            "Presente",
+            "Futuro"
+          ],
+          "answer": 0,
+          "ex": "Ayer sitúa la acción en el pasado."
+        },
+        {
+          "type": "choice",
+          "q": "Ojalá tuviera ahora más tiempo libre.",
+          "options": [
+            "Pasado",
+            "Presente",
+            "Futuro"
           ],
           "answer": 1,
-          "ex": "Al día siguiente indica posterioridad respecto a la petición."
+          "ex": "Deseo sobre la situación actual."
+        },
+        {
+          "type": "choice",
+          "q": "Me gustaría que vinieras mañana.",
+          "options": [
+            "Pasado",
+            "Presente",
+            "Futuro"
+          ],
+          "answer": 2,
+          "ex": "Mañana indica futuro."
+        },
+        {
+          "type": "choice",
+          "q": "Lamentó que su hermano no pudiera acompañarlo el sábado pasado.",
+          "options": [
+            "Pasado",
+            "Presente",
+            "Futuro"
+          ],
+          "answer": 0,
+          "ex": "El sábado pasado sitúa la acción."
+        },
+        {
+          "type": "choice",
+          "q": "Si ahora viviera más cerca, no necesitaría el coche.",
+          "options": [
+            "Pasado",
+            "Presente",
+            "Futuro"
+          ],
+          "answer": 1,
+          "ex": "Hipótesis actual."
+        },
+        {
+          "type": "choice",
+          "q": "Sería conveniente que presentarais la solicitud la semana próxima.",
+          "options": [
+            "Pasado",
+            "Presente",
+            "Futuro"
+          ],
+          "answer": 2,
+          "ex": "Recomendación futura."
+        },
+        {
+          "type": "choice",
+          "q": "Me molestó que llegaras tarde anoche.",
+          "options": [
+            "Pasado",
+            "Presente",
+            "Futuro"
+          ],
+          "answer": 0,
+          "ex": "Anoche indica pasado."
+        },
+        {
+          "type": "choice",
+          "q": "¿Y si organizáramos una excursión el próximo domingo?",
+          "options": [
+            "Pasado",
+            "Presente",
+            "Futuro"
+          ],
+          "answer": 2,
+          "ex": "Propuesta futura."
+        },
+        {
+          "type": "choice",
+          "q": "Me gustaría que me acompañaras a la reunión.",
+          "options": [
+            "Deseo",
+            "Reproche por un hecho pasado",
+            "Obligación legal"
+          ],
+          "answer": 0,
+          "ex": "Expresa una situación deseada."
+        },
+        {
+          "type": "choice",
+          "q": "¿Te importaría que utilizara tu ordenador?",
+          "options": [
+            "Consejo",
+            "Petición de permiso",
+            "Constatación"
+          ],
+          "answer": 1,
+          "ex": "Solicita autorización."
+        },
+        {
+          "type": "choice",
+          "q": "Si tuviera suficiente dinero, viajaría más.",
+          "options": [
+            "Recuerdo",
+            "Predicción segura",
+            "Hipótesis"
+          ],
+          "answer": 2,
+          "ex": "Imagina una alternativa."
+        },
+        {
+          "type": "choice",
+          "q": "¿Y si buscáramos una actividad diferente?",
+          "options": [
+            "Propuesta",
+            "Prohibición",
+            "Queja"
+          ],
+          "answer": 0,
+          "ex": "Invita a considerar una alternativa."
+        },
+        {
+          "type": "choice",
+          "q": "Me alegró que aprobaras el examen.",
+          "options": [
+            "Deseo futuro",
+            "Reacción emocional ante un hecho pasado",
+            "Petición"
+          ],
+          "answer": 1,
+          "ex": "Expresa una emoción pasada."
+        },
+        {
+          "type": "choice",
+          "q": "Sería recomendable que reservarais con antelación.",
+          "options": [
+            "Constatación",
+            "Promesa",
+            "Recomendación"
+          ],
+          "answer": 2,
+          "ex": "Presenta una acción como conveniente."
+        },
+        {
+          "type": "choice",
+          "q": "Ojalá pudiera estar contigo ahora.",
+          "options": [
+            "Orden",
+            "Deseo contrario a la situación actual",
+            "Explicación de un hecho pasado"
+          ],
+          "answer": 1,
+          "ex": "Desea algo que actualmente no puede hacer."
+        },
+        {
+          "type": "choice",
+          "q": "El responsable exigió que todos respetaran las normas.",
+          "options": [
+            "Exigencia pasada",
+            "Propuesta de ocio",
+            "Deseo personal"
+          ],
+          "answer": 0,
+          "ex": "Exigencia desde el pasado."
         },
         {
           "type": "gap",
-          "q": "Poner, vosotros: imperfecto de subjuntivo.",
+          "q": "Me gustaría que hacieras más ejercicio. Corrige solo el verbo incorrecto.",
           "answers": [
-            "pusierais",
-            "pusieseis"
+            "hicieras",
+            "hicieses"
           ],
-          "ex": "Pusieron → pusierais/pusieseis."
+          "ex": "Hicieron → hicie-."
         },
         {
           "type": "gap",
-          "q": "Leer, ellos: imperfecto de subjuntivo.",
+          "q": "Ojalá teniera más tiempo. Corrige solo el verbo incorrecto.",
           "answers": [
-            "leyeran",
-            "leyesen"
+            "tuviera",
+            "tuviese"
           ],
-          "ex": "Leyeron → leyeran/leyesen."
+          "ex": "Tuvieron → tuvie-."
         },
         {
           "type": "gap",
-          "q": "Preferir, tú: imperfecto de subjuntivo.",
+          "q": "Nos pidió que deciéramos la verdad. Corrige solo el verbo incorrecto.",
           "answers": [
-            "prefirieras",
-            "prefirieses"
+            "dijéramos",
+            "dijésemos"
           ],
-          "ex": "Prefirieron → prefirieras/prefirieses."
+          "ex": "Dijeron → dije-."
         },
         {
           "type": "gap",
-          "q": "Ir, nosotros: imperfecto de subjuntivo.",
+          "q": "Preferiría que vosotros venierais antes. Corrige solo el verbo incorrecto.",
           "answers": [
-            "fuéramos",
-            "fuésemos"
+            "vinierais",
+            "vinieseis"
           ],
-          "ex": "Fueron → fuéramos/fuésemos."
+          "ex": "Vinieron → vinie-."
         },
         {
           "type": "gap",
-          "q": "Me gustaría que me ____ (acompañar, tú; imperfecto de subjuntivo).",
+          "q": "Quería que durmiesemos más. Corrige solo el verbo incorrecto.",
           "answers": [
-            "acompañaras",
-            "acompañases"
+            "durmiésemos",
+            "durmiéramos"
           ],
-          "ex": "El condicional atenúa el deseo."
+          "ex": "Falta la tilde."
+        },
+        {
+          "type": "gap",
+          "q": "Si sabiera la respuesta, te la diría. Corrige solo el verbo incorrecto.",
+          "answers": [
+            "supiera",
+            "supiese"
+          ],
+          "ex": "Supieron → supie-."
+        },
+        {
+          "type": "gap",
+          "q": "Nos aconsejó que pidieramos información. Corrige solo el verbo incorrecto.",
+          "answers": [
+            "pidiéramos",
+            "pidiésemos"
+          ],
+          "ex": "Nosotros lleva tilde."
+        },
+        {
+          "type": "gap",
+          "q": "Me gustaría que leieras este artículo. Corrige solo el verbo incorrecto.",
+          "answers": [
+            "leyeras",
+            "leyeses"
+          ],
+          "ex": "Leyeron → leye-."
+        },
+        {
+          "type": "choice",
+          "q": "¿Por qué aceptaba Marcos tantas tareas?",
+          "options": [
+            "Quería demostrar su capacidad.",
+            "Sus compañeros se negaban a trabajar.",
+            "No tenía obligaciones."
+          ],
+          "answer": 0,
+          "ex": "Consideraba prioritario demostrar su capacidad."
+        },
+        {
+          "type": "choice",
+          "q": "¿Qué le impedía seguir los consejos?",
+          "options": [
+            "Falta de confianza en sus conocimientos.",
+            "Miedo a parecer poco comprometido.",
+            "Ausencia de alternativas profesionales."
+          ],
+          "answer": 1,
+          "ex": "Temía la interpretación de sus superiores."
+        },
+        {
+          "type": "choice",
+          "q": "¿Qué pretendía la propuesta?",
+          "options": [
+            "Reducir todos los objetivos.",
+            "Eliminar la comunicación.",
+            "Distribuir mejor las tareas y establecer límites."
+          ],
+          "answer": 2,
+          "ex": "Reorganizar el trabajo."
+        },
+        {
+          "type": "choice",
+          "q": "¿Cómo reaccionó inicialmente?",
+          "options": [
+            "Con escepticismo.",
+            "Con entusiasmo inmediato.",
+            "Con indiferencia absoluta."
+          ],
+          "answer": 0,
+          "ex": "Dudaba de que funcionara."
+        },
+        {
+          "type": "choice",
+          "q": "«Si volviera a encontrarse en aquella situación»: ¿qué expresa volviera?",
+          "options": [
+            "Acción ya sucedida",
+            "Hipótesis sobre una posible situación futura",
+            "Orden"
+          ],
+          "answer": 1,
+          "ex": "Imagina una situación semejante."
+        },
+        {
+          "type": "choice",
+          "q": "¿Cuál es la conclusión principal?",
+          "options": [
+            "La productividad exige más horas.",
+            "Hay que evitar la colaboración.",
+            "El compromiso es compatible con límites razonables."
+          ],
+          "answer": 2,
+          "ex": "Se mantienen los objetivos y mejoran las condiciones."
+        },
+        {
+          "type": "choice",
+          "q": "«Su familia quería que dedicara más tiempo…».",
+          "options": [
+            "Deseo",
+            "Duda",
+            "Temor"
+          ],
+          "answer": 0,
+          "ex": "Querer expresa deseo."
+        },
+        {
+          "type": "choice",
+          "q": "«Temía que sus superiores interpretaran…».",
+          "options": [
+            "Propuesta",
+            "Temor",
+            "Hipótesis"
+          ],
+          "answer": 1,
+          "ex": "Temer expresa temor."
+        },
+        {
+          "type": "choice",
+          "q": "«Propuso que el equipo distribuyera…».",
+          "options": [
+            "Propuesta",
+            "Constatación",
+            "Alegría"
+          ],
+          "answer": 0,
+          "ex": "Proponer expresa propuesta."
+        },
+        {
+          "type": "choice",
+          "q": "«Dudó de que aquella iniciativa funcionara».",
+          "options": [
+            "Deseo",
+            "Certeza",
+            "Duda"
+          ],
+          "answer": 2,
+          "ex": "Dudar expresa duda."
+        },
+        {
+          "type": "choice",
+          "q": "«Si volviera a encontrarse…».",
+          "options": [
+            "Petición",
+            "Hipótesis",
+            "Orden"
+          ],
+          "answer": 1,
+          "ex": "Si introduce una condición hipotética."
+        },
+        {
+          "type": "gap",
+          "q": "Si yo ___ (tener) más tiempo libre, aprendería otro idioma.",
+          "answers": [
+            "tuviera",
+            "tuviese"
+          ],
+          "ex": "Condición hipotética: imperfecto de subjuntivo."
+        },
+        {
+          "type": "gap",
+          "q": "Si tuviera más tiempo libre, ___ (aprender, yo) otro idioma.",
+          "answers": [
+            "aprendería"
+          ],
+          "ex": "Consecuencia hipotética: condicional simple."
+        },
+        {
+          "type": "gap",
+          "q": "Si nosotros ___ (vivir) cerca del mar, iríamos a pasear todos los días.",
+          "answers": [
+            "viviéramos",
+            "viviésemos"
+          ],
+          "ex": "Condición hipotética: imperfecto de subjuntivo."
+        },
+        {
+          "type": "gap",
+          "q": "Si viviéramos cerca del mar, ___ (ir, nosotros) a pasear todos los días.",
+          "answers": [
+            "iríamos"
+          ],
+          "ex": "Consecuencia hipotética: condicional simple."
+        },
+        {
+          "type": "gap",
+          "q": "Si tú ___ (poder) cambiar de horario, ¿qué horario elegirías?",
+          "answers": [
+            "pudieras",
+            "pudieses"
+          ],
+          "ex": "Condición hipotética: imperfecto de subjuntivo."
+        },
+        {
+          "type": "gap",
+          "q": "Si pudieras cambiar de horario, ¿qué horario ___ (elegir, tú)?",
+          "answers": [
+            "elegirías"
+          ],
+          "ex": "Consecuencia hipotética: condicional simple."
+        },
+        {
+          "type": "gap",
+          "q": "Si ellos ___ (disponer) de mejores instalaciones, practicarían más deporte.",
+          "answers": [
+            "dispusieran",
+            "dispusiesen"
+          ],
+          "ex": "Condición hipotética: imperfecto de subjuntivo."
+        },
+        {
+          "type": "gap",
+          "q": "Si dispusieran de mejores instalaciones, ___ (practicar, ellos) más deporte.",
+          "answers": [
+            "practicarían"
+          ],
+          "ex": "Consecuencia hipotética: condicional simple."
+        },
+        {
+          "type": "gap",
+          "q": "Si vosotros ___ (organizar) mejor vuestro tiempo, tendríais más oportunidades.",
+          "answers": [
+            "organizarais",
+            "organizaseis"
+          ],
+          "ex": "Condición hipotética: imperfecto de subjuntivo."
+        },
+        {
+          "type": "gap",
+          "q": "Si organizarais mejor vuestro tiempo, ___ (tener, vosotros) más oportunidades.",
+          "answers": [
+            "tendríais"
+          ],
+          "ex": "Consecuencia hipotética: condicional simple."
+        },
+        {
+          "type": "gap",
+          "q": "Si Ana ___ (saber) conducir, no dependería tanto del transporte público.",
+          "answers": [
+            "supiera",
+            "supiese"
+          ],
+          "ex": "Condición hipotética: imperfecto de subjuntivo."
+        },
+        {
+          "type": "gap",
+          "q": "Si Ana supiera conducir, no ___ (depender) tanto del transporte público.",
+          "answers": [
+            "dependería"
+          ],
+          "ex": "Consecuencia hipotética: condicional simple."
+        },
+        {
+          "type": "choice",
+          "q": "¿De qué forma se obtiene la base?",
+          "options": [
+            "Tercera persona plural del indefinido",
+            "Primera persona presente",
+            "Infinitivo"
+          ],
+          "answer": 0,
+          "ex": "Se elimina -ron."
+        },
+        {
+          "type": "choice",
+          "q": "¿Cuál es la forma correcta?",
+          "options": [
+            "Haciera",
+            "Hiciera",
+            "Haciese"
+          ],
+          "answer": 1,
+          "ex": "Hicieron → hiciera."
+        },
+        {
+          "type": "choice",
+          "q": "¿Qué forma equivale a tuviéramos?",
+          "options": [
+            "Tuviéseis",
+            "Tuviésen",
+            "Tuviésemos"
+          ],
+          "answer": 2,
+          "ex": "Primera persona plural."
+        },
+        {
+          "type": "choice",
+          "q": "Me gustaría que vosotros ___ conmigo.",
+          "options": [
+            "vinierais",
+            "vendríais",
+            "vinisteis"
+          ],
+          "answer": 0,
+          "ex": "Imperfecto de subjuntivo."
+        },
+        {
+          "type": "choice",
+          "q": "Si ___ más tiempo, haría ejercicio.",
+          "options": [
+            "tendría",
+            "tuviera",
+            "tendré"
+          ],
+          "answer": 1,
+          "ex": "Condición hipotética."
+        },
+        {
+          "type": "choice",
+          "q": "¿Qué oración se refiere al futuro?",
+          "options": [
+            "Me alegró que vinieras ayer.",
+            "Ojalá estuvieras aquí ahora.",
+            "Me gustaría que vinieras mañana."
+          ],
+          "answer": 2,
+          "ex": "Mañana indica futuro."
+        },
+        {
+          "type": "choice",
+          "q": "¿Cuál es la forma correcta de nosotros?",
+          "options": [
+            "Dijeramos",
+            "Dijéramos",
+            "Dijieramos"
+          ],
+          "answer": 1,
+          "ex": "Dije- con tilde."
+        },
+        {
+          "type": "choice",
+          "q": "¿Te importaría que ___ la ventana?",
+          "options": [
+            "abriera yo",
+            "abriría yo",
+            "abrí yo"
+          ],
+          "answer": 0,
+          "ex": "Petición atenuada."
+        },
+        {
+          "type": "choice",
+          "q": "Μακάρι να ήσουν εδώ.",
+          "options": [
+            "Ojalá estarías aquí.",
+            "Ojalá estuviste aquí.",
+            "Ojalá estuvieras aquí."
+          ],
+          "answer": 2,
+          "ex": "Deseo presente."
+        },
+        {
+          "type": "choice",
+          "q": "¿Qué expresa «¿Y si fuéramos al gimnasio?»?",
+          "options": [
+            "Constatación",
+            "Propuesta",
+            "Prohibición"
+          ],
+          "answer": 1,
+          "ex": "Invita a considerar una actividad."
+        },
+        {
+          "type": "choice",
+          "q": "El entrenador quería que todos ___ preparados.",
+          "options": [
+            "estuvieron",
+            "estarían",
+            "estuvieran"
+          ],
+          "answer": 2,
+          "ex": "Querer en pasado introduce aquí imperfecto."
+        },
+        {
+          "type": "choice",
+          "q": "¿Cuál es correcta?",
+          "options": [
+            "Siempre expresa pasado.",
+            "Puede referirse al pasado, presente o futuro.",
+            "Solo se usa en condicionales."
+          ],
+          "answer": 1,
+          "ex": "Depende del contexto."
+        }
+      ],
+      "exerciseGroups": {
+        "0": "1. Del indefinido al subjuntivo",
+        "12": "2. Conjuga según el contexto",
+        "24": "3. Cambia de variante -ra / -se",
+        "34": "4. Pasado, presente o futuro",
+        "42": "5. Identifica la intención",
+        "50": "7. Detecta el error",
+        "58": "8. Comprensión lectora",
+        "69": "9. Imagina otras posibilidades",
+        "81": "12. Autoevaluación"
+      },
+      "openGroups": [
+        {
+          "title": "6. Transforma los diálogos",
+          "items": [
+            {
+              "type": "open",
+              "q": "«Quiero que descanses un poco». Cuenta lo que te dijo: Me dijo que quería que…",
+              "model": "Me dijo que quería que descansara/descansase un poco."
+            },
+            {
+              "type": "open",
+              "q": "«Te recomiendo que hables con el responsable». → Me recomendó que…",
+              "model": "Me recomendó que hablara/hablase con el responsable."
+            },
+            {
+              "type": "open",
+              "q": "«Espero que encontréis una solución». Cuenta como miembro del grupo: Esperaba que…",
+              "model": "Esperaba que encontráramos/encontrásemos una solución."
+            },
+            {
+              "type": "open",
+              "q": "«Os pido que no lleguéis tarde». → Nos pidió que…",
+              "model": "Nos pidió que no llegáramos/llegásemos tarde."
+            },
+            {
+              "type": "open",
+              "q": "«Es importante que todos participéis». → Dijo que era importante que…",
+              "model": "Dijo que era importante que todos participáramos/participásemos."
+            },
+            {
+              "type": "open",
+              "q": "«Me alegra que estés mejor». → Me dijo que le alegraba que…",
+              "model": "Me dijo que le alegraba que estuviera/estuviese mejor."
+            },
+            {
+              "type": "open",
+              "q": "«Quiero que hagas menos esfuerzos». → Me dijo que quería que…",
+              "model": "Me dijo que quería que hiciera/hiciese menos esfuerzos."
+            },
+            {
+              "type": "open",
+              "q": "«Os sugiero que probéis otra actividad». → Nos sugirió que…",
+              "model": "Nos sugirió que probáramos/probásemos otra actividad."
+            }
+          ]
+        },
+        {
+          "title": "10. Mediación del griego al español",
+          "items": [
+            {
+              "type": "open",
+              "q": "Ο προπονητής μου πρότεινε να αλλάξω το πρόγραμμα των προπονήσεών μου.",
+              "model": "Mi entrenador me sugirió que cambiara mi programa de entrenamiento."
+            },
+            {
+              "type": "open",
+              "q": "Μακάρι να είχα περισσότερο ελεύθερο χρόνο για τις δραστηριότητές μου.",
+              "model": "Ojalá tuviera más tiempo libre para mis actividades."
+            },
+            {
+              "type": "open",
+              "q": "Τι θα έλεγες να πηγαίναμε στο βουνό την Κυριακή;",
+              "model": "¿Y si fuéramos a la montaña el domingo?"
+            },
+            {
+              "type": "open",
+              "q": "Αν έμενα πιο κοντά στη δουλειά μου, θα πήγαινα με τα πόδια.",
+              "model": "Si viviera más cerca del trabajo, iría andando."
+            },
+            {
+              "type": "open",
+              "q": "Θα σε πείραζε να άνοιγα το παράθυρο;",
+              "model": "¿Te importaría que abriera la ventana?"
+            },
+            {
+              "type": "open",
+              "q": "Ήθελα τα παιδιά μου να μάθουν να φροντίζουν τον εαυτό τους.",
+              "model": "Quería que mis hijos aprendieran a cuidarse."
+            }
+          ]
+        },
+        {
+          "title": "11. Producción contextualizada",
+          "items": [
+            {
+              "type": "open",
+              "q": "Expresa un deseo sobre algo de tu vida cotidiana que quieras cambiar.",
+              "model": "Ojalá pudiera dedicar más tiempo a mis aficiones."
+            },
+            {
+              "type": "open",
+              "q": "Imagina que no tuvieras que trabajar durante un mes. ¿Qué harías?",
+              "model": "Si tuviera un mes libre, viajaría y visitaría a mis amigos."
+            },
+            {
+              "type": "open",
+              "q": "En una biblioteca, pide permiso para utilizar un enchufe junto a otra persona.",
+              "model": "¿Te importaría que utilizara ese enchufe?"
+            },
+            {
+              "type": "open",
+              "q": "Propón un plan para el fin de semana a tus amigos.",
+              "model": "¿Y si organizáramos una excursión fuera de la ciudad?"
+            },
+            {
+              "type": "open",
+              "q": "Recuerda un consejo recibido en el pasado y explica si lo seguiste.",
+              "model": "Una profesora me aconsejó que leyera novelas en español. Seguí su consejo y mejoré mi vocabulario."
+            },
+            {
+              "type": "open",
+              "q": "Describe dos cambios que te gustaría que se produjeran en tu ciudad.",
+              "model": "Me gustaría que hubiera más espacios verdes y que se construyeran más carriles para bicicletas."
+            }
+          ]
+        }
+      ],
+      "readingGroups": {
+        "8. Comprensión lectora": "<h3>Un cambio de perspectiva</h3><p>Cuando Marcos empezó a trabajar en una empresa de informática, pensaba que lo más importante era demostrar su capacidad para resolver cualquier problema. Aceptaba todas las tareas que le ofrecían, incluso cuando sabía que difícilmente podría terminarlas dentro de su horario.</p><p>Su familia quería que dedicara más tiempo a su vida personal. Sus compañeros le aconsejaban que estableciera límites, pero él temía que sus superiores interpretaran esa actitud como una falta de compromiso.</p><p>Durante una reunión, una compañera propuso que el equipo distribuyera las tareas de otra manera. También sugirió que se establecieran unas horas durante las cuales nadie tuviera la obligación de responder a mensajes laborales.</p><p>Al principio, Marcos dudó de que aquella iniciativa funcionara. Sin embargo, después de varias semanas comprobó que el equipo seguía cumpliendo sus objetivos y que las relaciones entre los compañeros habían mejorado.</p><p>Ahora reconoce que, si volviera a encontrarse en aquella situación, actuaría de otra manera. Le gustaría que otras empresas comprendieran que trabajar más horas no significa necesariamente trabajar mejor.</p>"
+      },
+      "conjugator": [
+        [
+          "Hablar",
+          "habla"
+        ],
+        [
+          "Comer",
+          "comie"
+        ],
+        [
+          "Vivir",
+          "vivie"
+        ],
+        [
+          "Tener",
+          "tuvie"
+        ],
+        [
+          "Estar",
+          "estuvie"
+        ],
+        [
+          "Andar",
+          "anduvie"
+        ],
+        [
+          "Poder",
+          "pudie"
+        ],
+        [
+          "Poner",
+          "pusie"
+        ],
+        [
+          "Saber",
+          "supie"
+        ],
+        [
+          "Querer",
+          "quisie"
+        ],
+        [
+          "Hacer",
+          "hicie"
+        ],
+        [
+          "Venir",
+          "vinie"
+        ],
+        [
+          "Decir",
+          "dije"
+        ],
+        [
+          "Traer",
+          "traje"
+        ],
+        [
+          "Conducir",
+          "conduje"
+        ],
+        [
+          "Ser / ir",
+          "fue"
+        ],
+        [
+          "Dar",
+          "die"
+        ],
+        [
+          "Haber",
+          "hubie"
+        ],
+        [
+          "Dormir",
+          "durmie"
+        ],
+        [
+          "Pedir",
+          "pidie"
+        ],
+        [
+          "Sentir",
+          "sintie"
+        ],
+        [
+          "Preferir",
+          "prefirie"
+        ],
+        [
+          "Leer",
+          "leye"
+        ],
+        [
+          "Oír",
+          "oye"
+        ],
+        [
+          "Construir",
+          "construye"
+        ]
+      ],
+      "activityOrder": [
+        {
+          "title": "1. Del indefinido al subjuntivo",
+          "open": false
+        },
+        {
+          "title": "2. Conjuga según el contexto",
+          "open": false
+        },
+        {
+          "title": "3. Cambia de variante -ra / -se",
+          "open": false
+        },
+        {
+          "title": "4. Pasado, presente o futuro",
+          "open": false
+        },
+        {
+          "title": "5. Identifica la intención",
+          "open": false
+        },
+        {
+          "title": "6. Transforma los diálogos",
+          "open": true
+        },
+        {
+          "title": "7. Detecta el error",
+          "open": false
+        },
+        {
+          "title": "8. Comprensión lectora",
+          "open": false
+        },
+        {
+          "title": "9. Imagina otras posibilidades",
+          "open": false
+        },
+        {
+          "title": "10. Mediación del griego al español",
+          "open": true
+        },
+        {
+          "title": "11. Producción contextualizada",
+          "open": true
+        },
+        {
+          "title": "12. Autoevaluación",
+          "open": false
         }
       ]
     },
