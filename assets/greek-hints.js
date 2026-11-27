@@ -226,7 +226,7 @@ fecha cerrada|συγκεκριμένη ημερομηνία στο παρελθ�
       for (const node of nodes) {
         if (seen.size >= 8) break;
         if (!node.parentElement.closest('p, li, td, .example, .notice, small') ||
-            node.parentElement.closest('a, button, details, #vocab-app')) continue;
+            node.parentElement.closest('a, button, details, svg, #vocab-app')) continue;
         const fragment = document.createDocumentFragment();
         let end = 0;
         for (const match of node.data.matchAll(expression)) {
@@ -254,7 +254,7 @@ fecha cerrada|συγκεκριμένη ημερομηνία στο παρελθ�
     if (seen.size || explicit.size) {
       const note = document.createElement('p');
       note.className = 'exercise-note';
-      note.textContent = 'Las expresiones subrayadas tienen traducción al griego. Pasa el ratón por encima, tócalas o pulsa Intro al seleccionarlas con el teclado.';
+      note.textContent = main.querySelector('.grammar-hint') ? 'ΕΛ: explicación gramatical en griego. Las palabras subrayadas tienen traducción. Pasa el ratón por encima, toca o pulsa Intro.' : 'Las expresiones subrayadas tienen traducción al griego. Pasa el ratón por encima, tócalas o pulsa Intro al seleccionarlas con el teclado.';
       sections[0].before(note);
     }
   }
