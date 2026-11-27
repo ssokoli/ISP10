@@ -34,7 +34,7 @@ window.ISP10_UNITS[4] = {
       "id": "correlacion",
       "title": "Correlación de los tiempos verbales",
       "icon": "▤",
-      "minutes": 35,
+      "minutes": 75,
       "type": "Gramática",
       "index": "4.4"
     },
@@ -2990,91 +2990,829 @@ window.ISP10_UNITS[4] = {
       }
     },
     "correlacion": {
-      "blocks": "<section class=\"lesson-block\"><h2>Correlación habitual</h2><div style=\"overflow-x:auto\"><table><thead><tr><th>Verbo principal</th><th>Subordinada en subjuntivo</th></tr></thead><tbody><tr><td>Presente</td><td>Te pido que vengas.</td></tr><tr><td>Pretérito perfecto compuesto</td><td>Me ha alegrado que vengas / hayas venido.</td></tr><tr><td>Pretérito indefinido</td><td>Te pedí que vinieras.</td></tr><tr><td>Pretérito imperfecto</td><td>Quería que vinieras.</td></tr><tr><td>Pretérito pluscuamperfecto</td><td>Te había pedido que vinieras.</td></tr><tr><td>Futuro</td><td>Te pediré que vengas.</td></tr><tr><td>Condicional</td><td>Me gustaría que vinieras.</td></tr><tr><td>Imperativo</td><td>Pídele que venga.</td></tr></tbody></table></div><p>El tiempo depende también de cuándo ocurre la acción subordinada. «Me alegra que hayas venido» expresa una acción anterior a la alegría actual. Las correspondencias no son automáticas.</p></section>",
+      "blocks": "<section class=\"lesson-block\"><h2>Las tres relaciones temporales</h2><div class=\"example\"><h3>Anterioridad</h3><svg viewBox=\"0 0 340 80\" role=\"img\" aria-label=\"Anterioridad: hayas venido; me alegra\" style=\"width:100%;max-width:520px;display:block\"><path d=\"M20 40 H320 M313 34 L320 40 L313 46\" stroke=\"currentColor\" fill=\"none\" opacity=\".55\"/><circle cx=\"80\" cy=\"40\" r=\"6\" fill=\"#527ba3\"/><circle cx=\"250\" cy=\"40\" r=\"5\" fill=\"#36836c\"/><text x=\"80\" y=\"20\" font-size=\"11\" fill=\"#527ba3\" text-anchor=\"middle\">hayas venido</text><text x=\"250\" y=\"63\" font-size=\"11\" fill=\"#36836c\" text-anchor=\"middle\">me alegra</text></svg><p>Me alegra que <strong>hayas venido</strong>.</p><small>La llegada es anterior a la reacción.</small></div><div class=\"example\"><h3>Simultaneidad</h3><svg viewBox=\"0 0 340 80\" role=\"img\" aria-label=\"Simultaneidad: estés aquí; me alegra\" style=\"width:100%;max-width:520px;display:block\"><path d=\"M20 40 H320 M313 34 L320 40 L313 46\" stroke=\"currentColor\" fill=\"none\" opacity=\".55\"/><circle cx=\"170\" cy=\"40\" r=\"6\" fill=\"#527ba3\"/><circle cx=\"170\" cy=\"36\" r=\"5\" fill=\"#36836c\"/><text x=\"170\" y=\"20\" font-size=\"11\" fill=\"#527ba3\" text-anchor=\"middle\">estés aquí</text><text x=\"170\" y=\"63\" font-size=\"11\" fill=\"#36836c\" text-anchor=\"middle\">me alegra</text></svg><p>Me alegra que <strong>estés aquí</strong>.</p><small>La presencia coincide con la alegría.</small></div><div class=\"example\"><h3>Posterioridad</h3><svg viewBox=\"0 0 340 80\" role=\"img\" aria-label=\"Posterioridad: vengas mañana; espero\" style=\"width:100%;max-width:520px;display:block\"><path d=\"M20 40 H320 M313 34 L320 40 L313 46\" stroke=\"currentColor\" fill=\"none\" opacity=\".55\"/><circle cx=\"250\" cy=\"40\" r=\"6\" fill=\"#527ba3\"/><circle cx=\"80\" cy=\"40\" r=\"5\" fill=\"#36836c\"/><text x=\"250\" y=\"20\" font-size=\"11\" fill=\"#527ba3\" text-anchor=\"middle\">vengas mañana</text><text x=\"80\" y=\"63\" font-size=\"11\" fill=\"#36836c\" text-anchor=\"middle\">espero</text></svg><p>Espero que <strong>vengas mañana</strong>.</p><small>El deseo precede a la acción deseada.</small></div></section><section class=\"lesson-block\"><h2>Los cuatro tiempos del subjuntivo</h2><div style=\"overflow-x:auto\"><table><thead><tr><th>Relación</th><th>Referencia presente</th><th>Referencia pasada</th></tr></thead><tbody><tr><td>Anterioridad</td><td>hayas venido</td><td>hubieras venido</td></tr><tr><td>Simultaneidad</td><td>estés aquí</td><td>estuvieras allí</td></tr><tr><td>Posterioridad</td><td>vengas mañana</td><td>vinieras al día siguiente</td></tr></tbody></table></div><div class=\"past-cards\"><div class=\"example\"><h3>Referencia presente</h3><p>Me alegra que hayas venido ayer.</p><p>Me alegra que estés aquí ahora.</p><p>Espero que vengas mañana.</p></div><div class=\"example\"><h3>Referencia pasada</h3><p>Me alegró que hubieras venido el día anterior.</p><p>Me alegró que estuvieras allí en aquel momento.</p><p>Esperaba que vinieras al día siguiente.</p></div></div><p>Correspondencias habituales, no reglas mecánicas. El imperfecto también puede expresar anterioridad en ciertos contextos.</p></section><section class=\"lesson-block\"><h2>Correlaciones habituales</h2><div style=\"overflow-x:auto\"><table><thead><tr><th>Verbo principal</th><th>Ejemplo</th></tr></thead><tbody><tr><td>Presente</td><td>Te pido que vengas.</td></tr><tr><td>Pretérito perfecto compuesto</td><td>Te he pedido que vengas.</td></tr><tr><td>Pretérito indefinido</td><td>Te pedí que vinieras.</td></tr><tr><td>Pretérito imperfecto</td><td>Te pedía que vinieras.</td></tr><tr><td>Pretérito pluscuamperfecto</td><td>Te había pedido que vinieras.</td></tr><tr><td>Futuro</td><td>Te pediré que vengas.</td></tr><tr><td>Condicional</td><td>Me gustaría que vinieras.</td></tr><tr><td>Imperativo</td><td>Pídele que venga.</td></tr></tbody></table></div><h2>Tiempos compuestos</h2><div style=\"overflow-x:auto\"><table><thead><tr><th>Perfecto de subjuntivo</th><th>Pluscuamperfecto de subjuntivo</th></tr></thead><tbody><tr><td>haya + participio</td><td>hubiera / hubiese + participio</td></tr><tr><td>Me sorprende que hayas terminado.</td><td>Me sorprendió que hubieras terminado.</td></tr></tbody></table></div><p>El participio permanece invariable: «hayamos hecho», «hubiéramos hecho».</p><h2>La correlación no es mecánica</h2><p>«Ayer me pidieron que entregara el informe mañana» sigue la correlación habitual. «Ayer me pidieron que entregue el informe mañana» mantiene la acción pendiente desde el presente. La frecuencia de esta segunda combinación varía según la variedad del español.</p></section><section class=\"lesson-block\"><h2>Cambiar el punto de referencia</h2><div style=\"overflow-x:auto\"><table><thead><tr><th>Mensaje original</th><th>Relato desde otro momento</th></tr></thead><tbody><tr><td>Espero que vengas mañana.</td><td>Esperaba que vinieras al día siguiente.</td></tr><tr><td>Me alegra que estés aquí.</td><td>Me alegró que estuvieras allí.</td></tr><tr><td>Me sorprende que hayas terminado ayer.</td><td>Me sorprendió que hubieras terminado el día anterior.</td></tr></tbody></table></div><p>Los cambios de aquí/allí, hoy/aquel día y mañana/al día siguiente dependen del lugar y momento desde los que se cuenta el mensaje.</p><h2>Contraste con el griego</h2><div style=\"overflow-x:auto\"><table><thead><tr><th>Griego</th><th>Español</th></tr></thead><tbody><tr><td>Χαίρομαι που ήρθες.</td><td>Me alegra que hayas venido.</td></tr><tr><td>Χάρηκα που είχες έρθει.</td><td>Me alegró que hubieras venido.</td></tr><tr><td>Χαίρομαι που είσαι εδώ.</td><td>Me alegra que estés aquí.</td></tr><tr><td>Χάρηκα που ήσουν εκεί.</td><td>Me alegró que estuvieras allí.</td></tr><tr><td>Ελπίζω να έρθεις αύριο.</td><td>Espero que vengas mañana.</td></tr><tr><td>Ήλπιζα να έρθεις την επόμενη μέρα.</td><td>Esperaba que vinieras al día siguiente.</td></tr></tbody></table></div></section>",
       "exerciseTitle": "Ejercicios",
-      "exerciseNote": "Responde y pulsa «Corregir respuestas».",
+      "exerciseNote": "Responde y pulsa «Corregir respuestas». En las actividades abiertas, compara tu respuesta con el modelo después de escribirla.",
       "questions": [
         {
-          "type": "gap",
-          "q": "Ayer el tutor me pidió que ____ (entregar; imperfecto de subjuntivo, yo) el trabajo al día siguiente.",
-          "answers": [
-            "entregara",
-            "entregase"
+          "type": "choice",
+          "q": "Me alegra que hayas reservado ayer.",
+          "options": [
+            "Anterioridad",
+            "Simultaneidad",
+            "Posterioridad"
           ],
-          "ex": "La acción es posterior a la petición pasada."
+          "answer": 0,
+          "ex": "La reserva precede a la alegría."
         },
         {
-          "type": "gap",
-          "q": "Me alegra que ya ____ (terminar, tú; pretérito perfecto de subjuntivo) la tarea.",
-          "answers": [
-            "hayas terminado"
+          "type": "choice",
+          "q": "Me preocupa que estés cansado ahora.",
+          "options": [
+            "Anterioridad",
+            "Simultaneidad",
+            "Posterioridad"
           ],
+          "answer": 1,
+          "ex": "El cansancio coincide con la preocupación."
+        },
+        {
+          "type": "choice",
+          "q": "Espero que vengas el viernes.",
+          "options": [
+            "Anterioridad",
+            "Simultaneidad",
+            "Posterioridad"
+          ],
+          "answer": 2,
+          "ex": "La visita es posterior al deseo."
+        },
+        {
+          "type": "choice",
+          "q": "Me sorprendió que hubieras terminado antes de la reunión.",
+          "options": [
+            "Anterioridad",
+            "Simultaneidad",
+            "Posterioridad"
+          ],
+          "answer": 0,
+          "ex": "Terminar precede a la sorpresa."
+        },
+        {
+          "type": "choice",
+          "q": "Le molestaba que todos hablaran mientras explicaba las normas.",
+          "options": [
+            "Anterioridad",
+            "Simultaneidad",
+            "Posterioridad"
+          ],
+          "answer": 1,
+          "ex": "Las acciones coinciden."
+        },
+        {
+          "type": "choice",
+          "q": "Nos pidieron que volviéramos al día siguiente.",
+          "options": [
+            "Anterioridad",
+            "Simultaneidad",
+            "Posterioridad"
+          ],
+          "answer": 2,
+          "ex": "Volver es posterior a la petición."
+        },
+        {
+          "type": "choice",
+          "q": "Lamenta que se haya perdido la sesión de ayer.",
+          "options": [
+            "Anterioridad",
+            "Simultaneidad",
+            "Posterioridad"
+          ],
+          "answer": 0,
+          "ex": "La pérdida de la sesión precede al lamento."
+        },
+        {
+          "type": "choice",
+          "q": "Deseaban que el centro abriera la semana siguiente.",
+          "options": [
+            "Anterioridad",
+            "Simultaneidad",
+            "Posterioridad"
+          ],
+          "answer": 2,
+          "ex": "La apertura se proyecta después del deseo."
+        },
+        {
+          "type": "choice",
+          "q": "Me alegró que estuvieras allí durante mi visita.",
+          "options": [
+            "Anterioridad",
+            "Simultaneidad",
+            "Posterioridad"
+          ],
+          "answer": 1,
+          "ex": "La presencia coincide con la reacción en aquel momento."
+        },
+        {
+          "type": "choice",
+          "q": "Temo que cancelen la excursión de mañana.",
+          "options": [
+            "Anterioridad",
+            "Simultaneidad",
+            "Posterioridad"
+          ],
+          "answer": 2,
+          "ex": "La cancelación posible es futura."
+        },
+        {
+          "type": "choice",
+          "q": "Ahora sabemos que Ana terminó ayer. Me alegra que ___ la tarea.",
+          "options": [
+            "termine",
+            "haya terminado",
+            "hubiera terminado"
+          ],
+          "answer": 1,
           "ex": "La acción terminada es anterior a la alegría actual."
         },
         {
+          "type": "choice",
+          "q": "Ayer reaccioné al saber que Ana había terminado la víspera. Me alegró que ___ la tarea.",
+          "options": [
+            "haya terminado",
+            "terminará",
+            "hubiera terminado"
+          ],
+          "answer": 2,
+          "ex": "El pluscuamperfecto marca anterioridad respecto al pasado."
+        },
+        {
+          "type": "choice",
+          "q": "En este momento estás conmigo. Me alegra que ___ aquí.",
+          "options": [
+            "estés",
+            "hubieras estado",
+            "estarás"
+          ],
+          "answer": 0,
+          "ex": "La presencia coincide con la alegría actual."
+        },
+        {
+          "type": "choice",
+          "q": "Durante aquella visita estabas conmigo. Me alegró que ___ allí.",
+          "options": [
+            "estés",
+            "estuvieras",
+            "estarías"
+          ],
+          "answer": 1,
+          "ex": "Simultaneidad en el marco pasado."
+        },
+        {
+          "type": "choice",
+          "q": "Hoy espero que mañana ___ una solución.",
+          "options": [
+            "encuentren",
+            "hubieran encontrado",
+            "encontraron"
+          ],
+          "answer": 0,
+          "ex": "La acción deseada es posterior al presente."
+        },
+        {
+          "type": "choice",
+          "q": "En aquel momento esperaba que al día siguiente ___ una solución.",
+          "options": [
+            "encontraban",
+            "encontrarían",
+            "encontraran"
+          ],
+          "answer": 2,
+          "ex": "Posterioridad en el marco pasado."
+        },
+        {
+          "type": "choice",
+          "q": "Me sorprende que ya ___ todos los ejercicios.",
+          "options": [
+            "hayáis hecho",
+            "hicierais",
+            "haríais"
+          ],
+          "answer": 0,
+          "ex": "El perfecto destaca el resultado anterior a la reacción actual."
+        },
+        {
+          "type": "choice",
+          "q": "En aquel relato me sorprendió que ya ___ todos los ejercicios antes de llegar yo.",
+          "options": [
+            "hayáis hecho",
+            "hubierais hecho",
+            "haríais"
+          ],
+          "answer": 1,
+          "ex": "El pluscuamperfecto sitúa el resultado antes de otro pasado."
+        },
+        {
           "type": "gap",
-          "q": "Mañana les pediré que ____ (venir, ellos; presente de subjuntivo) temprano.",
+          "q": "Me alegra que ya ___ (resolver, tú; perfecto de subjuntivo) el problema.",
           "answers": [
-            "vengan"
+            "hayas resuelto"
           ],
-          "ex": "La petición futura se combina aquí con presente de subjuntivo."
+          "ex": "Haber en el tiempo y persona solicitados + participio invariable."
+        },
+        {
+          "type": "gap",
+          "q": "Nos sorprende que ___ (hacer, vosotros; perfecto de subjuntivo) tanto en una tarde.",
+          "answers": [
+            "hayáis hecho"
+          ],
+          "ex": "Haber en el tiempo y persona solicitados + participio invariable."
+        },
+        {
+          "type": "gap",
+          "q": "Lamento que no ___ (poder, ellos; perfecto de subjuntivo) asistir ayer.",
+          "answers": [
+            "hayan podido"
+          ],
+          "ex": "Haber en el tiempo y persona solicitados + participio invariable."
+        },
+        {
+          "type": "gap",
+          "q": "Me alegra que ___ (volver, nosotros; perfecto de subjuntivo) a encontrarnos.",
+          "answers": [
+            "hayamos vuelto"
+          ],
+          "ex": "Haber en el tiempo y persona solicitados + participio invariable."
+        },
+        {
+          "type": "gap",
+          "q": "Me sorprendió que Ana ya ___ (escribir; pluscuamperfecto de subjuntivo) el informe.",
+          "answers": [
+            "hubiera escrito",
+            "hubiese escrito"
+          ],
+          "ex": "Haber en el tiempo y persona solicitados + participio invariable."
+        },
+        {
+          "type": "gap",
+          "q": "Temíamos que el aviso no ___ (llegar; pluscuamperfecto de subjuntivo) a tiempo.",
+          "answers": [
+            "hubiera llegado",
+            "hubiese llegado"
+          ],
+          "ex": "Haber en el tiempo y persona solicitados + participio invariable."
+        },
+        {
+          "type": "gap",
+          "q": "Nos alegró que vosotros ___ (abrir; pluscuamperfecto de subjuntivo) la sala antes de la reunión.",
+          "answers": [
+            "hubierais abierto",
+            "hubieseis abierto"
+          ],
+          "ex": "Haber en el tiempo y persona solicitados + participio invariable."
+        },
+        {
+          "type": "gap",
+          "q": "Era una pena que nosotros no ___ (ver; pluscuamperfecto de subjuntivo) el aviso anterior.",
+          "answers": [
+            "hubiéramos visto",
+            "hubiésemos visto"
+          ],
+          "ex": "Haber en el tiempo y persona solicitados + participio invariable."
         },
         {
           "type": "choice",
-          "q": "En un relato situado enteramente en el pasado: «Quería que su hijo ___ con él».",
+          "q": "Hoy me preocupa que los usuarios no ___ suficiente información ahora.",
           "options": [
-            "entrenara",
-            "entrena",
-            "entrenará"
+            "tengan",
+            "hubieran tenido",
+            "tenían"
           ],
           "answer": 0,
-          "ex": "El imperfecto de indicativo se combina aquí con imperfecto de subjuntivo."
+          "ex": "Presente y simultaneidad."
         },
         {
           "type": "choice",
-          "q": "«Pídele que te ___ mañana».",
+          "q": "Durante aquella reunión me preocupaba que los usuarios no ___ suficiente información en ese momento.",
           "options": [
-            "llame",
-            "llamó",
-            "llamará"
-          ],
-          "answer": 0,
-          "ex": "El imperativo de petición introduce presente de subjuntivo."
-        },
-        {
-          "type": "choice",
-          "q": "«Me gustaría que el centro ___ más actividades el próximo curso».",
-          "options": [
-            "ofreció",
-            "ofreciera",
-            "ofrece"
+            "tendrán",
+            "tuvieran",
+            "han tenido"
           ],
           "answer": 1,
-          "ex": "El condicional se combina aquí con imperfecto de subjuntivo."
+          "ex": "Pasado y simultaneidad."
         },
         {
           "type": "choice",
-          "q": "En un relato pasado: «Le habían recomendado que ___ en casa al día siguiente».",
+          "q": "Hoy lamento que no ___ la noticia de ayer.",
           "options": [
-            "se quedaba",
-            "se quedara",
-            "se quedará"
+            "hubieras leído",
+            "hayas leído",
+            "leerás"
           ],
           "answer": 1,
-          "ex": "El imperfecto de subjuntivo expresa posterioridad respecto a la recomendación pasada."
+          "ex": "Anterioridad respecto al presente."
         },
         {
           "type": "choice",
-          "q": "«Me ha sorprendido que ya ___ la inscripción» (acción terminada, tú).",
+          "q": "Ayer lamenté que no ___ la noticia de la víspera.",
           "options": [
-            "hayas completado",
-            "completarás",
-            "completas"
+            "hubieras leído",
+            "leerías",
+            "leas"
           ],
           "answer": 0,
-          "ex": "El perfecto de subjuntivo expresa anterioridad."
+          "ex": "Anterioridad respecto a otro pasado."
+        },
+        {
+          "type": "choice",
+          "q": "Mañana les pediré que ___ la documentación al día siguiente.",
+          "options": [
+            "trajeran",
+            "traen",
+            "traigan"
+          ],
+          "answer": 2,
+          "ex": "Petición futura: presente de subjuntivo."
+        },
+        {
+          "type": "choice",
+          "q": "Pídele que ___ la documentación mañana.",
+          "options": [
+            "traiga",
+            "trajo",
+            "traería"
+          ],
+          "answer": 0,
+          "ex": "Imperativo de petición: presente de subjuntivo."
+        },
+        {
+          "type": "choice",
+          "q": "En aquel momento le había pedido que ___ al día siguiente.",
+          "options": [
+            "volvía",
+            "volviera",
+            "volvería"
+          ],
+          "answer": 1,
+          "ex": "Acción posterior a una petición pasada."
+        },
+        {
+          "type": "choice",
+          "q": "Me gustaría que vosotros ___ mañana.",
+          "options": [
+            "vendréis",
+            "vinisteis",
+            "vinierais"
+          ],
+          "answer": 2,
+          "ex": "El condicional de deseo se combina aquí con imperfecto."
+        },
+        {
+          "type": "choice",
+          "q": "Ayer me pidieron que entregue el informe mañana. ¿Qué señala el presente de subjuntivo en este contexto?",
+          "options": [
+            "Que la entrega sigue pendiente desde el presente",
+            "Que ya se entregó el informe",
+            "Que la petición se realizó mañana"
+          ],
+          "answer": 0,
+          "ex": "El hablante mantiene vigente la acción pendiente."
+        },
+        {
+          "type": "choice",
+          "q": "Ayer me pidieron que entregara el informe al día siguiente. ¿Se confirma la entrega?",
+          "options": [
+            "Sí",
+            "No"
+          ],
+          "answer": 1,
+          "ex": "Una petición no confirma su cumplimiento."
+        },
+        {
+          "type": "choice",
+          "q": "Me ha alegrado que hayas venido. ¿Qué relación destaca el tiempo compuesto?",
+          "options": [
+            "Anterioridad de la llegada",
+            "Posterioridad de la llegada",
+            "Una orden"
+          ],
+          "answer": 0,
+          "ex": "La llegada precede a la reacción."
+        },
+        {
+          "type": "choice",
+          "q": "Me ha alegrado que estés aquí. ¿Qué expresa la subordinada?",
+          "options": [
+            "Presencia actual",
+            "Presencia futura necesariamente",
+            "Ausencia anterior"
+          ],
+          "answer": 0,
+          "ex": "El presente mantiene la situación actual."
+        },
+        {
+          "type": "choice",
+          "q": "Me alegró que hubieras venido. ¿La llegada es necesariamente anterior al momento de hablar?",
+          "options": [
+            "Sí, en el contexto ordinario de este relato pasado",
+            "No, es necesariamente futura"
+          ],
+          "answer": 0,
+          "ex": "La llegada precede a una reacción pasada."
+        },
+        {
+          "type": "choice",
+          "q": "¿Es obligatorio cambiar mañana por al día siguiente cuando se cuenta algo en pasado?",
+          "options": [
+            "Siempre",
+            "No: depende de la fecha desde la que se habla"
+          ],
+          "answer": 1,
+          "ex": "Los deícticos dependen de la situación comunicativa."
+        },
+        {
+          "type": "choice",
+          "q": "¿Qué había sucedido antes de la reunión?",
+          "options": [
+            "Se había cerrado una sala",
+            "Se había inaugurado la piscina",
+            "Se había aprobado el horario definitivo"
+          ],
+          "answer": 0,
+          "ex": "La sala se cerró el día anterior."
+        },
+        {
+          "type": "choice",
+          "q": "¿Qué le preocupaba a Elena durante la reunión?",
+          "options": [
+            "Que el personal no estuviera preparado",
+            "Que los usuarios no tuvieran alternativas",
+            "Que la encuesta hubiera terminado"
+          ],
+          "answer": 1,
+          "ex": "La preocupación coincide con la falta de alternativas."
+        },
+        {
+          "type": "choice",
+          "q": "¿Qué solicitó la dirección para el día siguiente?",
+          "options": [
+            "Cancelar todas las actividades",
+            "Abrir otra sala provisionalmente",
+            "Cerrar la piscina"
+          ],
+          "answer": 1,
+          "ex": "La petición se refiere a una acción posterior."
+        },
+        {
+          "type": "choice",
+          "q": "¿Por qué se utiliza hubieran avisado en el texto?",
+          "options": [
+            "Porque el aviso debía preceder al cierre y a la reacción",
+            "Porque el aviso se dará mañana",
+            "Porque expresa un hábito"
+          ],
+          "answer": 0,
+          "ex": "El aviso se sitúa antes de la reacción pasada."
+        },
+        {
+          "type": "choice",
+          "q": "¿Qué espera Elena ahora?",
+          "options": [
+            "Que se ignore la situación",
+            "Que se establezca un procedimiento claro",
+            "Que se cierre definitivamente la sala"
+          ],
+          "answer": 1,
+          "ex": "El deseo actual se proyecta hacia el futuro."
+        },
+        {
+          "type": "choice",
+          "q": "¿Qué ha cambiado desde la reunión?",
+          "options": [
+            "Se ha encontrado una solución provisional",
+            "Se han cancelado todas las clases",
+            "No se ha tomado ninguna medida"
+          ],
+          "answer": 0,
+          "ex": "El texto confirma que otra sala está disponible."
+        },
+        {
+          "type": "choice",
+          "q": "Me alegra que ya ___ la reserva. Acción terminada antes de la reacción actual.",
+          "options": [
+            "hayas hecho",
+            "hagas",
+            "hubieras hecho"
+          ],
+          "answer": 0,
+          "ex": "Perfecto de subjuntivo."
+        },
+        {
+          "type": "choice",
+          "q": "Me alegró que ya ___ la reserva antes de nuestra llegada.",
+          "options": [
+            "hagas",
+            "hubieras hecho",
+            "harías"
+          ],
+          "answer": 1,
+          "ex": "Anterioridad respecto al pasado."
+        },
+        {
+          "type": "choice",
+          "q": "Quería que ___ conmigo al día siguiente.",
+          "options": [
+            "vienes",
+            "vendrías",
+            "vinieras"
+          ],
+          "answer": 2,
+          "ex": "Posterioridad respecto a un deseo pasado."
+        },
+        {
+          "type": "choice",
+          "q": "Me preocupa que ___ cansado ahora.",
+          "options": [
+            "estés",
+            "hubieras estado",
+            "estarías"
+          ],
+          "answer": 0,
+          "ex": "Simultaneidad presente."
+        },
+        {
+          "type": "choice",
+          "q": "Me preocupaba que ___ cansado durante aquella jornada.",
+          "options": [
+            "estás",
+            "estuvieras",
+            "estarás"
+          ],
+          "answer": 1,
+          "ex": "Simultaneidad pasada."
+        },
+        {
+          "type": "choice",
+          "q": "¿Cuál es el participio de resolver?",
+          "options": [
+            "resolvido",
+            "resolvente",
+            "resuelto"
+          ],
+          "answer": 2,
+          "ex": "Participio irregular."
+        },
+        {
+          "type": "choice",
+          "q": "¿Cuál es correcta?",
+          "options": [
+            "Hubiéramos hechos",
+            "Hubiéramos hecho",
+            "Hubiéramos hacido"
+          ],
+          "answer": 1,
+          "ex": "Participio invariable e irregular."
+        },
+        {
+          "type": "choice",
+          "q": "Mañana les pediré que ___ a tiempo.",
+          "options": [
+            "lleguen",
+            "llegaron",
+            "llegarían"
+          ],
+          "answer": 0,
+          "ex": "Presente de subjuntivo tras petición futura."
+        },
+        {
+          "type": "choice",
+          "q": "¿La anterioridad se expresa exclusivamente con tiempos compuestos?",
+          "options": [
+            "Sí",
+            "No"
+          ],
+          "answer": 1,
+          "ex": "Los tiempos compuestos la marcan explícitamente, pero el contexto puede permitir formas simples."
+        },
+        {
+          "type": "choice",
+          "q": "Me gustaría que ___ la próxima semana.",
+          "options": [
+            "vinieras",
+            "vendrías",
+            "viniste"
+          ],
+          "answer": 0,
+          "ex": "Deseo atenuado con imperfecto."
+        },
+        {
+          "type": "choice",
+          "q": "¿Se puede conservar mañana en un relato pasado si sigue siendo mañana para quien habla?",
+          "options": [
+            "No",
+            "Sí"
+          ],
+          "answer": 1,
+          "ex": "La referencia depende del momento de habla."
+        },
+        {
+          "type": "choice",
+          "q": "¿Qué expresa «Me sorprendió que hubieran salido antes»?",
+          "options": [
+            "Simultaneidad",
+            "Posterioridad",
+            "Anterioridad"
+          ],
+          "answer": 2,
+          "ex": "La salida precede a la sorpresa."
         }
-      ]
+      ],
+      "exerciseGroups": {
+        "0": "1. Identifica la relación temporal",
+        "10": "2. Elige el tiempo según el contexto",
+        "18": "3. Forma los tiempos compuestos",
+        "26": "4. Contrasta dos puntos de referencia",
+        "34": "6. Interpreta los cambios de perspectiva",
+        "40": "8. Comprensión lectora",
+        "46": "11. Autoevaluación"
+      },
+      "openGroups": [
+        {
+          "title": "5. Cambia el punto de referencia",
+          "items": [
+            {
+              "type": "open",
+              "q": "Cuenta la escena desde el pasado: «Me alegra que estés aquí ahora». Empieza por «Me alegró…» y sitúa la escena allí.",
+              "model": "Me alegró que estuvieras allí en aquel momento."
+            },
+            {
+              "type": "open",
+              "q": "«Espero que lleguéis mañana». Cuenta como miembro del grupo lo que esperaba aquella persona.",
+              "model": "Esperaba que llegáramos/llegásemos al día siguiente."
+            },
+            {
+              "type": "open",
+              "q": "«Me sorprende que hayas terminado ayer». Cuenta desde un momento pasado, destacando anterioridad.",
+              "model": "Me sorprendió que hubieras/hubieses terminado el día anterior."
+            },
+            {
+              "type": "open",
+              "q": "«Os pido que enviéis el formulario mañana». Cuenta como miembro del grupo desde una fecha posterior.",
+              "model": "Nos pidió que enviáramos/enviásemos el formulario al día siguiente."
+            },
+            {
+              "type": "open",
+              "q": "«Lamento que no hayas podido venir». Pasa la reacción al pasado y conserva la anterioridad.",
+              "model": "Lamenté que no hubieras/hubieses podido venir."
+            },
+            {
+              "type": "open",
+              "q": "«Me preocupa que haya tan pocas plazas ahora». Sitúa la preocupación y la escasez en aquel momento pasado.",
+              "model": "Me preocupaba que hubiera/hubiese tan pocas plazas en aquel momento."
+            },
+            {
+              "type": "open",
+              "q": "«Es importante que participéis hoy». Cuenta desde otro día lo que dijo el responsable al grupo al que perteneces.",
+              "model": "Dijo que era importante que participáramos/participásemos aquel día."
+            },
+            {
+              "type": "open",
+              "q": "«Me alegra que hayas encontrado una solución». Cuenta desde un momento pasado lo que te dijo.",
+              "model": "Me dijo que le alegraba que hubiera/hubiese encontrado una solución."
+            }
+          ]
+        },
+        {
+          "title": "7. Detecta errores temporales",
+          "items": [
+            {
+              "type": "open",
+              "q": "Me alegra que has terminado la tarea. Corrige para expresar anterioridad respecto al presente.",
+              "model": "Me alegra que hayas terminado la tarea."
+            },
+            {
+              "type": "open",
+              "q": "Me sorprendió que hubieras escribido el informe. Corrige el participio.",
+              "model": "Me sorprendió que hubieras escrito el informe."
+            },
+            {
+              "type": "open",
+              "q": "En aquel momento esperaba que vinisteis al día siguiente. Corrige la forma subordinada.",
+              "model": "En aquel momento esperaba que vinierais/vinieseis al día siguiente."
+            },
+            {
+              "type": "open",
+              "q": "Nos alegró que hubiéramos hechos todos los trámites. Corrige el participio.",
+              "model": "Nos alegró que hubiéramos hecho todos los trámites."
+            },
+            {
+              "type": "open",
+              "q": "Me gustaría que vendrías mañana. Corrige el modo y el tiempo.",
+              "model": "Me gustaría que vinieras/vinieses mañana."
+            },
+            {
+              "type": "open",
+              "q": "Hoy me sorprende que haya resolvido el problema. Corrige el participio.",
+              "model": "Hoy me sorprende que haya resuelto el problema."
+            }
+          ]
+        },
+        {
+          "title": "9. Mediación del griego al español",
+          "items": [
+            {
+              "type": "open",
+              "q": "Χαίρομαι που τελείωσες την εργασία σου χθες. Expresa anterioridad con perfecto de subjuntivo.",
+              "model": "Me alegra que hayas terminado tu trabajo ayer."
+            },
+            {
+              "type": "open",
+              "q": "Χάρηκα που είχες ήδη βρει λύση πριν από τη συνάντηση.",
+              "model": "Me alegró que ya hubieras encontrado una solución antes de la reunión."
+            },
+            {
+              "type": "open",
+              "q": "Ήθελαν να επιστρέψουμε την επόμενη μέρα.",
+              "model": "Querían que volviéramos al día siguiente."
+            },
+            {
+              "type": "open",
+              "q": "Με ανησυχεί που δεν έχεις χρόνο τώρα.",
+              "model": "Me preocupa que no tengas tiempo ahora."
+            },
+            {
+              "type": "open",
+              "q": "Μας ζήτησαν να είμαστε εκεί στις οκτώ.",
+              "model": "Nos pidieron que estuviéramos allí a las ocho."
+            },
+            {
+              "type": "open",
+              "q": "Λυπάμαι που δεν μπόρεσες να έρθεις χθες.",
+              "model": "Lamento que no hayas podido venir ayer."
+            }
+          ]
+        },
+        {
+          "title": "10. Producción contextualizada",
+          "items": [
+            {
+              "type": "open",
+              "q": "Expresa una reacción actual ante un logro anterior de otra persona y un deseo para su futuro.",
+              "model": "Me alegra que hayas aprobado. Espero que encuentres pronto un trabajo que te guste."
+            },
+            {
+              "type": "open",
+              "q": "Recuerda una reunión pasada. Explica qué te sorprendió de algo ocurrido antes y qué esperabas que sucediera después.",
+              "model": "Me sorprendió que hubieran cambiado el horario sin avisar. Esperaba que nos ofrecieran una alternativa."
+            },
+            {
+              "type": "open",
+              "q": "Cuenta una petición que recibiste ayer y que todavía debes cumplir. Utiliza la correlación habitual.",
+              "model": "Ayer me pidieron que enviara los documentos mañana."
+            },
+            {
+              "type": "open",
+              "q": "Describe una situación que te preocupa ahora y otra que te preocupaba el año pasado.",
+              "model": "Me preocupa que haya pocas plazas. El año pasado me preocupaba que no hubiera suficientes horarios."
+            },
+            {
+              "type": "open",
+              "q": "Imagina que un amigo ha resuelto un problema. Reacciona ahora y formula una petición para mañana.",
+              "model": "Me alegra que hayas resuelto el problema. Te pido que me expliques mañana cómo lo hiciste."
+            }
+          ]
+        }
+      ],
+      "activityOrder": [
+        {
+          "title": "1. Identifica la relación temporal",
+          "open": false
+        },
+        {
+          "title": "2. Elige el tiempo según el contexto",
+          "open": false
+        },
+        {
+          "title": "3. Forma los tiempos compuestos",
+          "open": false
+        },
+        {
+          "title": "4. Contrasta dos puntos de referencia",
+          "open": false
+        },
+        {
+          "title": "5. Cambia el punto de referencia",
+          "open": true
+        },
+        {
+          "title": "6. Interpreta los cambios de perspectiva",
+          "open": false
+        },
+        {
+          "title": "7. Detecta errores temporales",
+          "open": true
+        },
+        {
+          "title": "8. Comprensión lectora",
+          "open": false
+        },
+        {
+          "title": "9. Mediación del griego al español",
+          "open": true
+        },
+        {
+          "title": "10. Producción contextualizada",
+          "open": true
+        },
+        {
+          "title": "11. Autoevaluación",
+          "open": false
+        }
+      ],
+      "readingGroups": {
+        "8. Comprensión lectora": "<h3>Una solución provisional</h3><p>El día anterior a una reunión del centro deportivo, una de las salas había cerrado por una avería. A Elena, representante de los usuarios, le molestó que no hubieran avisado antes del cierre. Durante la reunión le preocupaba que los usuarios no tuvieran alternativas para continuar sus actividades.</p><p>La dirección pidió que se abriera otra sala al día siguiente, de forma provisional. Elena esperaba que aquella solución permitiera mantener las clases sin perjudicar a nadie.</p><p>Hoy la sala alternativa ya está disponible. A Elena le alegra que hayan encontrado una solución provisional, pero espera que en el futuro se establezca un procedimiento claro para informar de cualquier cambio.</p>"
+      }
     },
     "peticiones": {
       "blocks": "<section class=\"lesson-block\"><h2>Registro y cortesía</h2><div style=\"overflow-x:auto\"><table><thead><tr><th>Trato de tú</th><th>Trato de usted</th></tr></thead><tbody><tr><td>¿Me ayudas, por favor?</td><td>¿Me ayuda, por favor?</td></tr><tr><td>¿Puedes abrir la puerta?</td><td>¿Puede abrir la puerta?</td></tr><tr><td>¿Podrías hablar más bajo?</td><td>¿Podría hablar más bajo?</td></tr><tr><td>¿Te importaría esperar?</td><td>¿Le importaría esperar?</td></tr><tr><td>Me gustaría que me avisaras.</td><td>Me gustaría que me avisara.</td></tr></tbody></table></div><p>El condicional y el imperfecto de subjuntivo pueden suavizar una petición. También influyen la entonación y la relación con el interlocutor.</p></section>",
