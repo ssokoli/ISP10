@@ -268,7 +268,7 @@ fecha cerrada|συγκεκριμένη ημερομηνία στο παρελθ�
     if (!words.size) return;
     const line = document.createElement('div');
     for (const word of words) {
-      if (line.childNodes.length) line.append(' · ');
+      if (line.childNodes.length) line.append('; ');
       const translation = document.createElement('span');
       translation.lang = 'el';
       translation.textContent = glossary[word];

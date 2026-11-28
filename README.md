@@ -1,3 +1,3 @@
-# ISP10 · Aula de español B2
+# ISP10 – Aula de español B2
 
 

@@ -1,4 +1,4 @@
-/* ISP10 · Unidad 04 · Cuídate · B2 */
+/* ISP10: Unidad 04: Cuídate: B2 */
 window.ISP10_UNITS = window.ISP10_UNITS || {};
 window.ISP10_UNITS[4] = {
   "unit": {
@@ -4401,14 +4401,14 @@ window.ISP10_UNITS[4] = {
         }
       ],
       "exerciseGroups": {
-        "0": "1. Gramática en contexto · Completa el diálogo con la forma adecuada del verbo",
-        "8": "2. Intención y registro · Selecciona la intervención más adecuada para cada situación",
-        "14": "3. Vocabulario en contexto · Elige la expresión que completa cada situación",
-        "22": "5. Comprensión lectora · Lee el texto y responde"
+        "0": "1. Gramática en contexto: Completa el diálogo con la forma adecuada del verbo",
+        "8": "2. Intención y registro: Selecciona la intervención más adecuada para cada situación",
+        "14": "3. Vocabulario en contexto: Elige la expresión que completa cada situación",
+        "22": "5. Comprensión lectora: Lee el texto y responde"
       },
       "openGroups": [
         {
-          "title": "4. Reformulación · Mantén el significado y sigue la indicación",
+          "title": "4. Reformulación: Mantén el significado y sigue la indicación",
           "items": [
             {
               "type": "open",
@@ -4438,7 +4438,7 @@ window.ISP10_UNITS[4] = {
           ]
         },
         {
-          "title": "6. Mediación · Transmite el mensaje en español sin traducir palabra por palabra",
+          "title": "6. Mediación: Transmite el mensaje en español sin traducir palabra por palabra",
           "items": [
             {
               "type": "open",
@@ -4460,32 +4460,32 @@ window.ISP10_UNITS[4] = {
       ],
       "activityOrder": [
         {
-          "title": "1. Gramática en contexto · Completa el diálogo con la forma adecuada del verbo",
+          "title": "1. Gramática en contexto: Completa el diálogo con la forma adecuada del verbo",
           "open": false
         },
         {
-          "title": "2. Intención y registro · Selecciona la intervención más adecuada para cada situación",
+          "title": "2. Intención y registro: Selecciona la intervención más adecuada para cada situación",
           "open": false
         },
         {
-          "title": "3. Vocabulario en contexto · Elige la expresión que completa cada situación",
+          "title": "3. Vocabulario en contexto: Elige la expresión que completa cada situación",
           "open": false
         },
         {
-          "title": "4. Reformulación · Mantén el significado y sigue la indicación",
+          "title": "4. Reformulación: Mantén el significado y sigue la indicación",
           "open": true
         },
         {
-          "title": "5. Comprensión lectora · Lee el texto y responde",
+          "title": "5. Comprensión lectora: Lee el texto y responde",
           "open": false
         },
         {
-          "title": "6. Mediación · Transmite el mensaje en español sin traducir palabra por palabra",
+          "title": "6. Mediación: Transmite el mensaje en español sin traducir palabra por palabra",
           "open": true
         }
       ],
       "readingGroups": {
-        "5. Comprensión lectora · Lee el texto y responde": "<h3>Un programa de bienestar accesible</h3><p>Una asociación vecinal quiere impulsar un programa de actividad física para personas que tienen dificultades para asistir al centro deportivo. Algunas trabajan en horarios irregulares; otras consideran que el precio de las actividades es demasiado elevado. La semana anterior a la reunión, la asociación había distribuido una encuesta entre los vecinos.</p><p>Durante la reunión, la coordinadora se alegró de que hubieran respondido tantas personas. Sin embargo, le preocupaba que el programa dejara fuera precisamente a quienes más lo necesitaban. Por eso propuso que se ofrecieran actividades gratuitas al aire libre y pidió que se reservaran algunas plazas para personas con dificultades económicas.</p><p>El responsable del centro consideró que la propuesta era interesante, pero explicó que los recursos eran limitados. Sugirió que se realizara una prueba de seis semanas para valorar la asistencia y los gastos. Si la experiencia funcionara bien, la asociación estudiaría la posibilidad de ampliar el programa. Por ahora, la decisión definitiva sigue pendiente.</p>"
+        "5. Comprensión lectora: Lee el texto y responde": "<h3>Un programa de bienestar accesible</h3><p>Una asociación vecinal quiere impulsar un programa de actividad física para personas que tienen dificultades para asistir al centro deportivo. Algunas trabajan en horarios irregulares; otras consideran que el precio de las actividades es demasiado elevado. La semana anterior a la reunión, la asociación había distribuido una encuesta entre los vecinos.</p><p>Durante la reunión, la coordinadora se alegró de que hubieran respondido tantas personas. Sin embargo, le preocupaba que el programa dejara fuera precisamente a quienes más lo necesitaban. Por eso propuso que se ofrecieran actividades gratuitas al aire libre y pidió que se reservaran algunas plazas para personas con dificultades económicas.</p><p>El responsable del centro consideró que la propuesta era interesante, pero explicó que los recursos eran limitados. Sugirió que se realizara una prueba de seis semanas para valorar la asistencia y los gastos. Si la experiencia funcionara bien, la asociación estudiaría la posibilidad de ampliar el programa. Por ahora, la decisión definitiva sigue pendiente.</p>"
       }
     }
   },

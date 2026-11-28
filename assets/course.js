@@ -7,8 +7,8 @@
   const d=units[n]||units[1];
   window.ISP10_DATA=d;
   window.ISP10_COURSE={units,number:n};
-  document.getElementById('current-unit-heading').textContent='CONTENIDOS · UNIDAD '+n;
-  document.getElementById('unit-switcher-label').textContent=String(n).padStart(2,'0')+' · '+d.unit.title;
+  document.getElementById('current-unit-heading').textContent='CONTENIDOS: UNIDAD '+n;
+  document.getElementById('unit-switcher-label').textContent=String(n).padStart(2,'0')+'. '+d.unit.title;
   const esc=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/"/g,'&quot;');
   document.getElementById('unit-nav').innerHTML=Array.from({length:12},(_,i)=>{
     const k=i+1,u=units[k],ready=!!u?.lessons?.length,selected=k===n;
