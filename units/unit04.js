@@ -66,7 +66,7 @@ window.ISP10_UNITS[4] = {
       "id": "repaso4",
       "title": "Repaso y autoevaluación",
       "icon": "✓",
-      "minutes": 45,
+      "minutes": 30,
       "type": "Evaluación",
       "index": "4.8"
     }
@@ -4108,7 +4108,7 @@ window.ISP10_UNITS[4] = {
       ]
     },
     "repaso4": {
-      "blocks": "<section class=\"lesson-block\"><h2>Antes de empezar</h2><p>Realiza las actividades sin consultar las explicaciones. Corrige al terminar y revisa los errores antes de repetirlas. Las respuestas abiertas y la expresión oral se valoran con los modelos y criterios, no con la puntuación automática.</p></section>",
+      "blocks": "<section class=\"lesson-block\"><h2>Antes de empezar</h2><p>Realiza las actividades sin consultar las explicaciones. Corrige al terminar y revisa los errores antes de repetirlas. Las tareas de reformulación y mediación se revisan comparando las respuestas con los modelos; no forman parte de la puntuación automática.</p></section>",
       "exerciseTitle": "Autoevaluación",
       "exerciseNote": "Completa las actividades. En las preguntas cerradas, pulsa «Corregir respuestas»; en las abiertas, consulta el modelo después de responder.",
       "questions": [
@@ -4456,21 +4456,6 @@ window.ISP10_UNITS[4] = {
               "model": "Me alegra que hayas encontrado una solución. ¿Y si fuéramos a caminar juntos mañana?"
             }
           ]
-        },
-        {
-          "title": "7. Producción escrita y oral · Resuelve las situaciones y compara tu respuesta con los criterios",
-          "items": [
-            {
-              "type": "open",
-              "q": "Escribe un mensaje de 80–100 palabras a un amigo que quiere cambiar sus hábitos, pero tiene poco tiempo. Reconoce su dificultad, formula dos consejos con estructuras diferentes y propone una actividad compartida.",
-              "model": "Modelo: Entiendo que te cueste encontrar tiempo para ti, especialmente después de una jornada de trabajo tan larga. Yo en tu lugar empezaría por revisar qué compromisos puedes reducir. Te aconsejo que elijas una actividad que realmente disfrutes y que no te exija cambiar toda tu rutina de golpe. ¿Y si fuéramos a dar un paseo juntos dos tardes a la semana? Así podríamos desconectar y hablar de nuestras cosas. Espero que encuentres una forma de cuidarte que se adapte a tus horarios, sin sentirte obligado a hacerlo todo perfectamente. Criterios: 80–100 palabras, empatía, dos consejos distintos, propuesta y coherencia."
-            },
-            {
-              "type": "open",
-              "q": "Habla durante 1–2 minutos: tu centro deportivo quiere cambiar los horarios. Valora la propuesta, plantea una posible dificultad, formula una petición cortés y explica qué harías en una situación hipotética. Escribe aquí solo un guion breve, no un texto para leer.",
-              "model": "Guion orientativo: valorar la ampliación; preocuparse por los usuarios de tarde; pedir que se mantengan ciertas clases; si hubiera más personal, ofrecer dos horarios. Criterios: claridad, registro adecuado, variedad de estructuras, uso del subjuntivo y condicional, fluidez. No se evalúa automáticamente la expresión oral."
-            }
-          ]
         }
       ],
       "activityOrder": [
@@ -4496,10 +4481,6 @@ window.ISP10_UNITS[4] = {
         },
         {
           "title": "6. Mediación · Transmite el mensaje en español sin traducir palabra por palabra",
-          "open": true
-        },
-        {
-          "title": "7. Producción escrita y oral · Resuelve las situaciones y compara tu respuesta con los criterios",
           "open": true
         }
       ],
