@@ -66,7 +66,7 @@ window.ISP10_UNITS[4] = {
       "id": "repaso4",
       "title": "Repaso y autoevaluación",
       "icon": "✓",
-      "minutes": 20,
+      "minutes": 45,
       "type": "Evaluación",
       "index": "4.8"
     }
@@ -4108,126 +4108,404 @@ window.ISP10_UNITS[4] = {
       ]
     },
     "repaso4": {
-      "blocks": "",
+      "blocks": "<section class=\"lesson-block\"><h2>Antes de empezar</h2><p>Realiza las actividades sin consultar las explicaciones. Corrige al terminar y revisa los errores antes de repetirlas. Las respuestas abiertas y la expresión oral se valoran con los modelos y criterios, no con la puntuación automática.</p></section>",
       "exerciseTitle": "Autoevaluación",
-      "exerciseNote": "Responde y pulsa «Corregir respuestas».",
+      "exerciseNote": "Completa las actividades. En las preguntas cerradas, pulsa «Corregir respuestas»; en las abiertas, consulta el modelo después de responder.",
       "questions": [
         {
           "type": "gap",
-          "q": "Si yo fuera tú, ____ (pedir; condicional simple) información.",
+          "q": "— ¿Qué te dijo el monitor? — Me pidió que ___ (hacer, yo) el calentamiento antes de la sesión. La sesión fue ayer.",
           "answers": [
-            "pediría"
+            "hiciera",
+            "hiciese"
           ],
-          "ex": "Si fuera tú + condicional."
+          "ex": "Petición situada en el pasado: imperfecto de subjuntivo."
         },
         {
           "type": "gap",
-          "q": "El entrenador recomendó que ____ (hacer, nosotros; imperfecto de subjuntivo) una pausa.",
+          "q": "— ¿Has solucionado el problema? — Sí, ya está resuelto. Me alegra que mis compañeros me ___ (ayudar) ayer. Utiliza un tiempo compuesto con referencia al presente.",
           "answers": [
-            "hiciéramos",
-            "hiciésemos"
+            "hayan ayudado"
           ],
-          "ex": "Hicieron → hiciéramos/hiciésemos."
+          "ex": "La ayuda precede a la reacción presente."
         },
         {
           "type": "gap",
-          "q": "Me parece importante que ____ (haber; presente de subjuntivo) opciones para todos.",
+          "q": "— ¿Qué esperaban de vosotros aquella semana? — Querían que ___ (venir, nosotros) al centro al día siguiente.",
           "answers": [
-            "haya"
+            "viniéramos",
+            "viniésemos"
           ],
-          "ex": "La valoración introduce subjuntivo."
+          "ex": "Deseo pasado con acción posterior."
+        },
+        {
+          "type": "gap",
+          "q": "— ¿Qué harías si tuvieras más tiempo? — ___ (salir, yo) a caminar cada tarde.",
+          "answers": [
+            "saldría"
+          ],
+          "ex": "Consecuencia hipotética: condicional."
+        },
+        {
+          "type": "gap",
+          "q": "— ¿Puedo entrar? — La encargada nos permite ___ (utilizar) la sala hasta las ocho.",
+          "answers": [
+            "utilizar"
+          ],
+          "ex": "Permitir + infinitivo referido al destinatario."
+        },
+        {
+          "type": "gap",
+          "q": "— ¿Por qué estás contenta? — Me alegro de que ahora ___ (estar, tú) mejor.",
+          "answers": [
+            "estés"
+          ],
+          "ex": "Sentimiento actual ante una situación simultánea."
+        },
+        {
+          "type": "gap",
+          "q": "— ¿Qué te sorprendió en aquella reunión? — Que ya ___ (resolver, ellos) el problema antes de que llegáramos. Utiliza el tiempo compuesto referido al pasado.",
+          "answers": [
+            "hubieran resuelto",
+            "hubiesen resuelto"
+          ],
+          "ex": "Anterioridad respecto a una reacción pasada."
+        },
+        {
+          "type": "gap",
+          "q": "— ¿Qué podemos hacer mañana? — Te propongo que ___ (ir, nosotros) al parque.",
+          "answers": [
+            "vayamos"
+          ],
+          "ex": "Propuesta actual con proyección futura."
         },
         {
           "type": "choice",
-          "q": "¿Qué frase expresa una constatación?",
+          "q": "Una amiga te cuenta que no consigue desconectar del trabajo. Quieres sugerir un pequeño cambio sin imponerlo.",
           "options": [
-            "Es una pena que cierre.",
-            "Es cierto que cierra.",
-            "Es necesario que cierre."
+            "Tienes que dejar de trabajar tanto, sin excusas.",
+            "¿Y si reservaras una tarde para ti?",
+            "No entiendo que sigas trabajando."
           ],
           "answer": 1,
-          "ex": "Es cierto que presenta una afirmación."
+          "ex": "La interrogación atenúa el consejo y propone un cambio asumible."
         },
         {
           "type": "choice",
-          "q": "«Es lógico que los usuarios ___ una solución».",
+          "q": "En una consulta, necesitas pedir a una profesional que repita una información. La tratas de usted.",
           "options": [
-            "buscan",
-            "busquen"
+            "¿Te importaría repetirlo?",
+            "Me gustaría que me lo explicaras otra vez.",
+            "¿Podría repetirlo, por favor?"
+          ],
+          "answer": 2,
+          "ex": "Podría mantiene el tratamiento de usted."
+        },
+        {
+          "type": "choice",
+          "q": "El casco es obligatorio en una actividad. Debes comunicar claramente la norma.",
+          "options": [
+            "Tenéis que llevar casco para participar.",
+            "Quizá os conviniera llevar casco.",
+            "Yo que vosotros llevaría casco."
+          ],
+          "answer": 0,
+          "ex": "La obligación debe distinguirse de una recomendación opcional."
+        },
+        {
+          "type": "choice",
+          "q": "El responsable dice: «Insisto en que el grupo llegue a las ocho». ¿Cuál es su intención?",
+          "options": [
+            "Informar de una costumbre del grupo.",
+            "Solicitar que el grupo llegue a esa hora.",
+            "Confirmar que el grupo llegó puntualmente."
           ],
           "answer": 1,
-          "ex": "Es lógico que expresa valoración."
-        },
-        {
-          "type": "gap",
-          "q": "Si ____ (tener, yo; imperfecto de subjuntivo) más tiempo, haría deporte.",
-          "answers": [
-            "tuviera",
-            "tuviese"
-          ],
-          "ex": "La hipótesis utiliza imperfecto de subjuntivo."
+          "ex": "Insistir en que + subjuntivo expresa aquí influencia."
         },
         {
           "type": "choice",
-          "q": "«El médico afirma que los resultados ___ normales».",
+          "q": "«Me alegra que hayas conseguido plaza». ¿Qué comunica el hablante?",
           "options": [
-            "son",
-            "sean"
+            "Una duda sobre la inscripción.",
+            "Una instrucción para inscribirse.",
+            "Una reacción positiva ante la inscripción."
+          ],
+          "answer": 2,
+          "ex": "El subjuntivo expresa una reacción, no niega el hecho."
+        },
+        {
+          "type": "choice",
+          "q": "En una biblioteca, quieres pedir permiso para abrir la ventana.",
+          "options": [
+            "¿Te importaría que abriera la ventana?",
+            "Te recomiendo que abras la ventana.",
+            "Me preocupa que abras la ventana."
           ],
           "answer": 0,
-          "ex": "Afirma que introduce una constatación."
-        },
-        {
-          "type": "gap",
-          "q": "¿Le importaría que ____ (esperar, nosotros; imperfecto de subjuntivo) aquí?",
-          "answers": [
-            "esperáramos",
-            "esperásemos"
-          ],
-          "ex": "Petición atenuada con imperfecto de subjuntivo."
+          "ex": "La pregunta solicita permiso para una acción del hablante."
         },
         {
           "type": "choice",
-          "q": "¿Cuál es una recomendación general?",
+          "q": "Después de la consulta, el médico le entregó el documento necesario para adquirir el medicamento.",
           "options": [
-            "Es conveniente informarse.",
-            "Te aconsejo que te informes.",
-            "Infórmate."
-          ],
-          "answer": 0,
-          "ex": "La construcción impersonal con infinitivo no indica destinatario."
-        },
-        {
-          "type": "gap",
-          "q": "En aquel momento no creía que ellos ____ (saber; imperfecto de subjuntivo) la respuesta.",
-          "answers": [
-            "supieran",
-            "supiesen"
-          ],
-          "ex": "Supieron → supieran/supiesen."
-        },
-        {
-          "type": "choice",
-          "q": "«Me alegro de que ya ___ la prueba» (tú, acción terminada).",
-          "options": [
-            "has terminado",
-            "hayas terminado"
+            "Una lista de espera",
+            "Una receta médica",
+            "Una prueba diagnóstica"
           ],
           "answer": 1,
-          "ex": "El sentimiento introduce subjuntivo."
+          "ex": "La receta prescribe un medicamento."
         },
         {
           "type": "choice",
-          "q": "¿Qué significa «estar en forma»?",
+          "q": "Antes de iniciar la actividad física, el grupo realiza ejercicios suaves de preparación.",
           "options": [
-            "Estar físicamente preparado",
-            "Estar ingresado",
-            "Estar en lista de espera"
+            "Una recaída",
+            "Un ingreso",
+            "Un calentamiento"
+          ],
+          "answer": 2,
+          "ex": "El calentamiento prepara para la actividad física."
+        },
+        {
+          "type": "choice",
+          "q": "Lleva horas en la cama, pero no consigue quedarse dormida.",
+          "options": [
+            "Le cuesta conciliar el sueño.",
+            "Le cuesta estar en forma.",
+            "Le cuesta afrontar una recaída."
           ],
           "answer": 0,
-          "ex": "Se refiere a una buena condición física."
+          "ex": "Conciliar el sueño significa quedarse dormido."
+        },
+        {
+          "type": "choice",
+          "q": "Ha vuelto a manifestarse un problema de salud después de una mejoría.",
+          "options": [
+            "Un efecto secundario necesariamente",
+            "Una recaída",
+            "Un tratamiento"
+          ],
+          "answer": 1,
+          "ex": "Recaída es la reaparición de un problema tras mejorar."
+        },
+        {
+          "type": "choice",
+          "q": "Le han asignado una consulta, pero todavía debe esperar a que haya una cita disponible.",
+          "options": [
+            "Está en una lista de espera.",
+            "Está en forma.",
+            "Está de ingreso hospitalario."
+          ],
+          "answer": 0,
+          "ex": "La lista de espera reúne personas pendientes de recibir un servicio."
+        },
+        {
+          "type": "choice",
+          "q": "Trabaja sentado y apenas realiza actividad física fuera del trabajo.",
+          "options": [
+            "Sigue un entrenamiento intensivo.",
+            "Tiene mucha resistencia física.",
+            "Lleva una vida sedentaria."
+          ],
+          "answer": 2,
+          "ex": "Sedentaria describe una vida con poca actividad física."
+        },
+        {
+          "type": "choice",
+          "q": "Ha tomado un medicamento por su cuenta, sin indicación profesional para ese uso.",
+          "options": [
+            "Ha solicitado atención primaria.",
+            "Se ha automedicado.",
+            "Ha realizado una prueba diagnóstica."
+          ],
+          "answer": 1,
+          "ex": "Automedicarse implica tomar medicamentos por iniciativa propia sin esa indicación."
+        },
+        {
+          "type": "choice",
+          "q": "Un tratamiento produce una reacción distinta de su efecto principal.",
+          "options": [
+            "Un efecto secundario",
+            "Un equipamiento",
+            "Un calentamiento"
+          ],
+          "answer": 0,
+          "ex": "Un efecto secundario es distinto del efecto principal."
+        },
+        {
+          "type": "choice",
+          "q": "¿Qué motivó la iniciativa de la asociación?",
+          "options": [
+            "La falta de interés por el bienestar.",
+            "Las dificultades para acceder a las actividades existentes.",
+            "La intención de sustituir el centro deportivo."
+          ],
+          "answer": 1,
+          "ex": "La propuesta responde a horarios incompatibles y barreras económicas."
+        },
+        {
+          "type": "choice",
+          "q": "¿Qué había sucedido antes de la reunión?",
+          "options": [
+            "Se había distribuido una encuesta.",
+            "Se había aprobado el programa definitivo.",
+            "Se habían contratado monitores."
+          ],
+          "answer": 0,
+          "ex": "La encuesta se distribuyó la semana anterior."
+        },
+        {
+          "type": "choice",
+          "q": "¿Por qué se propone una prueba de seis semanas?",
+          "options": [
+            "Para garantizar que todos participarán.",
+            "Para evitar evaluar el coste.",
+            "Para valorar asistencia y viabilidad antes de decidir."
+          ],
+          "answer": 2,
+          "ex": "La prueba permite reunir información antes de asumir compromisos."
+        },
+        {
+          "type": "choice",
+          "q": "¿Qué preocupación expresa la coordinadora?",
+          "options": [
+            "Que no se haya informado de la encuesta.",
+            "Que el programa deje fuera a quienes más lo necesitan.",
+            "Que los vecinos prefieran actividades gratuitas."
+          ],
+          "answer": 1,
+          "ex": "Quiere que el programa sea accesible a quienes tienen más dificultades."
+        },
+        {
+          "type": "choice",
+          "q": "¿Qué implica «pidió que se reservaran algunas plazas»?",
+          "options": [
+            "Las plazas ya estaban reservadas.",
+            "Se solicitó una medida cuya realización no queda confirmada.",
+            "Se prohibió la participación de otros vecinos."
+          ],
+          "answer": 1,
+          "ex": "Una petición no confirma su cumplimiento."
+        },
+        {
+          "type": "choice",
+          "q": "¿Qué conclusión recoge mejor la posición del texto?",
+          "options": [
+            "Promover el bienestar exige considerar tanto la accesibilidad como los recursos disponibles.",
+            "La actividad física debe ser obligatoria para todos.",
+            "La única dificultad es la falta de instalaciones."
+          ],
+          "answer": 0,
+          "ex": "El proyecto busca equilibrar acceso, demanda y recursos."
         }
-      ]
+      ],
+      "exerciseGroups": {
+        "0": "1. Gramática en contexto · Completa el diálogo con la forma adecuada del verbo",
+        "8": "2. Intención y registro · Selecciona la intervención más adecuada para cada situación",
+        "14": "3. Vocabulario en contexto · Elige la expresión que completa cada situación",
+        "22": "5. Comprensión lectora · Lee el texto y responde"
+      },
+      "openGroups": [
+        {
+          "title": "4. Reformulación · Mantén el significado y sigue la indicación",
+          "items": [
+            {
+              "type": "open",
+              "q": "«Deberías pedir información antes de inscribirte». Reformula con Si yo fuera tú.",
+              "model": "Si yo fuera tú, pediría información antes de inscribirme."
+            },
+            {
+              "type": "open",
+              "q": "«Quiero que descanses». Cuenta lo que te dijo ayer, desde una perspectiva pasada.",
+              "model": "Me dijo que quería que descansara/descansase."
+            },
+            {
+              "type": "open",
+              "q": "«Me alegra que hayas encontrado una solución». Traslada la reacción y el punto de referencia al pasado, manteniendo la anterioridad.",
+              "model": "Me alegró que hubieras/hubieses encontrado una solución."
+            },
+            {
+              "type": "open",
+              "q": "«¿Puedes hablar un poco más bajo?». Reformula como petición atenuada y utiliza usted.",
+              "model": "¿Podría hablar un poco más bajo, por favor?"
+            },
+            {
+              "type": "open",
+              "q": "«Te permito que utilices mi material». Reformula con infinitivo.",
+              "model": "Te permito utilizar mi material."
+            }
+          ]
+        },
+        {
+          "title": "6. Mediación · Transmite el mensaje en español sin traducir palabra por palabra",
+          "items": [
+            {
+              "type": "open",
+              "q": "Un amigo necesita conocer las instrucciones del centro: Πρέπει να κάνεις κράτηση. Καλό θα ήταν να φτάσεις δέκα λεπτά νωρίτερα.",
+              "model": "Tienes que reservar. Sería conveniente que llegaras diez minutos antes."
+            },
+            {
+              "type": "open",
+              "q": "Transmite una petición del responsable: Μας ζήτησε να μην χρησιμοποιήσουμε την αίθουσα μέχρι την επόμενη μέρα.",
+              "model": "Nos pidió que no utilizáramos/utilizásemos la sala hasta el día siguiente."
+            },
+            {
+              "type": "open",
+              "q": "Comunica una reacción y una propuesta: Χαίρομαι που βρήκες λύση. Τι θα έλεγες να πηγαίναμε μαζί για περπάτημα αύριο;",
+              "model": "Me alegra que hayas encontrado una solución. ¿Y si fuéramos a caminar juntos mañana?"
+            }
+          ]
+        },
+        {
+          "title": "7. Producción escrita y oral · Resuelve las situaciones y compara tu respuesta con los criterios",
+          "items": [
+            {
+              "type": "open",
+              "q": "Escribe un mensaje de 80–100 palabras a un amigo que quiere cambiar sus hábitos, pero tiene poco tiempo. Reconoce su dificultad, formula dos consejos con estructuras diferentes y propone una actividad compartida.",
+              "model": "Modelo: Entiendo que te cueste encontrar tiempo para ti, especialmente después de una jornada de trabajo tan larga. Yo en tu lugar empezaría por revisar qué compromisos puedes reducir. Te aconsejo que elijas una actividad que realmente disfrutes y que no te exija cambiar toda tu rutina de golpe. ¿Y si fuéramos a dar un paseo juntos dos tardes a la semana? Así podríamos desconectar y hablar de nuestras cosas. Espero que encuentres una forma de cuidarte que se adapte a tus horarios, sin sentirte obligado a hacerlo todo perfectamente. Criterios: 80–100 palabras, empatía, dos consejos distintos, propuesta y coherencia."
+            },
+            {
+              "type": "open",
+              "q": "Habla durante 1–2 minutos: tu centro deportivo quiere cambiar los horarios. Valora la propuesta, plantea una posible dificultad, formula una petición cortés y explica qué harías en una situación hipotética. Escribe aquí solo un guion breve, no un texto para leer.",
+              "model": "Guion orientativo: valorar la ampliación; preocuparse por los usuarios de tarde; pedir que se mantengan ciertas clases; si hubiera más personal, ofrecer dos horarios. Criterios: claridad, registro adecuado, variedad de estructuras, uso del subjuntivo y condicional, fluidez. No se evalúa automáticamente la expresión oral."
+            }
+          ]
+        }
+      ],
+      "activityOrder": [
+        {
+          "title": "1. Gramática en contexto · Completa el diálogo con la forma adecuada del verbo",
+          "open": false
+        },
+        {
+          "title": "2. Intención y registro · Selecciona la intervención más adecuada para cada situación",
+          "open": false
+        },
+        {
+          "title": "3. Vocabulario en contexto · Elige la expresión que completa cada situación",
+          "open": false
+        },
+        {
+          "title": "4. Reformulación · Mantén el significado y sigue la indicación",
+          "open": true
+        },
+        {
+          "title": "5. Comprensión lectora · Lee el texto y responde",
+          "open": false
+        },
+        {
+          "title": "6. Mediación · Transmite el mensaje en español sin traducir palabra por palabra",
+          "open": true
+        },
+        {
+          "title": "7. Producción escrita y oral · Resuelve las situaciones y compara tu respuesta con los criterios",
+          "open": true
+        }
+      ],
+      "readingGroups": {
+        "5. Comprensión lectora · Lee el texto y responde": "<h3>Un programa de bienestar accesible</h3><p>Una asociación vecinal quiere impulsar un programa de actividad física para personas que tienen dificultades para asistir al centro deportivo. Algunas trabajan en horarios irregulares; otras consideran que el precio de las actividades es demasiado elevado. La semana anterior a la reunión, la asociación había distribuido una encuesta entre los vecinos.</p><p>Durante la reunión, la coordinadora se alegró de que hubieran respondido tantas personas. Sin embargo, le preocupaba que el programa dejara fuera precisamente a quienes más lo necesitaban. Por eso propuso que se ofrecieran actividades gratuitas al aire libre y pidió que se reservaran algunas plazas para personas con dificultades económicas.</p><p>El responsable del centro consideró que la propuesta era interesante, pero explicó que los recursos eran limitados. Sugirió que se realizara una prueba de seis semanas para valorar la asistencia y los gastos. Si la experiencia funcionara bien, la asociación estudiaría la posibilidad de ampliar el programa. Por ahora, la decisión definitiva sigue pendiente.</p>"
+      }
     }
   },
   "vocabulary": [
