@@ -6,10 +6,10 @@
   main.dataset.unit = String(D.unit.number);
   const side = document.getElementById('sidebar');
   const scrim = document.getElementById('mobile-scrim');
-  let state = {results:{},drafts:{},draftBanks:{},writings:{},previousResults:{}};
+  let state = {results:{},drafts:{},draftBanks:{},writings:{},previousResults:{},resultHistory:{}};
 
   function load() {
-    try {const old = JSON.parse(localStorage.getItem(STORE) || '{}');state={results:old.results||{},drafts:old.drafts||{},draftBanks:old.draftBanks||{},writings:old.writings||{},previousResults:old.previousResults||{}};} catch(e) {}
+    try {const old = JSON.parse(localStorage.getItem(STORE) || '{}');state={results:old.results||{},drafts:old.drafts||{},draftBanks:old.draftBanks||{},writings:old.writings||{},previousResults:old.previousResults||{},resultHistory:old.resultHistory||{}};} catch(e) {}
   }
   function save() { try {localStorage.setItem(STORE,JSON.stringify(state));} catch(e) {} }
   function escapeHTML(s) {return String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
@@ -83,6 +83,15 @@
     const core=new Set(p.coreQuestions);
     return p.questions.map((_,i)=>i).filter(i=>extra?!core.has(i):core.has(i));
   }
+  function archiveSelectedResult(id){
+    state.resultHistory=state.resultHistory||{};
+    const history=state.resultHistory[id]||[];
+    for(const previous of [state.previousResults[id],state.results[id]]){
+      if(previous&&!history.some(item=>JSON.stringify(item)===JSON.stringify(previous)))history.push(previous);
+    }
+    state.resultHistory[id]=history;
+    state.previousResults[id]=state.results[id];
+  }
   function renderSelectedActivities(p,d,extra=false){
     const indices=new Set(selectedQuestionIndices(p,extra));
     const starts=Object.keys(p.exerciseGroups).map(Number).sort((a,b)=>a-b);
@@ -146,7 +155,7 @@
       summary.classList.toggle('low',pct<60);
       summary.textContent=(extra?'Aciertos en las respuestas contestadas: '+score+'/'+indices.length:score+' de '+indices.length+' correctas')+' ('+pct+' %). '+(extra?'Esta práctica no modifica la nota principal.':filled<indices.length?'Completa las pendientes para registrar el resultado.':'');
       if(!extra&&filled===indices.length){
-        if(oldResultFor(id))state.previousResults[id]=state.results[id];
+        if(oldResultFor(id))archiveSelectedResult(id);
         state.results[id]={score,total:indices.length,at:new Date().toISOString(),bank:bankSignature(id)};save();form.closest('.exercise-panel').querySelector('.legacy-notice')?.remove();updateProgress();
         const head=form.closest('.exercise-panel').querySelector('.exercise-head'),badge=head.querySelector('.score-label');
         if(badge)badge.textContent=score+'/'+indices.length+' ('+pct+' %)';else head.insertAdjacentHTML('beforeend','<div class="score-label" title="Último intento completo del recorrido principal">'+score+'/'+indices.length+' ('+pct+' %)</div>');
@@ -169,7 +178,7 @@
   function initVocabulary(){const target=document.getElementById('vocab-app');if(!target)return;const cats=['Todos',...new Set(D.vocabulary.map(w=>w.category))];target.innerHTML=`<div class="vocab-categories" role="group" aria-label="Filtrar vocabulario">${cats.map((c,i)=>`<button class="filter-chip" type="button" aria-pressed="${i===0}" data-cat="${escapeHTML(c)}">${escapeHTML(c)}</button>`).join('')}</div><label for="vocab-search" class="sr-only">Buscar en vocabulario</label><input id="vocab-search" class="vocab-search" type="search" placeholder="Buscar una expresión o definición…"><p class="exercise-note" id="vocab-count"></p><div class="vocab-grid" id="vocab-results"></div>`;let cat='Todos',query='';const render=()=>{const hits=D.vocabulary.filter(w=>(cat==='Todos'||w.category===cat)&&searchNorm(`${w.term} ${w.definition} ${w.example}`).includes(searchNorm(query)));document.getElementById('vocab-count').textContent=`${hits.length} expresiones encontradas`;document.getElementById('vocab-results').innerHTML=hits.map(w=>`<div class="vocab-card"><strong>${escapeHTML(w.term)}</strong><p>${escapeHTML(w.definition)}</p><em>«${escapeHTML(w.example)}»</em></div>`).join('')||'<p class="vocab-empty">No se han encontrado resultados.</p>';};target.querySelectorAll('[data-cat]').forEach(btn=>btn.addEventListener('click',()=>{cat=btn.dataset.cat;target.querySelectorAll('[data-cat]').forEach(b=>b.setAttribute('aria-pressed',String(b===btn)));render();}));target.querySelector('#vocab-search').addEventListener('input',e=>{query=e.target.value;render();});render();}
   function initWritings(){document.querySelectorAll('[data-writing]').forEach(box=>box.addEventListener('input',()=>{state.writings[box.dataset.writing]=box.value;save();const label=document.querySelector(`[data-write-status="${box.dataset.writing}"]`);label.textContent='Borrador actualizado: '+box.value.trim().split(/\s+/).filter(Boolean).length+' palabras';}));}
   function downloadText(name,contents){const file=new Blob([contents],{type:'text/plain;charset=utf-8'});const url=URL.createObjectURL(file);const link=document.createElement('a');link.href=url;link.download=name;document.body.append(link);link.click();link.remove();setTimeout(()=>URL.revokeObjectURL(url),1000);}
-  function bindLocalButtons(){document.querySelectorAll('[data-export-writing]').forEach(b=>b.addEventListener('click',()=>{const w=b.dataset.exportWriting;downloadText(`ISP10-unidad${D.unit.number}-${w}.txt`,state.writings[w]||'');speak('Texto preparado para descargar.');}));const exportButton=document.getElementById('export-progress');if(exportButton)exportButton.addEventListener('click',()=>{const lines=[`ISP10 – Unidad ${D.unit.number}: Mis resultados`,''];D.lessons.forEach(l=>{const r=resultFor(l.id),old=oldResultFor(l.id),past=state.previousResults[l.id];lines.push(`${l.title}: ${r?`${r.score}/${r.total} (${Math.round(r.score/r.total*100)} %), edición actual`:old?`${old.score}/${old.total} (${Math.round(old.score/old.total*100)} %), edición anterior`:'Pendiente'}`);if(past&&r)lines.push(`  Resultado anterior conservado: ${past.score}/${past.total}`);});lines.push('','Datos guardados localmente.');downloadText(`ISP10-progreso-unidad${D.unit.number}.txt`,lines.join('\n'));});const resetButton=document.getElementById('reset-progress');if(resetButton)resetButton.addEventListener('click',()=>{if(window.confirm('¿Borrar todos los resultados y respuestas de los ejercicios de esta unidad? Los textos redactados se conservarán.')){state.results={};state.drafts={};state.draftBanks={};state.previousResults={};save();navigate();speak('Resultados reiniciados.');}});}
+  function bindLocalButtons(){document.querySelectorAll('[data-export-writing]').forEach(b=>b.addEventListener('click',()=>{const w=b.dataset.exportWriting;downloadText(`ISP10-unidad${D.unit.number}-${w}.txt`,state.writings[w]||'');speak('Texto preparado para descargar.');}));const exportButton=document.getElementById('export-progress');if(exportButton)exportButton.addEventListener('click',()=>{const lines=[`ISP10 – Unidad ${D.unit.number}: Mis resultados`,''];D.lessons.forEach(l=>{const r=resultFor(l.id),old=oldResultFor(l.id),past=state.previousResults[l.id];lines.push(`${l.title}: ${r?`${r.score}/${r.total} (${Math.round(r.score/r.total*100)} %), edición actual`:old?`${old.score}/${old.total} (${Math.round(old.score/old.total*100)} %), edición anterior`:'Pendiente'}`);if(past&&r)lines.push(`  Resultado anterior conservado: ${past.score}/${past.total}`);(state.resultHistory?.[l.id]||[]).filter(item=>JSON.stringify(item)!==JSON.stringify(past)).forEach(item=>lines.push(`  Resultado histórico conservado: ${item.score}/${item.total}${item.at?' ('+item.at+')':''}`));});lines.push('','Datos guardados localmente.');downloadText(`ISP10-progreso-unidad${D.unit.number}.txt`,lines.join('\n'));});const resetButton=document.getElementById('reset-progress');if(resetButton)resetButton.addEventListener('click',()=>{if(window.confirm('¿Borrar todos los resultados y respuestas de los ejercicios de esta unidad? Los textos redactados se conservarán.')){state.results={};state.drafts={};state.draftBanks={};state.previousResults={};state.resultHistory={};save();navigate();speak('Resultados reiniciados.');}});}
   document.querySelector('.skip-link').addEventListener('click',e=>{e.preventDefault();main.focus({preventScroll:true});main.scrollIntoView({block:'start'});});document.getElementById('open-menu').addEventListener('click',showMenu);document.getElementById('close-menu').addEventListener('click',closeMenu);scrim.addEventListener('click',closeMenu);document.getElementById('print-page').addEventListener('click',()=>window.print());document.addEventListener('keydown',e=>{if(e.key==='Escape')closeMenu();});window.addEventListener('hashchange',navigate);load();navInit();navigate();
 })();
 
