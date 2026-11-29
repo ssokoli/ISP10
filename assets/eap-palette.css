@@ -200,4 +200,8 @@ body,button,input,textarea,select{font-family:var(--sans)}
 }
 /* Allow long Unit 4 headings to fit narrow mobile viewports. */
 #main[data-unit="4"] .page-title { overflow-wrap:anywhere; }
+#main[data-unit="4"] :is(.additional-practice,.reference-disclosure) { margin-block:1.25rem; border:1px solid var(--line); border-radius:6px; padding:1rem; }
+#main[data-unit="4"] :is(.additional-practice,.reference-disclosure)>summary { cursor:pointer; font-weight:700; color:var(--ink); overflow-wrap:anywhere; }
+#main[data-unit="4"] .additional-practice[open]>summary { margin-bottom:1rem; }
+#main[data-unit="4"] .additional-practice .activity-group { margin-top:1.5rem; }
 
