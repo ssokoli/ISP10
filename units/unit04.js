@@ -4523,110 +4523,302 @@ window.ISP10_UNITS[4] = {
       ]
     },
     "destrezas4": {
-      "blocks": "<section class=\"lesson-block\"><h2>Comprensión lectora</h2><div class=\"example\"><h3>Un polideportivo para todos</h3><p>El polideportivo de un barrio abre a las nueve de la mañana. Un grupo de vecinos ha pedido al ayuntamiento que adelante la apertura una hora. Según ellos, muchos trabajadores quieren hacer ejercicio antes de empezar su jornada, pero el horario actual se lo impide. La dirección del centro reconoce que existe demanda, aunque considera que contratar más personal supondría un gasto difícil de asumir.</p><p>La asociación vecinal ha propuesto que se pruebe el horario durante un mes, únicamente los martes y jueves. Al finalizar la prueba se registrarían los gastos y la asistencia. Si la participación fuera escasa, se mantendría el horario anterior. Si hubiera suficiente demanda, se estudiaría ampliar la medida a otros días.</p><p>La propuesta no pretende beneficiar únicamente a quienes trabajan por la mañana. También busca repartir mejor la afluencia de usuarios, ya que por las tardes muchas actividades están completas. Algunos vecinos sugieren reservar plazas para personas mayores, mientras que otros prefieren que todas las plazas se asignen por orden de solicitud. El ayuntamiento todavía no ha aprobado ninguna de las medidas.</p></div></section>",
-      "exerciseTitle": "Comprueba la comprensión",
-      "exerciseNote": "Responde y pulsa «Corregir respuestas».",
+      "introduction": "Comprende puntos de vista y condiciones implícitas, selecciona información útil y adapta tus propuestas al destinatario.",
+      "blocks": "<section class=\"lesson-block\"><h2>Leer más allá de una frase <button type=\"button\" class=\"greek-hint grammar-hint\" data-greek=\"Το συμπέρασμα πρέπει να στηρίζεται σε ενδείξεις του κειμένου. Ξεχωρίζουμε τι δηλώνεται, τι συνάγεται και τι δεν μπορούμε να ξέρουμε. Μια πρόταση δεν είναι ήδη εγκεκριμένη απόφαση.\" aria-label=\"Leer más allá de una frase: explicación en griego\" aria-expanded=\"false\">ΕΛ</button></h2><div class=\"past-cards\"><div class=\"example past-card\"><h3>Situar</h3><p>¿Quién escribe, a quién y para qué? Distingue testimonio, gestión y relato de una iniciativa.</p></div><div class=\"example past-card\"><h3>Inferir con pruebas</h3><p>Busca un contraste, una consecuencia o una condición. Una inferencia debe apoyarse en el texto.</p></div><div class=\"example past-card\"><h3>Comprobar el alcance</h3><p>Proponer no es aprobar; aliviar no es curar; una experiencia no demuestra lo que le ocurre a todo el mundo.</p></div></div><p>Los tres textos son originales. Antes de responder, identifica el problema, el cambio propuesto y lo que sigue pendiente.</p></section><section class=\"lesson-block\"><h2>De la lectura a un mensaje útil <button type=\"button\" class=\"greek-hint grammar-hint\" data-greek=\"Η διαμεσολάβηση δεν είναι κατά λέξη μετάφραση. Επιλέγουμε τις πληροφορίες που χρειάζεται ο αποδέκτης και κρατάμε τους όρους: δεν υποσχόμαστε θέση, πρόσβαση ή αποτέλεσμα που δεν έχει επιβεβαιωθεί.\" aria-label=\"De la lectura a un mensaje útil: explicación en griego\" aria-expanded=\"false\">ΕΛ</button></h2><p><strong>Seleccionar → reorganizar → adaptar → revisar.</strong> Para una persona que necesita decidir, prioriza condiciones y siguientes pasos. Para apoyar a una amiga, reconoce su situación antes de aconsejar. Para una reunión, presenta un problema concreto y una propuesta que se pueda revisar.</p><p>La Unidad 3 trabaja la argumentación general. Aquí se aplica a una necesidad práctica: formular peticiones, negociar límites y transmitir información sin añadir garantías que no aparecen en la fuente.</p></section><section class=\"lesson-block\"><h2>Modelos de escritura: apoyar y gestionar <button type=\"button\" class=\"greek-hint grammar-hint\" data-greek=\"Στο υποστηρικτικό μήνυμα δείχνουμε κατανόηση πριν συμβουλέψουμε. Στη διοικητική επικοινωνία ξεχωρίζουμε την ερώτηση από την απόφαση: pedir información δεν σημαίνει aceptar una suspensión.\" aria-label=\"Modelos de escritura: apoyar y gestionar: explicación en griego\" aria-expanded=\"false\">ΕΛ</button></h2><p>Son ejemplos de organización y tono. Adapta los datos y desarrolla tu propia respuesta.</p><details><summary>Modelo: correo de apoyo</summary><div class=\"example\"><p>Hola, Marina:</p><p>Gracias por contarme cómo te encuentras. Con el cambio de turno y el cuidado de tu padre, entiendo que te cueste reservar un espacio para ti. No creo que se trate simplemente de organizarte mejor: ya estás atendiendo muchas cosas.</p><p>Quizá te ayudaría elegir una sola actividad que puedas mantener, en vez de intentar recuperar de golpe todas tus aficiones. Yo en tu lugar empezaría por algo que te apetezca y que no requiera desplazarte lejos. También sería conveniente que hablaras con tu equipo sobre las tareas que llegan fuera de horario. No sé qué margen tendrás, pero podrías plantear una prueba y revisarla después.</p><p>Si te sirve, puedo acompañarte a preguntar por los horarios del taller del barrio. Esta semana solo puedo el jueves por la tarde; si no te viene bien, buscamos otro momento. ¿Quieres que consulte antes si quedan plazas?</p><p>No hace falta decidirlo todo ahora. Dime qué opción te resultaría más útil y lo vemos juntas.</p><p>Un abrazo,<br>Elena</p></div><p>Reconoce circunstancias, evita culpabilizar, ofrece un cambio viable y concreta una ayuda con límites. No promete resolver una situación que desconoce.</p></details><details><summary>Modelo: correo de gestión</summary><div class=\"example\"><p>Estimado equipo:</p><p>Les escribo en relación con mi solicitud de cambio al grupo de la tarde. Gracias por aclararme que, por ahora, estoy en lista de espera y que el orden depende de la fecha de petición. Entiendo que todavía no pueden confirmar el traslado.</p><p>Antes de decidir si suspendo la inscripción, ¿podrían explicarme cómo se solicita la reactivación y si tendría que volver a pedir plaza? Me preocupa perder la reserva del grupo actual sin saber qué opciones tendría después. No doy por hecho que la bonificación garantice una plaza.</p><p>Por otra parte, agradecería que me indicaran cómo avisar a recepción para utilizar la entrada lateral. Según su correo, esta adaptación puede organizarse aunque el cambio de grupo siga pendiente.</p><p>Pueden llamarme de lunes a jueves por la tarde. Si esa franja no les resulta posible, ¿podrían proponerme otra o enviarme la información por escrito? Una vez aclaradas estas cuestiones, les comunicaré qué opción elijo.</p><p>Muchas gracias por su ayuda.</p><p>Atentamente,<br>Ana Rivas</p></div><p>La petición de información no se confunde con aceptar una opción. Mantiene usted y conserva la incertidumbre de la plaza.</p></details></section><section class=\"lesson-block\"><h2>Modelo oral y recursos para negociar <button type=\"button\" class=\"greek-hint grammar-hint\" data-greek=\"Στην προφορική παρέμβαση αφήνουμε ακουστές τις σχέσεις: πρόβλημα, πρόταση, λόγος, επιφύλαξη, εναλλακτική. Δεν αρκεί να διαβάσουμε μια λίστα συμβουλών.\" aria-label=\"Modelo oral y recursos para negociar: explicación en griego\" aria-expanded=\"false\">ΕΛ</button></h2><details><summary>Ver guion orientativo de intervención y réplica</summary><div class=\"example\"><p><strong>Planteamiento:</strong> En nuestro grupo, algunas personas se quedan atrás y otras quieren ir más deprisa. Propongo probar dos recorridos con un encuentro final común.</p><p><strong>Razón:</strong> Así podríamos elegir según cómo nos encontremos ese día, sin asignar a nadie una etiqueta fija.</p><p><strong>Reserva:</strong> Entiendo la preocupación de que el grupo se divida. Por eso mantendría un inicio y un cierre compartidos.</p><p><strong>Petición y negociación:</strong> ¿Podríamos contar con dos personas de referencia? Si no hay suficientes voluntarios, preferiría reducir el número de salidas antes que anunciar algo que no podemos organizar.</p><p><strong>Cierre:</strong> Después recogería también las opiniones de quienes no vuelvan. La asistencia por sí sola no nos dirá a quién hemos dejado fuera.</p><p><strong>Réplica a «No tenemos personal suficiente»:</strong> Es una limitación real. ¿Les serviría probar solo una salida y decidir después? Si tampoco fuera viable, tendríamos que buscar otra organización.</p></div></details><p>Para ganar claridad: «El problema concreto es…», «La ventaja sería…», «Entiendo esa reserva; por eso…», «¿Les serviría…?», «Queda pendiente confirmar…». No hace falta memorizar el modelo.</p></section><section class=\"lesson-block\"><h2>Criterios para revisar tu producción</h2><div class=\"table-scroll\"><table class=\"content-table\"><thead><tr><th>Criterio</th><th>Logrado cuando…</th><th>Si falta, revisa…</th></tr></thead><tbody><tr><td>Adecuación</td><td>El destinatario sabe por qué escribes o hablas y qué necesitas.</td><td>El propósito, el trato y el cierre.</td></tr><tr><td>Contenido y mediación</td><td>Seleccionas datos relevantes y mantienes las condiciones de la fuente.</td><td>Promesas añadidas, información omitida y detalles innecesarios.</td></tr><tr><td>Coherencia</td><td>Cada párrafo o tramo oral cumple una función y conduce al siguiente.</td><td>El orden, las referencias y los conectores.</td></tr><tr><td>Recursos lingüísticos</td><td>El léxico es preciso y las formas verbales expresan el tiempo y la intención buscados.</td><td>Colocaciones, pronombres de trato y concordancia temporal.</td></tr><tr><td>Expresión oral</td><td>Se entiende la propuesta, se oyen las pausas y respondes a una objeción.</td><td>La entonación, las repeticiones y los límites de tu propuesta.</td></tr></tbody></table></div><p>En las tareas abiertas y de producción, los modelos orientan la revisión; no son soluciones únicas ni reciben nota automática. Valora cada criterio como logrado, parcialmente logrado o pendiente.</p></section>",
+      "exerciseTitle": "Comprender, inferir y contrastar",
+      "exerciseNote": "Lee los textos originales junto a sus preguntas. Elige la respuesta que puedas justificar con indicios del texto. Las tareas de contraste abiertas no se califican automáticamente.",
       "questions": [
         {
           "type": "choice",
-          "q": "¿Qué propone la asociación vecinal?",
+          "q": "La frase «otro lugar al que llevarnos las prisas» critica principalmente…",
           "options": [
-            "Cerrar el polideportivo",
-            "Probar temporalmente el nuevo horario",
-            "Aumentar las cuotas inmediatamente"
+            "la falta de intimidad de los sillones.",
+            "que se cambie el espacio sin reorganizar el trabajo.",
+            "que la empresa haya eliminado las pausas."
           ],
           "answer": 1,
-          "ex": "Propone una prueba de un mes."
+          "ex": "El teléfono y las tareas siguen pendientes; el problema es organizativo, no el mobiliario."
         },
         {
           "type": "choice",
-          "q": "¿Qué inconveniente señalan algunos vecinos?",
+          "q": "¿Qué diferencia hay entre la primera respuesta del responsable y la pregunta de la narradora?",
           "options": [
-            "El coste de ampliar el horario",
-            "La falta de vecinos",
-            "La distancia al polideportivo"
+            "Él habla de permiso; ella, de condiciones para ejercerlo.",
+            "Él solicita una pausa; ella quiere prohibirla.",
+            "Ambos consideran resuelta la cobertura."
           ],
           "answer": 0,
-          "ex": "El texto menciona el coste."
+          "ex": "Que nadie lo impida no aclara quién atiende el puesto durante la ausencia."
         },
         {
           "type": "choice",
-          "q": "¿Por qué la dirección tiene reservas?",
+          "q": "¿Qué significa que la pausa no sea «una deuda para después»?",
           "options": [
-            "Duda de que haya demanda.",
-            "Le preocupa el gasto en personal.",
-            "Quiere cerrar por las tardes."
-          ],
-          "answer": 1,
-          "ex": "Reconoce la demanda, pero teme el coste."
-        },
-        {
-          "type": "choice",
-          "q": "¿En qué días se aplicaría inicialmente la propuesta?",
-          "options": [
-            "Todos los días",
-            "Martes y jueves",
-            "Los fines de semana"
-          ],
-          "answer": 1,
-          "ex": "La prueba se limitaría a dos días."
-        },
-        {
-          "type": "choice",
-          "q": "¿Qué sucedería si asistieran pocas personas?",
-          "options": [
-            "Se volvería al horario anterior.",
-            "Se ampliaría la prueba a todos los días.",
-            "Se cerrarían las instalaciones."
-          ],
-          "answer": 0,
-          "ex": "El texto prevé mantener el horario anterior."
-        },
-        {
-          "type": "choice",
-          "q": "¿Qué otro objetivo tiene la propuesta?",
-          "options": [
-            "Reducir la afluencia de la tarde",
-            "Eliminar las actividades de la tarde",
-            "Aumentar el precio de las plazas"
-          ],
-          "answer": 0,
-          "ex": "Busca repartir mejor la asistencia."
-        },
-        {
-          "type": "choice",
-          "q": "¿Qué decisión ha tomado el ayuntamiento?",
-          "options": [
-            "Ha reservado plazas para mayores.",
-            "Ha aprobado la prueba.",
-            "Todavía no ha aprobado las medidas."
+            "Que no se cobre el café.",
+            "Que se reduzca la jornada de todos.",
+            "Que descansar no genere una acumulación compensatoria de tareas."
           ],
           "answer": 2,
-          "ex": "El último párrafo indica que aún no se ha aprobado ninguna medida."
+          "ex": "La metáfora se aclara con las llamadas y la urgencia acumulada."
+        },
+        {
+          "type": "choice",
+          "q": "¿Por qué cambia la conducta de la narradora?",
+          "options": [
+            "Se retira el teléfono de la empresa.",
+            "Sabe cómo se cubrirá su puesto.",
+            "Deja de tener responsabilidades."
+          ],
+          "answer": 1,
+          "ex": "La cobertura reduce su sensación de abandonar a los demás."
+        },
+        {
+          "type": "choice",
+          "q": "¿Qué implica el criterio final de evaluación?",
+          "options": [
+            "Importa que la pausa sea efectiva, no solo que se use la sala.",
+            "El éxito depende de ocupar todos los sillones.",
+            "Ya no hace falta revisar el sistema."
+          ],
+          "answer": 0,
+          "ex": "Se distingue un indicador superficial de la función real de la pausa."
+        },
+        {
+          "type": "choice",
+          "q": "¿Qué conclusión excedería la información del testimonio?",
+          "options": [
+            "La organización de los turnos fue relevante.",
+            "La solución aún requiere ajustes.",
+            "El mismo sistema funcionaría en cualquier empresa."
+          ],
+          "answer": 2,
+          "ex": "El relato describe un equipo concreto y reconoce fallos; no prueba una regla universal."
+        },
+        {
+          "type": "choice",
+          "q": "La socia lleva muchos años en el centro. ¿Qué puede deducirse sobre su traslado?",
+          "options": [
+            "Tiene prioridad automática.",
+            "La antigüedad no altera el criterio de esta lista.",
+            "Queda excluida por ser antigua socia."
+          ],
+          "answer": 1,
+          "ex": "La lista se ordena por fecha de petición; la antigüedad no es el criterio."
+        },
+        {
+          "type": "choice",
+          "q": "¿Qué riesgo debe conocer antes de suspender la inscripción?",
+          "options": [
+            "Puede perder la reserva de su grupo actual.",
+            "Perderá necesariamente la bonificación para siempre.",
+            "Tendrá que pagar también los meses suspendidos."
+          ],
+          "answer": 0,
+          "ex": "No se conserva automáticamente la plaza; las otras dos conclusiones contradicen el correo."
+        },
+        {
+          "type": "choice",
+          "q": "¿Qué relación hay entre la entrada lateral y el cambio de grupo?",
+          "options": [
+            "La entrada solo podrá usarse si obtiene traslado.",
+            "La entrada exige que renuncie a la bonificación.",
+            "La adaptación del acceso puede organizarse sin esperar al traslado."
+          ],
+          "answer": 2,
+          "ex": "El correo los presenta como gestiones independientes."
+        },
+        {
+          "type": "choice",
+          "q": "La petición de una franja para llamarla pretende…",
+          "options": [
+            "obtener un diagnóstico antes de responder.",
+            "coordinar una aclaración antes de que decida.",
+            "confirmar que ha suspendido la inscripción."
+          ],
+          "answer": 1,
+          "ex": "La llamada es una oferta para explicar opciones; aún no hay elección confirmada."
+        },
+        {
+          "type": "choice",
+          "q": "¿Qué debe conservar un resumen fiel del correo?",
+          "options": [
+            "La posibilidad de suspender y sus consecuencias sobre la plaza.",
+            "Solo la frase «no se le cobrará la cuota».",
+            "Una promesa de plaza cuando reactive la inscripción."
+          ],
+          "answer": 0,
+          "ex": "Omitir la condición cambia el sentido práctico de la opción."
+        },
+        {
+          "type": "choice",
+          "q": "¿Qué respuesta permitiría avanzar sin inventar una decisión?",
+          "options": [
+            "Acepto el traslado que ya me han aprobado.",
+            "Adjunto mi historial completo para que me respondan.",
+            "Pueden llamarme por la tarde; antes de decidir quiero aclarar la suspensión."
+          ],
+          "answer": 2,
+          "ex": "No hay traslado aprobado y no se pide información médica; se necesita disponibilidad y aclaración."
+        },
+        {
+          "type": "choice",
+          "q": "Irene y Samuel comparten una preocupación, aunque proponen enfoques distintos. ¿Cuál?",
+          "options": [
+            "Aumentar siempre la distancia.",
+            "Evitar que la organización excluya a participantes.",
+            "Clasificar a las personas por resultados."
+          ],
+          "answer": 1,
+          "ex": "Ambos temen efectos excluyentes: etiquetas o imposición de un ritmo único."
+        },
+        {
+          "type": "choice",
+          "q": "Poder elegir recorrido en cada salida evita principalmente…",
+          "options": [
+            "que la asignación se convierta en una etiqueta permanente.",
+            "que existan diferencias de ritmo.",
+            "que haya que organizar referencias para el grupo."
+          ],
+          "answer": 0,
+          "ex": "La elección flexible permite cambiar sin justificarse; no elimina todas las diferencias."
+        },
+        {
+          "type": "choice",
+          "q": "¿Qué función cumple el cierre compartido?",
+          "options": [
+            "Comparar públicamente los tiempos.",
+            "Decidir quién ha hecho el recorrido correcto.",
+            "Mantener un espacio común pese a los distintos recorridos."
+          ],
+          "answer": 2,
+          "ex": "La propuesta separa itinerarios sin renunciar al encuentro colectivo."
+        },
+        {
+          "type": "choice",
+          "q": "¿Por qué se pregunta a quienes han dejado de asistir?",
+          "options": [
+            "Para obligarlos a volver.",
+            "Para detectar dificultades que las opiniones de quienes siguen podrían ocultar.",
+            "Para eliminar las respuestas positivas."
+          ],
+          "answer": 1,
+          "ex": "La muestra de participantes que permanecen puede dar una visión incompleta."
+        },
+        {
+          "type": "choice",
+          "q": "¿Qué matiza el texto sobre el resultado del acuerdo?",
+          "options": [
+            "Que es una propuesta revisable, sin éxito definitivo demostrado.",
+            "Que se ha resuelto toda dificultad de acceso.",
+            "Que solo importa el número de salidas."
+          ],
+          "answer": 0,
+          "ex": "El cierre mantiene abierta la evaluación y recoge experiencias diversas."
+        },
+        {
+          "type": "choice",
+          "q": "¿Cuál sería el titular más fiel?",
+          "options": [
+            "Dos recorridos garantizan la salud de todo el barrio.",
+            "El grupo prohíbe cambiar de recorrido.",
+            "Un grupo ensaya recorridos flexibles y escucha también a quienes se marchan."
+          ],
+          "answer": 2,
+          "ex": "Evita una promesa médica y recoge tanto la medida como su evaluación."
+        }
+      ],
+      "exerciseGroups": {
+        "0": "1. Texto A: perspectiva y cambio",
+        "6": "2. Texto B: condiciones y decisiones",
+        "12": "3. Texto C: inclusión y límites de una evaluación"
+      },
+      "openGroups": [
+        {
+          "title": "4. Contrastar textos y justificar",
+          "items": [
+            {
+              "type": "open",
+              "q": "Compara A y C: ¿qué cambia en la organización y por qué una solución visible no basta? Apóyate en un indicio de cada texto.",
+              "model": "En A no bastan los sillones: se necesita cobertura de llamadas. En C no basta invitar a pasear: se necesitan recorridos y referencias que permitan participar a ritmos distintos. Se aceptan otras comparaciones apoyadas en información real."
+            },
+            {
+              "type": "open",
+              "q": "En B, resume dos opciones sobre la inscripción y la condición de cada una. No decidas por la socia.",
+              "model": "Puede mantener la plaza de la mañana sin coste adicional, aunque el horario no le sirve, o suspender temporalmente la inscripción sin pagar durante ese periodo, sabiendo que no se reserva automáticamente su plaza. El cambio a la tarde sigue pendiente de disponibilidad."
+            },
+            {
+              "type": "open",
+              "q": "¿Por qué ni el final de A ni el de C permiten afirmar «problema resuelto para siempre»?",
+              "model": "A reconoce días en los que falla el sistema; C sigue recogiendo dificultades, incluso de quienes abandonan. En ambos hay revisión. Una respuesta válida menciona esas limitaciones y evita generalizar."
+            },
+            {
+              "type": "open",
+              "q": "Transmite a una amiga griega en español lo esencial de B a partir de esta nota: Η αλλαγή δεν έχει επιβεβαιωθεί. Αν αναστείλεις την εγγραφή, δεν πληρώνεις, αλλά η παλιά θέση δεν κρατιέται αυτόματα.",
+              "model": "El cambio de grupo no está confirmado. Si suspendes la inscripción, no pagarás la cuota durante la suspensión, pero no te guardarán automáticamente la plaza anterior. Se deben mantener tanto la ventaja como la condición."
+            }
+          ]
+        }
+      ],
+      "readingGroups": {
+        "1. Texto A: perspectiva y cambio": "<h3>Texto A. La pausa que no figuraba en el calendario</h3><p>Cuando la empresa anunció una sala de descanso, pensé que por fin había escuchado nuestras peticiones. Habían colocado plantas, sillones y una cafetera nueva. En el correo se decía que el espacio favorecería el bienestar del equipo. Sin embargo, el teléfono seguía sonando en mi mesa y mis compañeros dejaban allí los asuntos urgentes. Yo entraba en la sala, veía los mensajes pendientes y volvía enseguida a trabajar.</p><p>En la reunión del equipo expliqué que no necesitábamos otro lugar al que llevarnos las prisas. Me preocupaba que se confundiera descansar con cambiar de silla. Mi responsable respondió que nadie nos impedía usar la sala. Le pregunté quién atendería las llamadas mientras estuviéramos fuera. No pretendía eludir mi trabajo; quería que la pausa no se convirtiera en una deuda para después.</p><p>Una compañera propuso turnos de cobertura. Antes de la reunión había preguntado a otros departamentos cómo lo hacían. No todos podían interrumpir su actividad a la misma hora, de modo que se acordó una prueba por equipos. Al principio me costó dejar el teléfono; me parecía que estaba abandonando a los demás. Cuando supe quién cubría mi puesto, empecé a salir sin revisar la pantalla.</p><p>La sala sigue siendo la misma. Lo que ha cambiado es que ahora podemos entrar sin pedir disculpas. Todavía hay días en los que el sistema falla y hay que reorganizarlo. Aun así, ya no medimos el éxito por cuántos sillones se ocupan, sino por si las personas logran volver a su tarea sin haber acumulado otra urgencia.</p>",
+        "2. Texto B: condiciones y decisiones": "<h3>Texto B. Respuesta a una solicitud de cambio</h3><p><strong>Asunto: solicitud de adaptación del grupo de actividad</strong></p><p>Estimada señora Rivas:</p><p>Hemos recibido su petición de cambio al grupo de la tarde. Entendemos que el nuevo horario de trabajo le impide asistir al grupo de la mañana. En este momento, el grupo solicitado ha alcanzado el aforo. Por ello, no podemos confirmar el traslado, aunque hemos incorporado su solicitud a la lista de espera. El orden se establece por fecha de petición y no por antigüedad como socia.</p><p>Mientras tanto, puede mantener su plaza actual sin coste adicional o solicitar que se suspenda temporalmente su inscripción. En este segundo caso, no se le cobrará la cuota durante la suspensión, pero tampoco se conservará automáticamente la plaza del grupo de la mañana. La bonificación que tiene reconocida se aplicará de nuevo cuando se reactive su inscripción, siempre que sigan cumpliéndose los requisitos.</p><p>Usted también preguntaba por una adaptación del acceso a la sala. La entrada lateral evita las escaleras y puede abrirse desde recepción. Le agradeceríamos que nos avisara antes de su primera asistencia por esa entrada, para que el equipo pueda organizar la apertura. Esta posibilidad no depende del cambio de grupo.</p><p>Si lo desea, podemos llamarla para aclarar las opciones antes de que tome una decisión. ¿Podría indicarnos una franja en la que podamos localizarla? No es necesario que nos envíe información sobre su salud para responder a esta gestión.</p><p>Atentamente,<br>Equipo de atención a socios</p>",
+        "3. Texto C: inclusión y límites de una evaluación": "<h3>Texto C. Caminar juntos no significa caminar igual</h3><p>El grupo de paseos del barrio empezó con una idea sencilla: salir acompañado ayudaría a mantener la actividad. Pronto surgió una dificultad que no aparecía en el cartel. Algunas personas querían recorrer más distancia; otras necesitaban detenerse a menudo. Cuando el grupo se dividía sin avisar, quienes quedaban atrás tenían la sensación de estar retrasando a los demás.</p><p>En una conversación posterior, Irene defendió que se fijara un ritmo único. Temía que separar recorridos acabara creando un grupo «de los buenos» y otro «de los lentos». Samuel compartía esa preocupación, pero recordaba que obligar a todos a seguir el mismo paso también excluía: unos abandonaban porque se aburrían y otros porque no podían sostener el esfuerzo.</p><p>El acuerdo no fue publicar una clasificación. Se propusieron dos recorridos con el mismo punto de encuentro y un cierre compartido. Cada persona podría elegir recorrido en cada salida, sin tener que justificar su elección. Además, habría una persona de referencia al principio y al final de cada grupo. No se anunciaron beneficios médicos ni se prometieron resultados: el objetivo era hacer posible una actividad compartida y observar qué dificultades seguían apareciendo.</p><p>Tras las primeras salidas, hubo participantes que cambiaron de recorrido y otros que prefirieron no hacerlo. El equipo recogió tanto las valoraciones de quienes volvieron como las razones de quienes dejaron de asistir. Para Irene, esa última decisión fue fundamental: si solo preguntaban a los que se habían quedado, podían concluir demasiado pronto que el problema estaba resuelto. La propuesta continúa abierta a cambios.</p>"
+      },
+      "activityOrder": [
+        {
+          "title": "1. Texto A: perspectiva y cambio",
+          "open": false
+        },
+        {
+          "title": "2. Texto B: condiciones y decisiones",
+          "open": false
+        },
+        {
+          "title": "3. Texto C: inclusión y límites de una evaluación",
+          "open": false
+        },
+        {
+          "title": "4. Contrastar textos y justificar",
+          "open": true
         }
       ],
       "writing": [
         {
           "id": "correo4",
           "title": "Expresión escrita: un correo de apoyo",
-          "prompt": "Una amiga te cuenta que le cuesta compaginar el trabajo con su tiempo libre y que ha abandonado sus aficiones. Escríbele un correo de 150–180 palabras en el que muestres comprensión, valores su situación, le propongas cambios realistas y le ofrezcas ayuda.",
+          "prompt": "Marina trabaja a turnos, cuida a su padre y ha dejado un taller que le gustaba. Dice que se siente culpable por no llegar a todo. Escríbele un correo de 150–180 palabras: muestra comprensión sin diagnosticar, propón un cambio realista, formula una petición que le deje margen y ofrece una ayuda concreta con tus límites.",
           "check": [
-            "He saludado y explicado el motivo del correo.",
-            "He mostrado comprensión y ofrecido ayuda.",
-            "He utilizado varias estructuras de consejo.",
-            "He revisado la coherencia, los verbos y la extensión.",
-            "Me he despedido adecuadamente."
+            "He reconocido sus circunstancias sin culpabilizarla.",
+            "He propuesto un cambio viable y explicado para qué serviría.",
+            "He formulado una petición y una ayuda con límites claros.",
+            "He mantenido el tuteo y un tono cercano.",
+            "He revisado el orden, el léxico, los verbos y la extensión."
+          ]
+        },
+        {
+          "id": "gestion4",
+          "title": "Expresión escrita: aclarar antes de decidir",
+          "prompt": "Responde como Ana Rivas al texto B en 160–190 palabras. Agradece la respuesta, deja claro que el traslado está pendiente, pregunta por la reactivación y por el uso de la entrada lateral, e indica cuándo pueden llamarte. No aceptes todavía la suspensión ni añadas información que el texto no confirma.",
+          "check": [
+            "He distinguido la lista de espera de una plaza confirmada.",
+            "He incluido las preguntas necesarias sin convertirlas en una aceptación.",
+            "He mantenido el trato de usted y un cierre adecuado.",
+            "He conservado las condiciones de la inscripción y del acceso.",
+            "He revisado párrafos, precisión léxica, verbos y extensión."
           ]
         },
         {
           "id": "debate",
-          "title": "Expresión oral: propuestas para mejorar el bienestar",
-          "prompt": "Habla durante 2–3 minutos sobre al menos cuatro propuestas: ampliar los horarios de los centros deportivos, organizar paseos vecinales, facilitar pausas en el trabajo, ofrecer talleres de gestión del estrés y mejorar la información sobre el uso responsable de medicamentos. Explica ventajas e inconvenientes y justifica tu postura.",
+          "title": "Expresión oral y mediación: una propuesta que se pueda acordar",
+          "prompt": "Participas en una reunión sobre los paseos del texto C. Explica el problema, compara dos posibles organizaciones y defiende una propuesta con ventajas y límites. Integra para el grupo español esta nota: Θέλουμε να συμμετέχουμε χωρίς να νιώθουμε ότι καθυστερούμε τους άλλους. Si ya no recuerdas la nota, vuelve a leerla antes de hablar. Responde después a la objeción «No hay suficientes personas para acompañar dos recorridos» y termina con una petición concreta y un siguiente paso pendiente de confirmar.",
+          "instructions": "Prepara un guion si lo necesitas. Graba tú mismo un mensaje de voz en Viber y envíaselo a tu tutora desde Viber. Puedes hacer una segunda toma después de revisar los criterios. El guion se guarda en este navegador y se puede descargar; la grabación y su envío se realizan en Viber. Las casillas de revisión no se guardan.",
           "check": [
-            "He comentado al menos cuatro propuestas.",
-            "He explicado ventajas e inconvenientes.",
-            "He justificado mi opinión y formulado recomendaciones.",
-            "He organizado la intervención y revisado su duración."
+            "He explicado el problema y comparado dos opciones.",
+            "He transmitido el sentido de la nota griega sin traducirla palabra por palabra.",
+            "He defendido una propuesta sin prometer resultados no demostrados.",
+            "He respondido a la objeción y negociado una alternativa.",
+            "He cerrado con una petición y un siguiente paso claro.",
+            "He comprobado que se me entiende y que las pausas ayudan a seguir el discurso."
           ]
         }
       ]
