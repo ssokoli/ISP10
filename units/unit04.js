@@ -4175,97 +4175,350 @@ window.ISP10_UNITS[4] = {
       ]
     },
     "vocabulario4": {
-      "blocks": "<section class=\"lesson-block\"><h2>Expresiones de la unidad</h2><div id=\"vocab-app\"></div></section>",
-      "exerciseTitle": "Ejercicios",
-      "exerciseNote": "Responde y pulsa «Corregir respuestas».",
+      "introduction": "Relaciona palabras, reconoce matices y elige expresiones útiles para consultas, actividades y gestiones de bienestar.",
+      "blocks": "<section class=\"lesson-block\"><h2>Un mapa para elegir palabras <button type=\"button\" class=\"greek-hint grammar-hint\" data-greek=\"Μαθαίνουμε λέξεις μαζί με τα ρήματα και τις περιστάσεις τους: pedir cita, describir síntomas, seguir un tratamiento. Ο χάρτης οργανώνει το λεξιλόγιο, δεν είναι ιατρική οδηγία.\" aria-label=\"Un mapa para elegir palabras: explicación en griego\" aria-expanded=\"false\">ΕΛ</button></h2><div class=\"past-cards\"><div class=\"example past-card\"><h3>Salud y recuperación</h3><p>describir síntomas → valorar una dolencia → observar una mejoría → recuperarse</p></div><div class=\"example past-card\"><h3>Atención y trámites</h3><p>pedir cita → acudir a consulta → recibir una derivación → pasar una revisión</p></div><div class=\"example past-card\"><h3>Actividad física</h3><p>preparar el equipamiento → calentar → dosificar el esfuerzo → retomar la actividad</p></div><div class=\"example past-card\"><h3>Descanso y acceso</h3><p>poner límites, compaginar cuidados y trabajo, solicitar adaptaciones, consultar cuotas</p></div></div><p>El mapa organiza el lenguaje; no prescribe una secuencia médica. «Bienestar» ya apareció en la Unidad 3: aquí se amplía a condiciones de acceso, descanso y atención.</p></section><section class=\"lesson-block\"><h2>Colocaciones que se recuperan juntas <button type=\"button\" class=\"greek-hint grammar-hint\" data-greek=\"Το alta hospitalaria αφορά την έξοδο από το νοσοκομείο, όχι αναγκαστικά την πλήρη ανάρρωση ή την επιστροφή στην εργασία. Η baja laboral δηλώνει διαφορετική κατάσταση.\" aria-label=\"Colocaciones que se recuperan juntas: explicación en griego\" aria-expanded=\"false\">ΕΛ</button></h2><div class=\"table-scroll\"><table class=\"content-table\"><thead><tr><th>Ámbito</th><th>Combinaciones frecuentes</th><th>Ejemplo situado</th></tr></thead><tbody><tr><td>Salud</td><td>presentar síntomas; notar una mejoría; sufrir una recaída</td><td>Había notado una mejoría, pero volvió a faltar por una recaída.</td></tr><tr><td>Servicios</td><td>pedir / anular / cambiar una cita; estar en lista de espera</td><td>Anuló la cita para que pudiera aprovecharla otra persona.</td></tr><tr><td>Atención</td><td>recibir atención; dar el alta; estar de baja laboral</td><td>Le dieron el alta hospitalaria; todavía estaba de baja laboral.</td></tr><tr><td>Actividad</td><td>hacer ejercicio; sufrir una lesión; recuperar la movilidad</td><td>Necesitaba recuperar movilidad antes de volver a su rutina.</td></tr><tr><td>Descanso</td><td>conciliar el sueño; acumular cansancio; afrontar el estrés</td><td>Le costaba conciliar el sueño tras las jornadas más largas.</td></tr><tr><td>Acceso</td><td>pagar una cuota; solicitar una bonificación; alcanzar el aforo</td><td>Preguntó si la bonificación se aplicaba también a su cuota.</td></tr></tbody></table></div></section><section class=\"lesson-block\"><h2>Matices que cambian el mensaje <button type=\"button\" class=\"greek-hint grammar-hint\" data-greek=\"Ανακούφιση δεν σημαίνει ίαση: aliviar ≠ curar. Η ποσότητα μιας λήψης είναι dosis, ενώ το σχήμα χορήγησης είναι posología. Κρατάμε αυτές τις διαφορές στη μετάδοση πληροφοριών.\" aria-label=\"Matices que cambian el mensaje: explicación en griego\" aria-expanded=\"false\">ΕΛ</button></h2><div class=\"table-scroll\"><table class=\"content-table\"><thead><tr><th>Contraste</th><th>Distinción</th><th>En contexto</th></tr></thead><tbody><tr><td>Aliviar / curar</td><td>Aliviar reduce una molestia; curar supone sanar una enfermedad o lesión.</td><td>Notar alivio no demuestra una curación.</td></tr><tr><td>Mejoría / recuperación / recaída</td><td>Cambio favorable / proceso de recuperar capacidades / reaparición tras mejorar.</td><td>Una mejoría puede formar parte de la recuperación; la recaída interrumpe esa evolución.</td></tr><tr><td>Síntoma / diagnóstico</td><td>Manifestación percibida / identificación de una enfermedad o problema.</td><td>Describir un síntoma no equivale a establecer un diagnóstico.</td></tr><tr><td>Dosis / posología</td><td>Cantidad de una toma / pauta de administración, incluida la frecuencia.</td><td>Una pregunta por cuántas veces al día se refiere a la pauta, no solo a la cantidad.</td></tr><tr><td>Efecto secundario / contraindicación</td><td>Efecto distinto del principal / circunstancia que desaconseja o impide el uso.</td><td>No todo efecto secundario es una contraindicación.</td></tr><tr><td>Agujetas / lesión</td><td>Las agujetas nombran un dolor muscular asociado a esfuerzo no habitual; lesión es un daño físico.</td><td>No uses estos términos como diagnósticos intercambiables.</td></tr><tr><td>Cuota / bonificación / aforo</td><td>Pago periódico / reducción económica / capacidad máxima.</td><td>Una cuota menor no garantiza que haya plazas.</td></tr></tbody></table></div></section><section class=\"lesson-block\"><h2>Familias y construcciones <button type=\"button\" class=\"greek-hint grammar-hint\" data-greek=\"Προσέχουμε τις προθέσεις και τις οικογένειες: recuperarse de, acceder a. Agotado είναι αυτός που κουράστηκε, agotador αυτό που τον εξαντλεί.\" aria-label=\"Familias y construcciones: explicación en griego\" aria-expanded=\"false\">ΕΛ</button></h2><div class=\"table-scroll\"><table class=\"content-table\"><thead><tr><th>Familia</th><th>Construcción</th><th>Precisión</th></tr></thead><tbody><tr><td>prevenir → prevención → preventivo/a</td><td>prevención de lesiones; medidas preventivas</td><td>El adjetivo concuerda: una medida preventiva.</td></tr><tr><td>recuperar → recuperación</td><td>recuperar la movilidad; recuperarse de una lesión</td><td>Recuperar algo / recuperarse de algo.</td></tr><tr><td>lesionar → lesión → lesionado/a</td><td>sufrir una lesión; estar lesionado</td><td>Una persona lesionada no es una persona lesionante.</td></tr><tr><td>agotar → agotamiento → agotado/a</td><td>estar agotado; una jornada agotadora</td><td>Agotado describe a quien siente el cansancio; agotador, lo que lo produce.</td></tr><tr><td>acceder → acceso → accesible → accesibilidad</td><td>acceder a un servicio; una sala accesible</td><td>Accesible puede referirse al acceso físico, económico o a la comprensión, según el contexto.</td></tr></tbody></table></div></section><section class=\"lesson-block\"><h2>Del griego al uso contextual <button type=\"button\" class=\"greek-hint grammar-hint\" data-greek=\"Η ίδια ελληνική λέξη μπορεί να χρειάζεται διαφορετική ισπανική ανάλογα με το περιβάλλον. Συνταγή: receta médica ή receta de cocina. Δεν μεταφέρουμε μηχανικά την πρώτη σημασία που μάθαμε.\" aria-label=\"Del griego al uso contextual: explicación en griego\" aria-expanded=\"false\">ΕΛ</button></h2><div class=\"table-scroll\"><table class=\"content-table\"><thead><tr><th>Griego</th><th>Español</th><th>Evita confundir</th></tr></thead><tbody><tr><td>συνταγή για φάρμακο</td><td>receta médica</td><td>Una receta también puede ser culinaria; el contexto distingue.</td></tr><tr><td>φαρμακευτική αγωγή</td><td>tratamiento farmacológico</td><td>Medicación alude a medicamentos; tratamiento puede incluir otras medidas.</td></tr><tr><td>κλείνω ραντεβού</td><td>pido / solicito una cita</td><td>Cerrar una cita no es la formulación habitual en esta gestión.</td></tr><tr><td>παίρνω εξιτήριο</td><td>me dan el alta hospitalaria</td><td>No confirma por sí solo una recuperación completa.</td></tr><tr><td>συνδυάζω εργασία και φροντίδα</td><td>compagino el trabajo y los cuidados</td><td>Conciliar el sueño tiene otro sentido: quedarse dormido.</td></tr></tbody></table></div></section><section class=\"lesson-block\"><h2>Banco léxico y búsqueda</h2><p>Busca una palabra o parte de una definición, o filtra por ámbito. Las entradas iniciales se conservan y se añaden nuevas combinaciones y términos.</p><div id=\"vocab-app\"></div></section>",
+      "exerciseTitle": "Usar el léxico con precisión",
+      "exerciseNote": "Las lagunas indican el término o la familia que debes usar. En las tareas abiertas se ofrecen alternativas y criterios de contraste, sin corrección automática.",
       "questions": [
         {
           "type": "choice",
-          "q": "¿Qué significa llevar una vida sedentaria?",
+          "q": "Llamó al centro porque ya no podría asistir. Quería ___ la cita para liberar la plaza.",
           "options": [
-            "Realizar poca actividad física",
-            "Entrenar a diario",
-            "Cambiar continuamente de domicilio"
+            "cumplir",
+            "anular",
+            "recetar"
+          ],
+          "answer": 1,
+          "ex": "Anular una cita cancela la reserva y permite que la plaza se reasigne."
+        },
+        {
+          "type": "choice",
+          "q": "Después de una mejoría volvió a manifestarse el problema. Había sufrido ___.",
+          "options": [
+            "una recaída",
+            "una revisión",
+            "una derivación"
           ],
           "answer": 0,
-          "ex": "Sedentario se refiere aquí a la falta de actividad física."
+          "ex": "Recaída exige una reaparición tras una mejoría; no es una consulta de control."
         },
         {
           "type": "choice",
-          "q": "¿Qué significa automedicarse?",
+          "q": "El ejercicio exige mantener el esfuerzo, no hacerlo todo al principio. El monitor pide ___.",
           "options": [
-            "Solicitar una cita",
-            "Tomar medicamentos por iniciativa propia sin indicación profesional para ese uso",
-            "Hacer un ejercicio de rehabilitación"
-          ],
-          "answer": 1,
-          "ex": "Automedicarse significa medicarse por iniciativa propia."
-        },
-        {
-          "type": "choice",
-          "q": "¿Qué es una lista de espera en un centro sanitario?",
-          "options": [
-            "Una lista de síntomas",
-            "Una lista de personas pendientes de recibir atención",
-            "Una lista de medicamentos"
-          ],
-          "answer": 1,
-          "ex": "Recoge a quienes esperan atención."
-        },
-        {
-          "type": "choice",
-          "q": "¿Qué expresión significa quedarse dormido?",
-          "options": [
-            "Conciliar el sueño",
-            "Estar en forma",
-            "Afrontar el estrés"
-          ],
-          "answer": 0,
-          "ex": "Conciliar el sueño significa empezar a dormir."
-        },
-        {
-          "type": "choice",
-          "q": "¿Qué es una recaída?",
-          "options": [
-            "Una mejoría definitiva",
-            "La reaparición de un problema tras una mejoría",
-            "Una cita médica"
-          ],
-          "answer": 1,
-          "ex": "Una recaída supone que reaparece el problema."
-        },
-        {
-          "type": "choice",
-          "q": "¿Qué palabra se refiere a la preparación física antes de entrenar?",
-          "options": [
-            "Ingreso",
-            "Receta",
-            "Calentamiento"
+            "agotar el equipamiento",
+            "conciliar el esfuerzo",
+            "dosificar el esfuerzo"
           ],
           "answer": 2,
-          "ex": "El calentamiento prepara para el esfuerzo."
+          "ex": "Dosificar es repartir la intensidad; no equivale a dejar de participar."
         },
         {
           "type": "choice",
-          "q": "¿Qué significa afrontar un problema?",
+          "q": "La empresa sigue enviándole tareas durante su baja. Necesita ___ a esas peticiones.",
           "options": [
-            "Hacerle frente",
-            "Olvidarlo",
-            "Ocultarlo"
-          ],
-          "answer": 0,
-          "ex": "Afrontar significa hacer frente."
-        },
-        {
-          "type": "choice",
-          "q": "¿Qué expresión indica que alguien está hospitalizado?",
-          "options": [
-            "Tiene una receta",
-            "Ha ingresado en el hospital",
-            "Está en forma"
+            "dar el alta",
+            "poner límites",
+            "pasar consulta"
           ],
           "answer": 1,
-          "ex": "Ingresar significa ser admitido en el hospital."
+          "ex": "Poner límites establece hasta dónde se acepta una demanda."
+        },
+        {
+          "type": "choice",
+          "q": "Antes de pagar el mes completo, pregunta si puede solicitar ___ por su situación económica.",
+          "options": [
+            "una bonificación",
+            "un aforo",
+            "una posología"
+          ],
+          "answer": 0,
+          "ex": "La bonificación reduce el coste; no garantiza una plaza."
+        },
+        {
+          "type": "choice",
+          "q": "Ya estaba en la cama, pero no lograba quedarse dormida: le costaba ___.",
+          "options": [
+            "recuperar la movilidad",
+            "retomar la actividad",
+            "conciliar el sueño"
+          ],
+          "answer": 2,
+          "ex": "Conciliar el sueño significa empezar a dormir; no compaginar obligaciones."
+        },
+        {
+          "type": "choice",
+          "q": "«Me alivia la molestia, aunque el problema no ha desaparecido». ¿Qué permite afirmar?",
+          "options": [
+            "Que el problema se ha curado.",
+            "Que ha disminuido la molestia.",
+            "Que se ha identificado la causa."
+          ],
+          "answer": 1,
+          "ex": "El alivio no demuestra ni curación ni diagnóstico."
+        },
+        {
+          "type": "choice",
+          "q": "Le dieron el alta hospitalaria, pero continúa recuperándose en casa. ¿Hay contradicción?",
+          "options": [
+            "No: terminar el ingreso no implica recuperación completa.",
+            "Sí: el alta confirma que puede hacer cualquier actividad.",
+            "Sí: el alta y la recuperación son la misma cosa."
+          ],
+          "answer": 0,
+          "ex": "El contexto hospitalario concreta el sentido de alta."
+        },
+        {
+          "type": "choice",
+          "q": "En una consulta, «me duele al subir escaleras» aporta principalmente ___.",
+          "options": [
+            "una derivación",
+            "una contraindicación",
+            "la descripción de un síntoma"
+          ],
+          "answer": 2,
+          "ex": "Se comunica una manifestación; no se identifica por ello una enfermedad."
+        },
+        {
+          "type": "choice",
+          "q": "Un formulario pregunta por circunstancias en las que un medicamento no debe utilizarse. Se refiere a ___.",
+          "options": [
+            "la resistencia",
+            "las contraindicaciones",
+            "el aforo"
+          ],
+          "answer": 1,
+          "ex": "La contraindicación es una circunstancia que impide o desaconseja el uso."
+        },
+        {
+          "type": "choice",
+          "q": "Un cartel dice «Cambio de grupo sujeto a disponibilidad». ¿Qué implica?",
+          "options": [
+            "Pedir el cambio no garantiza que haya plaza.",
+            "El cambio está aprobado para todas las personas.",
+            "La cuota cambia de forma automática."
+          ],
+          "answer": 0,
+          "ex": "La realización depende de los recursos o plazas libres."
+        },
+        {
+          "type": "choice",
+          "q": "«La cuota baja, pero el aforo no cambia». ¿Qué ha mejorado directamente?",
+          "options": [
+            "La capacidad máxima de la sala.",
+            "La frecuencia del tratamiento.",
+            "El coste de participación."
+          ],
+          "answer": 2,
+          "ex": "Baja aquí es un verbo: disminuye el precio; el número máximo de asistentes sigue igual."
+        },
+        {
+          "type": "gap",
+          "q": "Completa con un nombre de la familia de prevenir: «El taller trata de la ___ de lesiones».",
+          "answers": [
+            "prevención"
+          ],
+          "ex": "Prevención de + nombre. Se conserva la tilde."
+        },
+        {
+          "type": "gap",
+          "q": "Completa con un adjetivo de la familia de agotar: «La jornada fue ___; todos acabaron cansados».",
+          "answers": [
+            "agotadora"
+          ],
+          "ex": "La jornada produce cansancio: agotadora. Agotada describiría a quien lo experimenta."
+        },
+        {
+          "type": "gap",
+          "q": "Completa solo la preposición: «Se está recuperando ___ una lesión».",
+          "answers": [
+            "de"
+          ],
+          "ex": "Recuperarse de un problema; recuperar algo no lleva esta preposición."
+        },
+        {
+          "type": "gap",
+          "q": "Completa solo la preposición: «Todos deberían poder acceder ___ las actividades».",
+          "answers": [
+            "a"
+          ],
+          "ex": "Acceder a un servicio o espacio."
+        },
+        {
+          "type": "gap",
+          "q": "Completa con un nombre de la familia de accesible: «No basta con bajar la cuota: hay que mejorar la ___ del edificio».",
+          "answers": [
+            "accesibilidad"
+          ],
+          "ex": "Accesibilidad designa las condiciones de acceso y utilización."
+        },
+        {
+          "type": "gap",
+          "q": "Completa con un adjetivo de la familia de lesionar: «La deportista seguía ___ y no participó».",
+          "answers": [
+            "lesionada"
+          ],
+          "ex": "El participio usado como adjetivo concuerda con deportista en este contexto femenino."
+        },
+        {
+          "type": "choice",
+          "q": "Una persona paga la cuota mensual y quiere ir al taller del sábado. ¿Qué debe comprobar?",
+          "options": [
+            "Solo que haya recibido el alta.",
+            "Si el taller tiene suplemento y quedan plazas.",
+            "Si se ha reducido el aforo."
+          ],
+          "answer": 1,
+          "ex": "La cuota no cubre todos los talleres y la inscripción no garantiza plaza."
+        },
+        {
+          "type": "choice",
+          "q": "¿Qué barrera NO resuelve por sí sola la bonificación anunciada?",
+          "options": [
+            "El coste de la cuota.",
+            "El importe de la reducción.",
+            "La incompatibilidad del horario con los cuidados."
+          ],
+          "answer": 2,
+          "ex": "Una ayuda económica no modifica automáticamente los horarios."
+        },
+        {
+          "type": "choice",
+          "q": "¿Qué revela que se mantenga una vía presencial de inscripción?",
+          "options": [
+            "Se considera a quienes no pueden utilizar el formulario digital.",
+            "Se elimina la necesidad de reservar.",
+            "Se garantiza una plaza a quien vaya en persona."
+          ],
+          "answer": 0,
+          "ex": "La vía presencial amplía las formas de solicitar; no elimina el aforo."
+        },
+        {
+          "type": "choice",
+          "q": "La solicitud de adaptación se valorará antes de confirmar la plaza. ¿Qué lectura es precisa?",
+          "options": [
+            "Toda adaptación está denegada.",
+            "Se estudiará la necesidad, sin prometer aún la solución.",
+            "La persona ya está inscrita."
+          ],
+          "answer": 1,
+          "ex": "Valorar es estudiar; no equivale a confirmar o rechazar de antemano."
+        }
+      ],
+      "exerciseGroups": {
+        "0": "1. Elegir la colocación",
+        "6": "2. Distinguir conceptos próximos",
+        "12": "3. Familias y preposiciones en un informe",
+        "18": "4. Leer condiciones y decidir"
+      },
+      "openGroups": [
+        {
+          "title": "5. Reformular con precisión",
+          "items": [
+            {
+              "type": "open",
+              "q": "Una nota dice: «Ya le dieron el alta, así que está completamente recuperada». Reescribe sin añadir lo que no sabemos.",
+              "model": "Le dieron el alta hospitalaria y sigue su recuperación en casa. Si solo sabemos lo primero: Le dieron el alta hospitalaria; no sabemos si se ha recuperado completamente."
+            },
+            {
+              "type": "open",
+              "q": "Sustituye «el papel de los medicamentos» por un término preciso en dos situaciones: a) documento para adquirir el medicamento prescrito; b) hoja informativa dentro del envase.",
+              "model": "a) La receta médica. b) El prospecto. También se admite hoja informativa del medicamento para explicar el segundo término a una persona no especialista."
+            },
+            {
+              "type": "open",
+              "q": "Explica a un socio la diferencia entre lista de espera y cita confirmada, sin lenguaje administrativo innecesario.",
+              "model": "Estar en lista de espera significa que todavía esperas a que haya una cita disponible. Una cita confirmada ya tiene una reserva asignada. No prometas un plazo que no figura en el mensaje."
+            },
+            {
+              "type": "open",
+              "q": "Un compañero escribe «Estoy agotador porque la jornada fue agotada». Corrige y explica el contraste.",
+              "model": "Estoy agotado porque la jornada fue agotadora. Agotado expresa cómo se siente; agotadora caracteriza lo que le cansa. Se adapta el género de agotado a quien habla."
+            }
+          ]
+        },
+        {
+          "title": "6. Mediación de información práctica",
+          "items": [
+            {
+              "type": "open",
+              "q": "Tu amiga busca cómo explicarse en recepción: Θέλω να αλλάξω το ραντεβού μου, όχι να το ακυρώσω.",
+              "model": "Quiero cambiar mi cita, no anularla. También: Necesito otra fecha, pero quiero mantener la consulta. Conserva la distinción entre trasladar y cancelar."
+            },
+            {
+              "type": "open",
+              "q": "Aclara en español: Η έκπτωση αφορά τη μηνιαία συνδρομή, όχι τα εργαστήρια του Σαββάτου.",
+              "model": "La bonificación se aplica a la cuota mensual, no a los talleres del sábado. Reducción o descuento son alternativas válidas si no se presenta como gratuidad total."
+            },
+            {
+              "type": "open",
+              "q": "Informa al equipo: Δυσκολεύεται να συνδυάσει τη δουλειά με τη φροντίδα του πατέρα της και ζητά προσαρμογή ωραρίου.",
+              "model": "Le cuesta compaginar el trabajo con el cuidado de su padre y solicita una adaptación del horario. Se puede decir conciliar el trabajo y los cuidados; aquí conciliar no alude al sueño."
+            },
+            {
+              "type": "open",
+              "q": "Resume sin diagnosticar: Νιώθει καλύτερα, αλλά δεν έχει αναρρώσει πλήρως. Περιμένει επανεξέταση.",
+              "model": "Ha notado una mejoría, pero no se ha recuperado completamente. Está pendiente de una revisión. No atribuyas una enfermedad o un tratamiento que el mensaje no menciona."
+            }
+          ]
+        },
+        {
+          "title": "7. Transferir el léxico a una gestión",
+          "items": [
+            {
+              "type": "open",
+              "q": "Una sala tiene escaleras y su cuota se ha reducido. Explica por qué la reducción no resuelve todas las barreras e incluye accesibilidad y bonificación.",
+              "model": "La bonificación facilita pagar la cuota, pero no mejora por sí sola la accesibilidad física: las escaleras siguen siendo una barrera. También vale hablar de acceso al edificio."
+            },
+            {
+              "type": "open",
+              "q": "Redacta una consulta breve a recepción con cita previa, derivación y lista de espera. No afirmes que tienes plaza.",
+              "model": "Tengo una derivación a una especialista. ¿Debo pedir cita previa o pasar primero a una lista de espera? La consulta distingue los trámites y no presupone una reserva."
+            },
+            {
+              "type": "open",
+              "q": "Explica en lenguaje cotidiano qué son posología y dosis, sin recomendar cantidades ni frecuencias.",
+              "model": "La dosis es la cantidad indicada para una toma. La posología explica la pauta de administración, por ejemplo la cantidad y la frecuencia. No hacen falta cifras para definirlas."
+            },
+            {
+              "type": "open",
+              "q": "Dos compañeros vuelven a una actividad tras una pausa. Construye un mensaje con retomar la actividad, ritmo sostenible y dosificar el esfuerzo, sin dar instrucciones médicas.",
+              "model": "En la reunión propusimos retomar la actividad a un ritmo sostenible y hablar con el monitor sobre cómo dosificar el esfuerzo. El mensaje describe una propuesta del grupo, sin diagnosticar ni prescribir."
+            }
+          ]
+        }
+      ],
+      "readingGroups": {
+        "4. Leer condiciones y decidir": "<h3>Aviso del centro de barrio</h3><p>La cuota mensual permite acceder a las salas de uso libre. Los talleres del sábado tienen un suplemento. Las personas que cumplan los requisitos económicos pueden solicitar una bonificación de la cuota; esta no modifica el horario ni da prioridad en las reservas.</p><p>La inscripción está sujeta al aforo. Se mantiene la solicitud presencial para quienes no puedan utilizar el formulario digital. Si necesita una adaptación del acceso o del horario por una necesidad concreta, comuníquelo antes de confirmar la plaza: el equipo valorará qué opciones puede ofrecer.</p>"
+      },
+      "activityOrder": [
+        {
+          "title": "1. Elegir la colocación",
+          "open": false
+        },
+        {
+          "title": "2. Distinguir conceptos próximos",
+          "open": false
+        },
+        {
+          "title": "3. Familias y preposiciones en un informe",
+          "open": false
+        },
+        {
+          "title": "4. Leer condiciones y decidir",
+          "open": false
+        },
+        {
+          "title": "5. Reformular con precisión",
+          "open": true
+        },
+        {
+          "title": "6. Mediación de información práctica",
+          "open": true
+        },
+        {
+          "title": "7. Transferir el léxico a una gestión",
+          "open": true
         }
       ]
     },
@@ -4904,6 +5157,246 @@ window.ISP10_UNITS[4] = {
       "definition": "Estado de satisfacción y equilibrio físico o mental.",
       "example": "La encuesta analiza el bienestar laboral.",
       "category": "Bienestar"
+    },
+    {
+      "term": "síntoma",
+      "definition": "Manifestación que una persona percibe y que puede indicar un problema de salud.",
+      "example": "En la consulta le pidieron que describiera los síntomas.",
+      "category": "Salud y recuperación"
+    },
+    {
+      "term": "molestia",
+      "definition": "Sensación de malestar o incomodidad, a veces leve o difícil de precisar.",
+      "example": "Describe una molestia en el hombro al moverlo.",
+      "category": "Salud y recuperación"
+    },
+    {
+      "term": "dolencia",
+      "definition": "Problema o afección de salud; voz frecuente en textos informativos.",
+      "example": "El informe menciona una dolencia crónica.",
+      "category": "Salud y recuperación"
+    },
+    {
+      "term": "recuperación",
+      "definition": "Proceso de recuperar la salud o una capacidad.",
+      "example": "La recuperación le permitió retomar su rutina.",
+      "category": "Salud y recuperación"
+    },
+    {
+      "term": "mejoría",
+      "definition": "Cambio favorable en el estado de una persona o situación.",
+      "example": "Notó una mejoría, aunque seguía en tratamiento.",
+      "category": "Salud y recuperación"
+    },
+    {
+      "term": "aliviar",
+      "definition": "Disminuir un dolor, una molestia o una carga.",
+      "example": "Buscaba una forma de aliviar la tensión.",
+      "category": "Salud y recuperación"
+    },
+    {
+      "term": "prevenir",
+      "definition": "Tomar medidas para evitar un problema o reducir la posibilidad de que aparezca.",
+      "example": "El taller analiza cómo prevenir lesiones en el trabajo.",
+      "category": "Salud y recuperación"
+    },
+    {
+      "term": "revisión médica",
+      "definition": "Consulta de control para valorar el estado de salud o su evolución.",
+      "example": "Pidió una revisión médica antes de retomar la actividad.",
+      "category": "Sistema sanitario"
+    },
+    {
+      "term": "derivación",
+      "definition": "Remisión de una persona a otro servicio o profesional para su atención.",
+      "example": "En recepción comprobó la derivación al especialista.",
+      "category": "Sistema sanitario"
+    },
+    {
+      "term": "especialista",
+      "definition": "Profesional dedicado a una rama concreta de la medicina.",
+      "example": "Le indicaron que la cita sería con una especialista.",
+      "category": "Sistema sanitario"
+    },
+    {
+      "term": "historial clínico",
+      "definition": "Registro de información sobre la salud y la atención recibida por una persona.",
+      "example": "El profesional consultó su historial clínico.",
+      "category": "Sistema sanitario"
+    },
+    {
+      "term": "cita previa",
+      "definition": "Reserva de un día y una hora para recibir atención.",
+      "example": "El trámite requiere cita previa.",
+      "category": "Sistema sanitario"
+    },
+    {
+      "term": "dar el alta",
+      "definition": "Comunicar el fin de un ingreso o de una baja, según el contexto.",
+      "example": "Le dieron el alta hospitalaria, pero continuó recuperándose en casa.",
+      "category": "Sistema sanitario"
+    },
+    {
+      "term": "estar de baja",
+      "definition": "Encontrarse temporalmente apartado del trabajo por un motivo reconocido, como una enfermedad.",
+      "example": "Está de baja laboral y todavía no se ha reincorporado.",
+      "category": "Sistema sanitario"
+    },
+    {
+      "term": "posología",
+      "definition": "Indicaciones sobre la cantidad, frecuencia y forma de administrar un medicamento.",
+      "example": "Preguntó qué significaba posología en el prospecto.",
+      "category": "Medicamentos y tratamientos"
+    },
+    {
+      "term": "dosis",
+      "definition": "Cantidad de medicamento administrada o indicada para una toma.",
+      "example": "La etiqueta indica la dosis prescrita.",
+      "category": "Medicamentos y tratamientos"
+    },
+    {
+      "term": "prospecto",
+      "definition": "Documento informativo que acompaña a un medicamento.",
+      "example": "En el prospecto encontró el apartado de conservación.",
+      "category": "Medicamentos y tratamientos"
+    },
+    {
+      "term": "contraindicación",
+      "definition": "Circunstancia en la que no debe utilizarse un medicamento o tratamiento.",
+      "example": "Pidió que le aclararan una contraindicación del prospecto.",
+      "category": "Medicamentos y tratamientos"
+    },
+    {
+      "term": "principio activo",
+      "definition": "Sustancia responsable de la acción farmacológica de un medicamento.",
+      "example": "El envase identifica el principio activo.",
+      "category": "Medicamentos y tratamientos"
+    },
+    {
+      "term": "seguir un tratamiento",
+      "definition": "Cumplir las medidas indicadas para tratar un problema de salud.",
+      "example": "Explicó en la consulta que estaba siguiendo un tratamiento.",
+      "category": "Medicamentos y tratamientos"
+    },
+    {
+      "term": "rehabilitación",
+      "definition": "Proceso de atención destinado a recuperar o mejorar capacidades afectadas.",
+      "example": "Durante la rehabilitación fue recuperando movilidad.",
+      "category": "Salud y recuperación"
+    },
+    {
+      "term": "sobrecarga",
+      "definition": "Exceso de esfuerzo o carga, física o de trabajo.",
+      "example": "El equipo habló de la sobrecarga laboral.",
+      "category": "Estrés y descanso"
+    },
+    {
+      "term": "poner límites",
+      "definition": "Establecer hasta dónde se acepta una demanda o un compromiso.",
+      "example": "Aprendió a poner límites a las peticiones fuera de horario.",
+      "category": "Estrés y descanso"
+    },
+    {
+      "term": "desconectar",
+      "definition": "Apartar temporalmente la atención de las obligaciones o preocupaciones.",
+      "example": "Al terminar la jornada busca un espacio para desconectar.",
+      "category": "Estrés y descanso"
+    },
+    {
+      "term": "descanso reparador",
+      "definition": "Descanso que permite recuperar fuerzas y sentirse recuperado.",
+      "example": "Echa de menos un descanso reparador.",
+      "category": "Estrés y descanso"
+    },
+    {
+      "term": "insomnio",
+      "definition": "Dificultad para iniciar o mantener el sueño, o sueño no satisfactorio.",
+      "example": "En la entrevista se habla del insomnio y de sus efectos en la vida diaria.",
+      "category": "Estrés y descanso"
+    },
+    {
+      "term": "compaginar",
+      "definition": "Hacer compatibles actividades u obligaciones diferentes.",
+      "example": "Le resulta difícil compaginar el trabajo y los cuidados.",
+      "category": "Estrés y descanso"
+    },
+    {
+      "term": "dosificar el esfuerzo",
+      "definition": "Repartir la intensidad de un esfuerzo a lo largo de una actividad.",
+      "example": "El monitor insistió en dosificar el esfuerzo durante la marcha.",
+      "category": "Deporte y actividad física"
+    },
+    {
+      "term": "estiramiento",
+      "definition": "Ejercicio destinado a alargar o movilizar músculos y otros tejidos.",
+      "example": "La sesión incluye estiramientos guiados.",
+      "category": "Deporte y actividad física"
+    },
+    {
+      "term": "agujetas",
+      "definition": "Dolor muscular que suele aparecer después de un esfuerzo no habitual.",
+      "example": "Al día siguiente comentó que tenía agujetas.",
+      "category": "Deporte y actividad física"
+    },
+    {
+      "term": "esguince",
+      "definition": "Lesión de los ligamentos de una articulación por distensión o desgarro.",
+      "example": "Canceló su participación por un esguince de tobillo.",
+      "category": "Deporte y actividad física"
+    },
+    {
+      "term": "ritmo sostenible",
+      "definition": "Intensidad de actividad que puede mantenerse sin exigir un esfuerzo excesivo.",
+      "example": "El grupo buscó un ritmo sostenible para todos.",
+      "category": "Deporte y actividad física"
+    },
+    {
+      "term": "retomar la actividad",
+      "definition": "Volver a una actividad que se había interrumpido.",
+      "example": "Tras la pausa decidió retomar la actividad con su grupo.",
+      "category": "Deporte y actividad física"
+    },
+    {
+      "term": "aforo",
+      "definition": "Número máximo de personas que puede admitir un espacio.",
+      "example": "La sala ha alcanzado su aforo.",
+      "category": "Acceso y servicios"
+    },
+    {
+      "term": "accesibilidad",
+      "definition": "Condiciones que permiten acceder a un espacio, servicio o información y utilizarlo.",
+      "example": "La propuesta mejora la accesibilidad de las inscripciones.",
+      "category": "Acceso y servicios"
+    },
+    {
+      "term": "cuota",
+      "definition": "Cantidad que se paga de forma periódica por pertenecer a una entidad o recibir un servicio.",
+      "example": "La cuota mensual no incluye todas las actividades.",
+      "category": "Acceso y servicios"
+    },
+    {
+      "term": "bonificación",
+      "definition": "Reducción o ventaja económica aplicada a una cantidad que debe pagarse.",
+      "example": "La asociación pidió una bonificación en la cuota.",
+      "category": "Acceso y servicios"
+    },
+    {
+      "term": "solicitar una adaptación",
+      "definition": "Pedir que una condición se ajuste a una necesidad concreta.",
+      "example": "Solicitó una adaptación del horario para poder participar.",
+      "category": "Acceso y servicios"
+    },
+    {
+      "term": "sujeto a disponibilidad",
+      "definition": "Condicionado a que existan plazas, recursos o posibilidades libres.",
+      "example": "El cambio de grupo está sujeto a disponibilidad.",
+      "category": "Acceso y servicios"
+    },
+    {
+      "term": "reincorporación",
+      "definition": "Vuelta a una actividad, puesto o grupo tras una ausencia.",
+      "example": "Acordaron cómo sería su reincorporación al trabajo.",
+      "category": "Estrés y descanso"
     }
   ]
 };
