@@ -3,6 +3,7 @@
   const D = window.ISP10_DATA;
   const STORE = 'isp10-b2-unidad' + D.unit.number + '-v1';
   const main = document.getElementById('main');
+  main.dataset.unit = String(D.unit.number);
   const side = document.getElementById('sidebar');
   const scrim = document.getElementById('mobile-scrim');
   let state = {results:{},drafts:{},draftBanks:{},writings:{},previousResults:{}};
@@ -89,3 +90,4 @@
   function bindLocalButtons(){document.querySelectorAll('[data-export-writing]').forEach(b=>b.addEventListener('click',()=>{const w=b.dataset.exportWriting;downloadText(`ISP10-unidad${D.unit.number}-${w}.txt`,state.writings[w]||'');speak('Texto preparado para descargar.');}));const exportButton=document.getElementById('export-progress');if(exportButton)exportButton.addEventListener('click',()=>{const lines=[`ISP10 – Unidad ${D.unit.number}: Mis resultados`,''];D.lessons.forEach(l=>{const r=resultFor(l.id),old=oldResultFor(l.id),past=state.previousResults[l.id];lines.push(`${l.title}: ${r?`${r.score}/${r.total} (${Math.round(r.score/r.total*100)} %), edición actual`:old?`${old.score}/${old.total} (${Math.round(old.score/old.total*100)} %), edición anterior`:'Pendiente'}`);if(past&&r)lines.push(`  Resultado anterior conservado: ${past.score}/${past.total}`);});lines.push('','Datos guardados localmente.');downloadText(`ISP10-progreso-unidad${D.unit.number}.txt`,lines.join('\n'));});const resetButton=document.getElementById('reset-progress');if(resetButton)resetButton.addEventListener('click',()=>{if(window.confirm('¿Borrar todos los resultados y respuestas de los ejercicios de esta unidad? Los textos redactados se conservarán.')){state.results={};state.drafts={};state.draftBanks={};state.previousResults={};save();navigate();speak('Resultados reiniciados.');}});}
   document.querySelector('.skip-link').addEventListener('click',e=>{e.preventDefault();main.focus({preventScroll:true});main.scrollIntoView({block:'start'});});document.getElementById('open-menu').addEventListener('click',showMenu);document.getElementById('close-menu').addEventListener('click',closeMenu);scrim.addEventListener('click',closeMenu);document.getElementById('print-page').addEventListener('click',()=>window.print());document.addEventListener('keydown',e=>{if(e.key==='Escape')closeMenu();});window.addEventListener('hashchange',navigate);load();navInit();navigate();
 })();
+

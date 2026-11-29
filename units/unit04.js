@@ -3816,22 +3816,22 @@ window.ISP10_UNITS[4] = {
           "type": "choice",
           "q": "En la sala de espera hace frío. «¿Podría cerrar la ventana, por favor?», dice una usuaria a otra. ¿Qué espera?",
           "options": [
-            "Cerrar ella misma la ventana.",
             "Que la otra usuaria cierre la ventana.",
-            "Saber si la ventana tiene cierre."
+            "Saber si la ventana tiene cierre.",
+            "Cerrar ella misma la ventana."
           ],
-          "answer": 1,
+          "answer": 0,
           "ex": "El sujeto omitido de podría es aquí usted, la destinataria; se le pide una acción."
         },
         {
           "type": "choice",
           "q": "«¿Puedo utilizar esta sala si no hay clase?», pregunta un socio a recepción.",
           "options": [
-            "Solicita autorización para usarla.",
             "Pide que recepción use la sala.",
+            "Solicita autorización para usarla.",
             "Se ofrece a organizar una clase."
           ],
-          "answer": 0,
+          "answer": 1,
           "ex": "El socio realizará la acción; recepción puede autorizarla."
         },
         {
@@ -3839,21 +3839,21 @@ window.ISP10_UNITS[4] = {
           "q": "Durante una prueba de acceso, el monitor pregunta: «¿Puedes nadar sin ayuda?».",
           "options": [
             "Pide que el candidato le ayude.",
-            "Pide permiso para nadar.",
-            "Comprueba una capacidad del candidato."
+            "Comprueba una capacidad del candidato.",
+            "Pide permiso para nadar."
           ],
-          "answer": 2,
+          "answer": 1,
           "ex": "La entrevista sobre capacidades favorece la lectura literal de poder."
         },
         {
           "type": "choice",
           "q": "En el control de acceso: «Muestre su tarjeta antes de pasar».",
           "options": [
+            "Es una propuesta para cambiar el sistema.",
             "Es una petición de permiso del personal.",
-            "Es una instrucción del procedimiento.",
-            "Es una propuesta para cambiar el sistema."
+            "Es una instrucción del procedimiento."
           ],
-          "answer": 1,
+          "answer": 2,
           "ex": "El personal indica al usuario qué debe hacer."
         },
         {
@@ -3872,54 +3872,54 @@ window.ISP10_UNITS[4] = {
           "q": "Quieres que un amigo recoja tus documentos; no quieres pedir permiso para recoger los suyos. ¿Qué eliges?",
           "options": [
             "¿Te importa si recojo tus documentos?",
-            "¿Puedo recoger mis documentos?",
-            "¿Podrías recoger mis documentos?"
+            "¿Podrías recoger mis documentos?",
+            "¿Puedo recoger mis documentos?"
           ],
-          "answer": 2,
+          "answer": 1,
           "ex": "Se explicita la acción que realizará el amigo."
         },
         {
           "type": "choice",
           "q": "Primera consulta con una administrativa que te trata de usted. Necesitas cambiar una cita.",
           "options": [
-            "¿Podrías mirarme otra fecha, señora?",
             "Perdone, ¿podría comprobar si queda otra fecha?",
-            "¿Puedes cambiarme la cita? Le espero."
+            "¿Puedes cambiarme la cita? Le espero.",
+            "¿Podrías mirarme otra fecha, señora?"
           ],
-          "answer": 1,
+          "answer": 0,
           "ex": "Mantiene usted sin mezclar pronombres o formas verbales."
         },
         {
           "type": "choice",
           "q": "Una compañera con la que te tuteas debe repetir una indicación. Quieres una petición natural y considerada.",
           "options": [
-            "¿Podrías repetir el último paso? No he llegado a anotarlo.",
             "Exijo que repita el último paso, por favor.",
-            "¿Le importaría que yo repitiera el último paso?"
+            "¿Le importaría que yo repitiera el último paso?",
+            "¿Podrías repetir el último paso? No he llegado a anotarlo."
           ],
-          "answer": 0,
+          "answer": 2,
           "ex": "Mantiene el tuteo y explica la dificultad sin exigir ni cambiar quién repite."
         },
         {
           "type": "choice",
           "q": "En una emergencia, una persona bloquea la salida. ¿Qué intervención prioriza claridad y urgencia?",
           "options": [
-            "Si no fuera mucha molestia, quizá algún día…",
             "Sería deseable reflexionar sobre el paso.",
-            "¡Deje libre la salida, por favor!"
+            "¡Deje libre la salida, por favor!",
+            "Si no fuera mucha molestia, quizá algún día…"
           ],
-          "answer": 2,
+          "answer": 1,
           "ex": "La urgencia justifica una instrucción breve; no exige acumular atenuantes."
         },
         {
           "type": "choice",
           "q": "Pides a una compañera que cambie un turno. ¿Qué frase le deja margen real para negarse?",
           "options": [
-            "Si no puedes, buscaré otra solución.",
+            "No te cuesta nada; tienes que hacerlo.",
             "Sé que me dirás que sí.",
-            "No te cuesta nada; tienes que hacerlo."
+            "Si no puedes, buscaré otra solución."
           ],
-          "answer": 0,
+          "answer": 2,
           "ex": "Reconoce su disponibilidad sin dar la aceptación por hecha."
         },
         {
@@ -3942,11 +3942,11 @@ window.ISP10_UNITS[4] = {
           "type": "choice",
           "q": "—¿Te importaría bajar el volumen? —No, en absoluto; lo bajo ahora.",
           "options": [
+            "Pide que lo baje quien pregunta.",
             "Rechaza porque le molesta.",
-            "Acepta y confirma la acción.",
-            "Pide que lo baje quien pregunta."
+            "Acepta y confirma la acción."
           ],
-          "answer": 1,
+          "answer": 2,
           "ex": "No niega que vaya a hacerlo: niega la molestia."
         },
         {
@@ -3954,10 +3954,10 @@ window.ISP10_UNITS[4] = {
           "q": "—¿Puedes sustituirme toda la tarde? —Hasta las cinco sí; después tengo clase.",
           "options": [
             "Acepta toda la tarde.",
-            "Se niega sin alternativa.",
-            "Acepta solo una parte y fija un límite."
+            "Acepta solo una parte y fija un límite.",
+            "Se niega sin alternativa."
           ],
-          "answer": 2,
+          "answer": 1,
           "ex": "La disponibilidad está limitada; falta acordar quién cubre el resto."
         },
         {
@@ -3975,33 +3975,33 @@ window.ISP10_UNITS[4] = {
           "type": "choice",
           "q": "No puedes prestar tu tarjeta personal de acceso. Quieres mantener el límite y ayudar.",
           "options": [
-            "Si insistes, te la prestaré.",
             "No puedo prestarla; es personal. Podemos preguntar cómo solicitar un pase.",
-            "No podrás entrar nunca."
+            "No podrás entrar nunca.",
+            "Si insistes, te la prestaré."
           ],
-          "answer": 1,
+          "answer": 0,
           "ex": "Rechaza la acción concreta y ofrece una vía alternativa sin inventar una prohibición absoluta."
         },
         {
           "type": "choice",
           "q": "—¿Podrías revisar mi solicitud hoy? —Hoy no llego; mañana a primera hora sí. ¿Te sirve? ¿Qué queda pendiente?",
           "options": [
-            "Saber si la revisión se hará hoy.",
             "Confirmar que la solicitud ya fue enviada.",
-            "Que quien pide acepte o no el nuevo plazo."
+            "Que quien pide acepte o no el nuevo plazo.",
+            "Saber si la revisión se hará hoy."
           ],
-          "answer": 2,
+          "answer": 1,
           "ex": "La alternativa no constituye todavía un acuerdo confirmado."
         },
         {
           "type": "choice",
           "q": "Quieres aceptar una petición sin que se interprete como un compromiso inmediato.",
           "options": [
-            "De acuerdo; te lo entregaré el viernes.",
+            "No, claro.",
             "Ya veremos, supongo.",
-            "No, claro."
+            "De acuerdo; te lo entregaré el viernes."
           ],
-          "answer": 0,
+          "answer": 2,
           "ex": "Confirma la aceptación y precisa el plazo."
         },
         {
@@ -4009,10 +4009,10 @@ window.ISP10_UNITS[4] = {
           "q": "¿Por qué Isabel explica que ya ha anunciado la actividad?",
           "options": [
             "Para negar cualquier cambio.",
-            "Para hacer visible el coste de modificar el horario.",
-            "Para exigir una sala más grande."
+            "Para exigir una sala más grande.",
+            "Para hacer visible el coste de modificar el horario."
           ],
-          "answer": 1,
+          "answer": 2,
           "ex": "El anuncio explica la dificultad, pero no cierra la negociación."
         },
         {
@@ -4020,10 +4020,10 @@ window.ISP10_UNITS[4] = {
           "q": "¿Qué alternativa acepta finalmente Marcos?",
           "options": [
             "Cambiar el día de su ensayo.",
-            "Compartir la sala con la charla.",
-            "Usar otra sala y reducir el material."
+            "Usar otra sala y reducir el material.",
+            "Compartir la sala con la charla."
           ],
-          "answer": 2,
+          "answer": 1,
           "ex": "Acepta la sala pequeña y adapta el ensayo a sus condiciones."
         },
         {
@@ -4031,8 +4031,8 @@ window.ISP10_UNITS[4] = {
           "q": "¿Qué acción sigue sin confirmarse al final?",
           "options": [
             "Que recepción autorice el cambio de sala.",
-            "Que Isabel mantenga su charla.",
-            "Que Marcos esté dispuesto a usar menos material."
+            "Que Marcos esté dispuesto a usar menos material.",
+            "Que Isabel mantenga su charla."
           ],
           "answer": 0,
           "ex": "Consultar no equivale a obtener autorización."
@@ -4041,11 +4041,11 @@ window.ISP10_UNITS[4] = {
           "type": "choice",
           "q": "«Si te viene bien» cumple aquí la función de…",
           "options": [
-            "garantizar que el cambio no molesta.",
             "condicionar la propuesta a la disponibilidad del otro.",
+            "garantizar que el cambio no molesta.",
             "retirar la petición inicial."
           ],
-          "answer": 1,
+          "answer": 0,
           "ex": "La fórmula abre un espacio de respuesta; no presupone aceptación."
         }
       ],
@@ -4133,7 +4133,7 @@ window.ISP10_UNITS[4] = {
         }
       ],
       "readingGroups": {
-        "4. Leer entre líneas: una reserva compartida": "<h3>Mensajes de la asociación</h3><p><strong>Marcos:</strong> Hola, Isabel. ¿Podrías dejarme la sala grande el jueves? Necesitamos ensayar con el material de la muestra.</p><p><strong>Isabel:</strong> La charla ya está anunciada y vienen personas de fuera. Cambiarla ahora sería complicado. La sala pequeña está libre; allí no cabe todo el material, pero quizá os sirva para ensayar una parte.</p><p><strong>Marcos:</strong> Nos sirve si llevamos solo las colchonetas. ¿Te importaría consultar con recepción si podemos usarla?</p><p><strong>Isabel:</strong> Claro. Lo consultaré esta tarde y te aviso. Si te viene bien, mantenemos así la charla y vuestro ensayo.</p><p><strong>Marcos:</strong> Perfecto; quedo pendiente de la confirmación de recepción.</p>"
+        "4. Leer entre líneas: una reserva compartida": "<h3>Mensajes de la asociación <button type=\"button\" class=\"greek-hint grammar-hint\" data-greek=\"Προσέχουμε τι έχει συμφωνηθεί και τι μένει να επιβεβαιωθεί. Το θα ρωτήσω δεν σημαίνει ότι εγκρίθηκε ήδη.\" aria-label=\"Estrategia de lectura: explicación en griego\" aria-expanded=\"false\">ΕΛ</button></h3><p><strong>Marcos:</strong> Hola, Isabel. ¿Podrías dejarme la sala grande el jueves? Necesitamos ensayar con el material de la muestra.</p><p><strong>Isabel:</strong> La charla ya está anunciada y vienen personas de fuera. Cambiarla ahora sería complicado. La sala pequeña está libre; allí no cabe todo el material, pero quizá os sirva para ensayar una parte.</p><p><strong>Marcos:</strong> Nos sirve si llevamos solo las colchonetas. ¿Te importaría consultar con recepción si podemos usarla?</p><p><strong>Isabel:</strong> Claro. Lo consultaré esta tarde y te aviso. Si te viene bien, mantenemos así la charla y vuestro ensayo.</p><p><strong>Marcos:</strong> Perfecto; quedo pendiente de la confirmación de recepción.</p>"
       },
       "activityOrder": [
         {
@@ -4168,7 +4168,7 @@ window.ISP10_UNITS[4] = {
     },
     "vocabulario4": {
       "introduction": "Relaciona palabras, reconoce matices y elige expresiones útiles para consultas, actividades y gestiones de bienestar.",
-      "blocks": "<section class=\"lesson-block\"><h2>Un mapa para elegir palabras <button type=\"button\" class=\"greek-hint grammar-hint\" data-greek=\"Μαθαίνουμε λέξεις μαζί με τα ρήματα και τις περιστάσεις τους: pedir cita, describir síntomas, seguir un tratamiento. Ο χάρτης οργανώνει το λεξιλόγιο, δεν είναι ιατρική οδηγία.\" aria-label=\"Un mapa para elegir palabras: explicación en griego\" aria-expanded=\"false\">ΕΛ</button></h2><div class=\"past-cards\"><div class=\"example past-card\"><h3>Salud y recuperación</h3><p>describir síntomas → valorar una dolencia → observar una mejoría → recuperarse</p></div><div class=\"example past-card\"><h3>Atención y trámites</h3><p>pedir cita → acudir a consulta → recibir una derivación → pasar una revisión</p></div><div class=\"example past-card\"><h3>Actividad física</h3><p>preparar el equipamiento → calentar → dosificar el esfuerzo → retomar la actividad</p></div><div class=\"example past-card\"><h3>Descanso y acceso</h3><p>poner límites, compaginar cuidados y trabajo, solicitar adaptaciones, consultar cuotas</p></div></div><p>El mapa organiza el lenguaje; no prescribe una secuencia médica. «Bienestar» ya apareció en la Unidad 3: aquí se amplía a condiciones de acceso, descanso y atención.</p></section><section class=\"lesson-block\"><h2>Colocaciones que se recuperan juntas <button type=\"button\" class=\"greek-hint grammar-hint\" data-greek=\"Το alta hospitalaria αφορά την έξοδο από το νοσοκομείο, όχι αναγκαστικά την πλήρη ανάρρωση ή την επιστροφή στην εργασία. Η baja laboral δηλώνει διαφορετική κατάσταση.\" aria-label=\"Colocaciones que se recuperan juntas: explicación en griego\" aria-expanded=\"false\">ΕΛ</button></h2><div class=\"table-scroll\"><table class=\"content-table\"><thead><tr><th>Ámbito</th><th>Combinaciones frecuentes</th><th>Ejemplo situado</th></tr></thead><tbody><tr><td>Salud</td><td>presentar síntomas; notar una mejoría; sufrir una recaída</td><td>Había notado una mejoría, pero volvió a faltar por una recaída.</td></tr><tr><td>Servicios</td><td>pedir / anular / cambiar una cita; estar en lista de espera</td><td>Anuló la cita para que pudiera aprovecharla otra persona.</td></tr><tr><td>Atención</td><td>recibir atención; dar el alta; estar de baja laboral</td><td>Le dieron el alta hospitalaria; todavía estaba de baja laboral.</td></tr><tr><td>Actividad</td><td>hacer ejercicio; sufrir una lesión; recuperar la movilidad</td><td>Necesitaba recuperar movilidad antes de volver a su rutina.</td></tr><tr><td>Descanso</td><td>conciliar el sueño; acumular cansancio; afrontar el estrés</td><td>Le costaba conciliar el sueño tras las jornadas más largas.</td></tr><tr><td>Acceso</td><td>pagar una cuota; solicitar una bonificación; alcanzar el aforo</td><td>Preguntó si la bonificación se aplicaba también a su cuota.</td></tr></tbody></table></div></section><section class=\"lesson-block\"><h2>Matices que cambian el mensaje <button type=\"button\" class=\"greek-hint grammar-hint\" data-greek=\"Ανακούφιση δεν σημαίνει ίαση: aliviar ≠ curar. Η ποσότητα μιας λήψης είναι dosis, ενώ το σχήμα χορήγησης είναι posología. Κρατάμε αυτές τις διαφορές στη μετάδοση πληροφοριών.\" aria-label=\"Matices que cambian el mensaje: explicación en griego\" aria-expanded=\"false\">ΕΛ</button></h2><div class=\"table-scroll\"><table class=\"content-table\"><thead><tr><th>Contraste</th><th>Distinción</th><th>En contexto</th></tr></thead><tbody><tr><td>Aliviar / curar</td><td>Aliviar reduce una molestia; curar supone sanar una enfermedad o lesión.</td><td>Notar alivio no demuestra una curación.</td></tr><tr><td>Mejoría / recuperación / recaída</td><td>Cambio favorable / proceso de recuperar capacidades / reaparición tras mejorar.</td><td>Una mejoría puede formar parte de la recuperación; la recaída interrumpe esa evolución.</td></tr><tr><td>Síntoma / diagnóstico</td><td>Manifestación percibida / identificación de una enfermedad o problema.</td><td>Describir un síntoma no equivale a establecer un diagnóstico.</td></tr><tr><td>Dosis / posología</td><td>Cantidad de una toma / pauta de administración, incluida la frecuencia.</td><td>Una pregunta por cuántas veces al día se refiere a la pauta, no solo a la cantidad.</td></tr><tr><td>Efecto secundario / contraindicación</td><td>Efecto distinto del principal / circunstancia que desaconseja o impide el uso.</td><td>No todo efecto secundario es una contraindicación.</td></tr><tr><td>Agujetas / lesión</td><td>Las agujetas nombran un dolor muscular asociado a esfuerzo no habitual; lesión es un daño físico.</td><td>No uses estos términos como diagnósticos intercambiables.</td></tr><tr><td>Cuota / bonificación / aforo</td><td>Pago periódico / reducción económica / capacidad máxima.</td><td>Una cuota menor no garantiza que haya plazas.</td></tr></tbody></table></div></section><section class=\"lesson-block\"><h2>Familias y construcciones <button type=\"button\" class=\"greek-hint grammar-hint\" data-greek=\"Προσέχουμε τις προθέσεις και τις οικογένειες: recuperarse de, acceder a. Agotado είναι αυτός που κουράστηκε, agotador αυτό που τον εξαντλεί.\" aria-label=\"Familias y construcciones: explicación en griego\" aria-expanded=\"false\">ΕΛ</button></h2><div class=\"table-scroll\"><table class=\"content-table\"><thead><tr><th>Familia</th><th>Construcción</th><th>Precisión</th></tr></thead><tbody><tr><td>prevenir → prevención → preventivo/a</td><td>prevención de lesiones; medidas preventivas</td><td>El adjetivo concuerda: una medida preventiva.</td></tr><tr><td>recuperar → recuperación</td><td>recuperar la movilidad; recuperarse de una lesión</td><td>Recuperar algo / recuperarse de algo.</td></tr><tr><td>lesionar → lesión → lesionado/a</td><td>sufrir una lesión; estar lesionado</td><td>Una persona lesionada no es una persona lesionante.</td></tr><tr><td>agotar → agotamiento → agotado/a</td><td>estar agotado; una jornada agotadora</td><td>Agotado describe a quien siente el cansancio; agotador, lo que lo produce.</td></tr><tr><td>acceder → acceso → accesible → accesibilidad</td><td>acceder a un servicio; una sala accesible</td><td>Accesible puede referirse al acceso físico, económico o a la comprensión, según el contexto.</td></tr></tbody></table></div></section><section class=\"lesson-block\"><h2>Del griego al uso contextual <button type=\"button\" class=\"greek-hint grammar-hint\" data-greek=\"Η ίδια ελληνική λέξη μπορεί να χρειάζεται διαφορετική ισπανική ανάλογα με το περιβάλλον. Συνταγή: receta médica ή receta de cocina. Δεν μεταφέρουμε μηχανικά την πρώτη σημασία που μάθαμε.\" aria-label=\"Del griego al uso contextual: explicación en griego\" aria-expanded=\"false\">ΕΛ</button></h2><div class=\"table-scroll\"><table class=\"content-table\"><thead><tr><th>Griego</th><th>Español</th><th>Evita confundir</th></tr></thead><tbody><tr><td>συνταγή για φάρμακο</td><td>receta médica</td><td>Una receta también puede ser culinaria; el contexto distingue.</td></tr><tr><td>φαρμακευτική αγωγή</td><td>tratamiento farmacológico</td><td>Medicación alude a medicamentos; tratamiento puede incluir otras medidas.</td></tr><tr><td>κλείνω ραντεβού</td><td>pido / solicito una cita</td><td>Cerrar una cita no es la formulación habitual en esta gestión.</td></tr><tr><td>παίρνω εξιτήριο</td><td>me dan el alta hospitalaria</td><td>No confirma por sí solo una recuperación completa.</td></tr><tr><td>συνδυάζω εργασία και φροντίδα</td><td>compagino el trabajo y los cuidados</td><td>Conciliar el sueño tiene otro sentido: quedarse dormido.</td></tr></tbody></table></div></section><section class=\"lesson-block\"><h2>Banco léxico y búsqueda</h2><p>Busca una palabra o parte de una definición, o filtra por ámbito. Las entradas iniciales se conservan y se añaden nuevas combinaciones y términos.</p><div id=\"vocab-app\"></div></section>",
+      "blocks": "<section class=\"lesson-block\"><h2>Un mapa para elegir palabras <button type=\"button\" class=\"greek-hint grammar-hint\" data-greek=\"Μαθαίνουμε λέξεις μαζί με τα ρήματα και τις περιστάσεις τους: pedir cita, describir síntomas, seguir un tratamiento. Ο χάρτης οργανώνει το λεξιλόγιο, δεν είναι ιατρική οδηγία.\" aria-label=\"Un mapa para elegir palabras: explicación en griego\" aria-expanded=\"false\">ΕΛ</button></h2><div class=\"past-cards\"><div class=\"example past-card\"><h3>Salud y recuperación</h3><p>describir síntomas → valorar una dolencia → observar una mejoría → recuperarse</p></div><div class=\"example past-card\"><h3>Atención y trámites</h3><p>pedir cita → acudir a consulta → recibir una derivación → pasar una revisión</p></div><div class=\"example past-card\"><h3>Actividad física</h3><p>preparar el equipamiento → calentar → dosificar el esfuerzo → retomar la actividad</p></div><div class=\"example past-card\"><h3>Descanso y acceso</h3><p>poner límites, compaginar cuidados y trabajo, solicitar adaptaciones, consultar cuotas</p></div></div><p>El mapa organiza el lenguaje; no prescribe una secuencia médica. «Bienestar» ya apareció en la Unidad 3: aquí se amplía a condiciones de acceso, descanso y atención.</p></section><section class=\"lesson-block\"><h2>Colocaciones que se recuperan juntas <button type=\"button\" class=\"greek-hint grammar-hint\" data-greek=\"Το alta hospitalaria αφορά την έξοδο από το νοσοκομείο, όχι αναγκαστικά την πλήρη ανάρρωση ή την επιστροφή στην εργασία. Η baja laboral δηλώνει διαφορετική κατάσταση.\" aria-label=\"Colocaciones que se recuperan juntas: explicación en griego\" aria-expanded=\"false\">ΕΛ</button></h2><div class=\"table-scroll\"><table class=\"content-table\"><thead><tr><th>Ámbito</th><th>Combinaciones frecuentes</th><th>Ejemplo situado</th></tr></thead><tbody><tr><td>Salud</td><td>presentar síntomas; notar una mejoría; sufrir una recaída</td><td>Había notado una mejoría, pero volvió a faltar por una recaída.</td></tr><tr><td>Servicios</td><td>pedir / anular / cambiar una cita; estar en lista de espera</td><td>Anuló la cita para que pudiera aprovecharla otra persona.</td></tr><tr><td>Atención</td><td>recibir atención; dar el alta; estar de baja laboral</td><td>Le dieron el alta hospitalaria; todavía estaba de baja laboral.</td></tr><tr><td>Actividad</td><td>hacer ejercicio; sufrir una lesión; recuperar la movilidad</td><td>Necesitaba recuperar movilidad antes de volver a su rutina.</td></tr><tr><td>Descanso</td><td>conciliar el sueño; acumular cansancio; afrontar el estrés</td><td>Le costaba conciliar el sueño tras las jornadas más largas.</td></tr><tr><td>Acceso</td><td>pagar una cuota; solicitar una bonificación; alcanzar el aforo</td><td>Preguntó si la bonificación se aplicaba también a su cuota.</td></tr></tbody></table></div></section><section class=\"lesson-block\"><h2>Matices que cambian el mensaje <button type=\"button\" class=\"greek-hint grammar-hint\" data-greek=\"Ανακούφιση δεν σημαίνει ίαση: aliviar ≠ curar. Η ποσότητα μιας λήψης είναι dosis, ενώ το σχήμα χορήγησης είναι posología. Κρατάμε αυτές τις διαφορές στη μετάδοση πληροφοριών.\" aria-label=\"Matices que cambian el mensaje: explicación en griego\" aria-expanded=\"false\">ΕΛ</button></h2><div class=\"table-scroll\"><table class=\"content-table\"><thead><tr><th>Contraste</th><th>Distinción</th><th>En contexto</th></tr></thead><tbody><tr><td>Aliviar / curar</td><td>Aliviar reduce una molestia; curar supone sanar una enfermedad o lesión.</td><td>Notar alivio no demuestra una curación.</td></tr><tr><td>Mejoría / recuperación / recaída</td><td>Cambio favorable / proceso de recuperar capacidades / reaparición tras mejorar.</td><td>Una mejoría puede formar parte de la recuperación; la recaída interrumpe esa evolución.</td></tr><tr><td>Síntoma / diagnóstico</td><td>Manifestación percibida / identificación de una enfermedad o problema.</td><td>Describir un síntoma no equivale a establecer un diagnóstico.</td></tr><tr><td>Dosis / posología</td><td>Cantidad de una toma / pauta de administración, incluida la frecuencia.</td><td>Una pregunta por cuántas veces al día se refiere a la pauta, no solo a la cantidad.</td></tr><tr><td>Efecto secundario / contraindicación</td><td>Efecto distinto del principal / circunstancia que desaconseja o impide el uso.</td><td>No todo efecto secundario es una contraindicación.</td></tr><tr><td>Agujetas / lesión</td><td>Las agujetas nombran un dolor muscular asociado a esfuerzo no habitual; lesión es un daño físico.</td><td>No uses estos términos como diagnósticos intercambiables.</td></tr><tr><td>Cuota / bonificación / aforo</td><td>Pago periódico / reducción económica / capacidad máxima.</td><td>Una cuota menor no garantiza que haya plazas.</td></tr></tbody></table></div></section><section class=\"lesson-block\"><h2>Familias y construcciones <button type=\"button\" class=\"greek-hint grammar-hint\" data-greek=\"Προσέχουμε τις προθέσεις και τις οικογένειες: recuperarse de, acceder a. Agotado είναι αυτός που κουράστηκε, agotador αυτό που τον εξαντλεί.\" aria-label=\"Familias y construcciones: explicación en griego\" aria-expanded=\"false\">ΕΛ</button></h2><div class=\"table-scroll\"><table class=\"content-table\"><thead><tr><th>Familia</th><th>Construcción</th><th>Precisión</th></tr></thead><tbody><tr><td>prevenir → prevención → preventivo/a</td><td>prevención de lesiones; medidas preventivas</td><td>El adjetivo concuerda: una medida preventiva.</td></tr><tr><td>recuperar → recuperación</td><td>recuperar la movilidad; recuperarse de una lesión</td><td>Recuperar algo / recuperarse de algo.</td></tr><tr><td>lesionar → lesión → lesionado/a</td><td>sufrir una lesión; estar lesionado</td><td>Una persona lesionada no es una persona lesionante.</td></tr><tr><td>agotar → agotamiento → agotado/a</td><td>estar agotado; una jornada agotadora</td><td>Agotado describe a quien siente el cansancio; agotador, lo que lo produce.</td></tr><tr><td>acceder → acceso → accesible → accesibilidad</td><td>acceder a un servicio; una sala accesible</td><td>Accesible puede referirse al acceso físico, económico o a la comprensión, según el contexto.</td></tr></tbody></table></div></section><section class=\"lesson-block\"><h2>Del griego al uso contextual <button type=\"button\" class=\"greek-hint grammar-hint\" data-greek=\"Η ίδια ελληνική λέξη μπορεί να χρειάζεται διαφορετική ισπανική ανάλογα με το περιβάλλον. Συνταγή: receta médica ή receta de cocina. Δεν μεταφέρουμε μηχανικά την πρώτη σημασία που μάθαμε.\" aria-label=\"Del griego al uso contextual: explicación en griego\" aria-expanded=\"false\">ΕΛ</button></h2><div class=\"table-scroll\"><table class=\"content-table\"><thead><tr><th>Griego</th><th>Español</th><th>Evita confundir</th></tr></thead><tbody><tr><td>συνταγή για φάρμακο</td><td>receta médica</td><td>Una receta también puede ser culinaria; el contexto distingue.</td></tr><tr><td>φαρμακευτική αγωγή</td><td>tratamiento farmacológico</td><td>Medicación alude a medicamentos; tratamiento puede incluir otras medidas.</td></tr><tr><td>κλείνω ραντεβού</td><td>pido / solicito una cita</td><td>Cerrar una cita no es la formulación habitual en esta gestión.</td></tr><tr><td>παίρνω εξιτήριο</td><td>me dan el alta hospitalaria</td><td>No confirma por sí solo una recuperación completa.</td></tr><tr><td>συνδυάζω εργασία και φροντίδα</td><td>compagino el trabajo y los cuidados</td><td>Conciliar el sueño tiene otro sentido: quedarse dormido.</td></tr></tbody></table></div></section><section class=\"lesson-block\"><h2>Banco léxico y búsqueda</h2><p>Busca una palabra o parte de una definición, o filtra por ámbito. Puedes combinar la búsqueda con los filtros; para volver al banco completo, borra la búsqueda y selecciona «Todos».</p><div id=\"vocab-app\"></div></section>",
       "exerciseTitle": "Usar el léxico con precisión",
       "exerciseNote": "Las lagunas indican el término o la familia que debes usar. En las tareas abiertas se ofrecen alternativas y criterios de contraste, sin corrección automática.",
       "questions": [
@@ -4176,9 +4176,9 @@ window.ISP10_UNITS[4] = {
           "type": "choice",
           "q": "Llamó al centro porque ya no podría asistir. Quería ___ la cita para liberar la plaza.",
           "options": [
-            "cumplir",
+            "recetar",
             "anular",
-            "recetar"
+            "cumplir"
           ],
           "answer": 1,
           "ex": "Anular una cita cancela la reserva y permite que la plaza se reasigne."
@@ -4187,22 +4187,22 @@ window.ISP10_UNITS[4] = {
           "type": "choice",
           "q": "Después de una mejoría volvió a manifestarse el problema. Había sufrido ___.",
           "options": [
-            "una recaída",
             "una revisión",
+            "una recaída",
             "una derivación"
           ],
-          "answer": 0,
+          "answer": 1,
           "ex": "Recaída exige una reaparición tras una mejoría; no es una consulta de control."
         },
         {
           "type": "choice",
           "q": "El ejercicio exige mantener el esfuerzo, no hacerlo todo al principio. El monitor pide ___.",
           "options": [
-            "agotar el equipamiento",
+            "dosificar el esfuerzo",
             "conciliar el esfuerzo",
-            "dosificar el esfuerzo"
+            "agotar el equipamiento"
           ],
-          "answer": 2,
+          "answer": 0,
           "ex": "Dosificar es repartir la intensidad; no equivale a dejar de participar."
         },
         {
@@ -4220,11 +4220,11 @@ window.ISP10_UNITS[4] = {
           "type": "choice",
           "q": "Antes de pagar el mes completo, pregunta si puede solicitar ___ por su situación económica.",
           "options": [
-            "una bonificación",
+            "una posología",
             "un aforo",
-            "una posología"
+            "una bonificación"
           ],
-          "answer": 0,
+          "answer": 2,
           "ex": "La bonificación reduce el coste; no garantiza una plaza."
         },
         {
@@ -4242,30 +4242,30 @@ window.ISP10_UNITS[4] = {
           "type": "choice",
           "q": "«Me alivia la molestia, aunque el problema no ha desaparecido». ¿Qué permite afirmar?",
           "options": [
+            "Que se ha identificado la causa.",
             "Que el problema se ha curado.",
-            "Que ha disminuido la molestia.",
-            "Que se ha identificado la causa."
+            "Que ha disminuido la molestia."
           ],
-          "answer": 1,
+          "answer": 2,
           "ex": "El alivio no demuestra ni curación ni diagnóstico."
         },
         {
           "type": "choice",
           "q": "Le dieron el alta hospitalaria, pero continúa recuperándose en casa. ¿Hay contradicción?",
           "options": [
-            "No: terminar el ingreso no implica recuperación completa.",
             "Sí: el alta confirma que puede hacer cualquier actividad.",
+            "No: terminar el ingreso no implica recuperación completa.",
             "Sí: el alta y la recuperación son la misma cosa."
           ],
-          "answer": 0,
+          "answer": 1,
           "ex": "El contexto hospitalario concreta el sentido de alta."
         },
         {
           "type": "choice",
           "q": "En una consulta, «me duele al subir escaleras» aporta principalmente ___.",
           "options": [
-            "una derivación",
             "una contraindicación",
+            "una derivación",
             "la descripción de un síntoma"
           ],
           "answer": 2,
@@ -4275,33 +4275,33 @@ window.ISP10_UNITS[4] = {
           "type": "choice",
           "q": "Un formulario pregunta por circunstancias en las que un medicamento no debe utilizarse. Se refiere a ___.",
           "options": [
-            "la resistencia",
             "las contraindicaciones",
-            "el aforo"
+            "el aforo",
+            "la resistencia"
           ],
-          "answer": 1,
+          "answer": 0,
           "ex": "La contraindicación es una circunstancia que impide o desaconseja el uso."
         },
         {
           "type": "choice",
           "q": "Un cartel dice «Cambio de grupo sujeto a disponibilidad». ¿Qué implica?",
           "options": [
+            "La cuota cambia de forma automática.",
             "Pedir el cambio no garantiza que haya plaza.",
-            "El cambio está aprobado para todas las personas.",
-            "La cuota cambia de forma automática."
+            "El cambio está aprobado para todas las personas."
           ],
-          "answer": 0,
+          "answer": 1,
           "ex": "La realización depende de los recursos o plazas libres."
         },
         {
           "type": "choice",
           "q": "«La cuota baja, pero el aforo no cambia». ¿Qué ha mejorado directamente?",
           "options": [
-            "La capacidad máxima de la sala.",
+            "El coste de participación.",
             "La frecuencia del tratamiento.",
-            "El coste de participación."
+            "La capacidad máxima de la sala."
           ],
-          "answer": 2,
+          "answer": 0,
           "ex": "Baja aquí es un verbo: disminuye el precio; el número máximo de asistentes sigue igual."
         },
         {
@@ -4356,44 +4356,44 @@ window.ISP10_UNITS[4] = {
           "type": "choice",
           "q": "Una persona paga la cuota mensual y quiere ir al taller del sábado. ¿Qué debe comprobar?",
           "options": [
-            "Solo que haya recibido el alta.",
             "Si el taller tiene suplemento y quedan plazas.",
-            "Si se ha reducido el aforo."
+            "Si se ha reducido el aforo.",
+            "Solo que haya recibido el alta."
           ],
-          "answer": 1,
+          "answer": 0,
           "ex": "La cuota no cubre todos los talleres y la inscripción no garantiza plaza."
         },
         {
           "type": "choice",
           "q": "¿Qué barrera NO resuelve por sí sola la bonificación anunciada?",
           "options": [
+            "La incompatibilidad del horario con los cuidados.",
             "El coste de la cuota.",
-            "El importe de la reducción.",
-            "La incompatibilidad del horario con los cuidados."
+            "El importe de la reducción."
           ],
-          "answer": 2,
+          "answer": 0,
           "ex": "Una ayuda económica no modifica automáticamente los horarios."
         },
         {
           "type": "choice",
           "q": "¿Qué revela que se mantenga una vía presencial de inscripción?",
           "options": [
-            "Se considera a quienes no pueden utilizar el formulario digital.",
             "Se elimina la necesidad de reservar.",
-            "Se garantiza una plaza a quien vaya en persona."
+            "Se garantiza una plaza a quien vaya en persona.",
+            "Se considera a quienes no pueden utilizar el formulario digital."
           ],
-          "answer": 0,
+          "answer": 2,
           "ex": "La vía presencial amplía las formas de solicitar; no elimina el aforo."
         },
         {
           "type": "choice",
           "q": "La solicitud de adaptación se valorará antes de confirmar la plaza. ¿Qué lectura es precisa?",
           "options": [
-            "Toda adaptación está denegada.",
             "Se estudiará la necesidad, sin prometer aún la solución.",
+            "Toda adaptación está denegada.",
             "La persona ya está inscrita."
           ],
-          "answer": 1,
+          "answer": 0,
           "ex": "Valorar es estudiar; no equivale a confirmar o rechazar de antemano."
         }
       ],
@@ -4481,7 +4481,7 @@ window.ISP10_UNITS[4] = {
         }
       ],
       "readingGroups": {
-        "4. Leer condiciones y decidir": "<h3>Aviso del centro de barrio</h3><p>La cuota mensual permite acceder a las salas de uso libre. Los talleres del sábado tienen un suplemento. Las personas que cumplan los requisitos económicos pueden solicitar una bonificación de la cuota; esta no modifica el horario ni da prioridad en las reservas.</p><p>La inscripción está sujeta al aforo. Se mantiene la solicitud presencial para quienes no puedan utilizar el formulario digital. Si necesita una adaptación del acceso o del horario por una necesidad concreta, comuníquelo antes de confirmar la plaza: el equipo valorará qué opciones puede ofrecer.</p>"
+        "4. Leer condiciones y decidir": "<h3>Aviso del centro de barrio <button type=\"button\" class=\"greek-hint grammar-hint\" data-greek=\"Η μείωση της συνδρομής, η χωρητικότητα και η πρόσβαση είναι διαφορετικοί όροι. Κρατάμε όλες τις προϋποθέσεις όταν εξηγούμε την ανακοίνωση.\" aria-label=\"Estrategia de lectura: explicación en griego\" aria-expanded=\"false\">ΕΛ</button></h3><p>La cuota mensual permite acceder a las salas de uso libre. Los talleres del sábado tienen un suplemento. Las personas que cumplan los requisitos económicos pueden solicitar una bonificación de la cuota; esta no modifica el horario ni da prioridad en las reservas.</p><p>La inscripción está sujeta al aforo. Se mantiene la solicitud presencial para quienes no puedan utilizar el formulario digital. Si necesita una adaptación del acceso o del horario por una necesidad concreta, comuníquelo antes de confirmar la plaza: el equipo valorará qué opciones puede ofrecer.</p>"
       },
       "activityOrder": [
         {
@@ -4524,30 +4524,30 @@ window.ISP10_UNITS[4] = {
           "type": "choice",
           "q": "La frase «otro lugar al que llevarnos las prisas» critica principalmente…",
           "options": [
-            "la falta de intimidad de los sillones.",
             "que se cambie el espacio sin reorganizar el trabajo.",
+            "la falta de intimidad de los sillones.",
             "que la empresa haya eliminado las pausas."
           ],
-          "answer": 1,
+          "answer": 0,
           "ex": "El teléfono y las tareas siguen pendientes; el problema es organizativo, no el mobiliario."
         },
         {
           "type": "choice",
           "q": "¿Qué diferencia hay entre la primera respuesta del responsable y la pregunta de la narradora?",
           "options": [
-            "Él habla de permiso; ella, de condiciones para ejercerlo.",
             "Él solicita una pausa; ella quiere prohibirla.",
-            "Ambos consideran resuelta la cobertura."
+            "Ambos consideran resuelta la cobertura.",
+            "Él habla de permiso; ella, de condiciones para ejercerlo."
           ],
-          "answer": 0,
+          "answer": 2,
           "ex": "Que nadie lo impida no aclara quién atiende el puesto durante la ausencia."
         },
         {
           "type": "choice",
           "q": "¿Qué significa que la pausa no sea «una deuda para después»?",
           "options": [
-            "Que no se cobre el café.",
             "Que se reduzca la jornada de todos.",
+            "Que no se cobre el café.",
             "Que descansar no genere una acumulación compensatoria de tareas."
           ],
           "answer": 2,
@@ -4557,11 +4557,11 @@ window.ISP10_UNITS[4] = {
           "type": "choice",
           "q": "¿Por qué cambia la conducta de la narradora?",
           "options": [
-            "Se retira el teléfono de la empresa.",
             "Sabe cómo se cubrirá su puesto.",
-            "Deja de tener responsabilidades."
+            "Deja de tener responsabilidades.",
+            "Se retira el teléfono de la empresa."
           ],
-          "answer": 1,
+          "answer": 0,
           "ex": "La cobertura reduce su sensación de abandonar a los demás."
         },
         {
@@ -4579,11 +4579,11 @@ window.ISP10_UNITS[4] = {
           "type": "choice",
           "q": "¿Qué conclusión excedería la información del testimonio?",
           "options": [
-            "La organización de los turnos fue relevante.",
+            "El mismo sistema funcionaría en cualquier empresa.",
             "La solución aún requiere ajustes.",
-            "El mismo sistema funcionaría en cualquier empresa."
+            "La organización de los turnos fue relevante."
           ],
-          "answer": 2,
+          "answer": 0,
           "ex": "El relato describe un equipo concreto y reconoce fallos; no prueba una regla universal."
         },
         {
@@ -4601,19 +4601,19 @@ window.ISP10_UNITS[4] = {
           "type": "choice",
           "q": "¿Qué riesgo debe conocer antes de suspender la inscripción?",
           "options": [
-            "Puede perder la reserva de su grupo actual.",
+            "Tendrá que pagar también los meses suspendidos.",
             "Perderá necesariamente la bonificación para siempre.",
-            "Tendrá que pagar también los meses suspendidos."
+            "Puede perder la reserva de su grupo actual."
           ],
-          "answer": 0,
+          "answer": 2,
           "ex": "No se conserva automáticamente la plaza; las otras dos conclusiones contradicen el correo."
         },
         {
           "type": "choice",
           "q": "¿Qué relación hay entre la entrada lateral y el cambio de grupo?",
           "options": [
-            "La entrada solo podrá usarse si obtiene traslado.",
             "La entrada exige que renuncie a la bonificación.",
+            "La entrada solo podrá usarse si obtiene traslado.",
             "La adaptación del acceso puede organizarse sin esperar al traslado."
           ],
           "answer": 2,
@@ -4624,54 +4624,54 @@ window.ISP10_UNITS[4] = {
           "q": "La petición de una franja para llamarla pretende…",
           "options": [
             "obtener un diagnóstico antes de responder.",
-            "coordinar una aclaración antes de que decida.",
-            "confirmar que ha suspendido la inscripción."
+            "confirmar que ha suspendido la inscripción.",
+            "coordinar una aclaración antes de que decida."
           ],
-          "answer": 1,
+          "answer": 2,
           "ex": "La llamada es una oferta para explicar opciones; aún no hay elección confirmada."
         },
         {
           "type": "choice",
           "q": "¿Qué debe conservar un resumen fiel del correo?",
           "options": [
+            "Una promesa de plaza cuando reactive la inscripción.",
             "La posibilidad de suspender y sus consecuencias sobre la plaza.",
-            "Solo la frase «no se le cobrará la cuota».",
-            "Una promesa de plaza cuando reactive la inscripción."
+            "Solo la frase «no se le cobrará la cuota»."
           ],
-          "answer": 0,
+          "answer": 1,
           "ex": "Omitir la condición cambia el sentido práctico de la opción."
         },
         {
           "type": "choice",
           "q": "¿Qué respuesta permitiría avanzar sin inventar una decisión?",
           "options": [
+            "Pueden llamarme por la tarde; antes de decidir quiero aclarar la suspensión.",
             "Acepto el traslado que ya me han aprobado.",
-            "Adjunto mi historial completo para que me respondan.",
-            "Pueden llamarme por la tarde; antes de decidir quiero aclarar la suspensión."
+            "Adjunto mi historial completo para que me respondan."
           ],
-          "answer": 2,
+          "answer": 0,
           "ex": "No hay traslado aprobado y no se pide información médica; se necesita disponibilidad y aclaración."
         },
         {
           "type": "choice",
           "q": "Irene y Samuel comparten una preocupación, aunque proponen enfoques distintos. ¿Cuál?",
           "options": [
-            "Aumentar siempre la distancia.",
             "Evitar que la organización excluya a participantes.",
-            "Clasificar a las personas por resultados."
+            "Clasificar a las personas por resultados.",
+            "Aumentar siempre la distancia."
           ],
-          "answer": 1,
+          "answer": 0,
           "ex": "Ambos temen efectos excluyentes: etiquetas o imposición de un ritmo único."
         },
         {
           "type": "choice",
           "q": "Poder elegir recorrido en cada salida evita principalmente…",
           "options": [
+            "que haya que organizar referencias para el grupo.",
             "que la asignación se convierta en una etiqueta permanente.",
-            "que existan diferencias de ritmo.",
-            "que haya que organizar referencias para el grupo."
+            "que existan diferencias de ritmo."
           ],
-          "answer": 0,
+          "answer": 1,
           "ex": "La elección flexible permite cambiar sin justificarse; no elimina todas las diferencias."
         },
         {
@@ -4679,10 +4679,10 @@ window.ISP10_UNITS[4] = {
           "q": "¿Qué función cumple el cierre compartido?",
           "options": [
             "Comparar públicamente los tiempos.",
-            "Decidir quién ha hecho el recorrido correcto.",
-            "Mantener un espacio común pese a los distintos recorridos."
+            "Mantener un espacio común pese a los distintos recorridos.",
+            "Decidir quién ha hecho el recorrido correcto."
           ],
-          "answer": 2,
+          "answer": 1,
           "ex": "La propuesta separa itinerarios sin renunciar al encuentro colectivo."
         },
         {
@@ -4700,11 +4700,11 @@ window.ISP10_UNITS[4] = {
           "type": "choice",
           "q": "¿Qué matiza el texto sobre el resultado del acuerdo?",
           "options": [
+            "Que solo importa el número de salidas.",
             "Que es una propuesta revisable, sin éxito definitivo demostrado.",
-            "Que se ha resuelto toda dificultad de acceso.",
-            "Que solo importa el número de salidas."
+            "Que se ha resuelto toda dificultad de acceso."
           ],
-          "answer": 0,
+          "answer": 1,
           "ex": "El cierre mantiene abierta la evaluación y recoge experiencias diversas."
         },
         {
@@ -4752,9 +4752,9 @@ window.ISP10_UNITS[4] = {
         }
       ],
       "readingGroups": {
-        "1. Texto A: perspectiva y cambio": "<h3>Texto A. La pausa que no figuraba en el calendario</h3><p>Cuando la empresa anunció una sala de descanso, pensé que por fin había escuchado nuestras peticiones. Habían colocado plantas, sillones y una cafetera nueva. En el correo se decía que el espacio favorecería el bienestar del equipo. Sin embargo, el teléfono seguía sonando en mi mesa y mis compañeros dejaban allí los asuntos urgentes. Yo entraba en la sala, veía los mensajes pendientes y volvía enseguida a trabajar.</p><p>En la reunión del equipo expliqué que no necesitábamos otro lugar al que llevarnos las prisas. Me preocupaba que se confundiera descansar con cambiar de silla. Mi responsable respondió que nadie nos impedía usar la sala. Le pregunté quién atendería las llamadas mientras estuviéramos fuera. No pretendía eludir mi trabajo; quería que la pausa no se convirtiera en una deuda para después.</p><p>Una compañera propuso turnos de cobertura. Antes de la reunión había preguntado a otros departamentos cómo lo hacían. No todos podían interrumpir su actividad a la misma hora, de modo que se acordó una prueba por equipos. Al principio me costó dejar el teléfono; me parecía que estaba abandonando a los demás. Cuando supe quién cubría mi puesto, empecé a salir sin revisar la pantalla.</p><p>La sala sigue siendo la misma. Lo que ha cambiado es que ahora podemos entrar sin pedir disculpas. Todavía hay días en los que el sistema falla y hay que reorganizarlo. Aun así, ya no medimos el éxito por cuántos sillones se ocupan, sino por si las personas logran volver a su tarea sin haber acumulado otra urgencia.</p>",
-        "2. Texto B: condiciones y decisiones": "<h3>Texto B. Respuesta a una solicitud de cambio</h3><p><strong>Asunto: solicitud de adaptación del grupo de actividad</strong></p><p>Estimada señora Rivas:</p><p>Hemos recibido su petición de cambio al grupo de la tarde. Entendemos que el nuevo horario de trabajo le impide asistir al grupo de la mañana. En este momento, el grupo solicitado ha alcanzado el aforo. Por ello, no podemos confirmar el traslado, aunque hemos incorporado su solicitud a la lista de espera. El orden se establece por fecha de petición y no por antigüedad como socia.</p><p>Mientras tanto, puede mantener su plaza actual sin coste adicional o solicitar que se suspenda temporalmente su inscripción. En este segundo caso, no se le cobrará la cuota durante la suspensión, pero tampoco se conservará automáticamente la plaza del grupo de la mañana. La bonificación que tiene reconocida se aplicará de nuevo cuando se reactive su inscripción, siempre que sigan cumpliéndose los requisitos.</p><p>Usted también preguntaba por una adaptación del acceso a la sala. La entrada lateral evita las escaleras y puede abrirse desde recepción. Le agradeceríamos que nos avisara antes de su primera asistencia por esa entrada, para que el equipo pueda organizar la apertura. Esta posibilidad no depende del cambio de grupo.</p><p>Si lo desea, podemos llamarla para aclarar las opciones antes de que tome una decisión. ¿Podría indicarnos una franja en la que podamos localizarla? No es necesario que nos envíe información sobre su salud para responder a esta gestión.</p><p>Atentamente,<br>Equipo de atención a socios</p>",
-        "3. Texto C: inclusión y límites de una evaluación": "<h3>Texto C. Caminar juntos no significa caminar igual</h3><p>El grupo de paseos del barrio empezó con una idea sencilla: salir acompañado ayudaría a mantener la actividad. Pronto surgió una dificultad que no aparecía en el cartel. Algunas personas querían recorrer más distancia; otras necesitaban detenerse a menudo. Cuando el grupo se dividía sin avisar, quienes quedaban atrás tenían la sensación de estar retrasando a los demás.</p><p>En una conversación posterior, Irene defendió que se fijara un ritmo único. Temía que separar recorridos acabara creando un grupo «de los buenos» y otro «de los lentos». Samuel compartía esa preocupación, pero recordaba que obligar a todos a seguir el mismo paso también excluía: unos abandonaban porque se aburrían y otros porque no podían sostener el esfuerzo.</p><p>El acuerdo no fue publicar una clasificación. Se propusieron dos recorridos con el mismo punto de encuentro y un cierre compartido. Cada persona podría elegir recorrido en cada salida, sin tener que justificar su elección. Además, habría una persona de referencia al principio y al final de cada grupo. No se anunciaron beneficios médicos ni se prometieron resultados: el objetivo era hacer posible una actividad compartida y observar qué dificultades seguían apareciendo.</p><p>Tras las primeras salidas, hubo participantes que cambiaron de recorrido y otros que prefirieron no hacerlo. El equipo recogió tanto las valoraciones de quienes volvieron como las razones de quienes dejaron de asistir. Para Irene, esa última decisión fue fundamental: si solo preguntaban a los que se habían quedado, podían concluir demasiado pronto que el problema estaba resuelto. La propuesta continúa abierta a cambios.</p>"
+        "1. Texto A: perspectiva y cambio": "<h3>Texto A. La pausa que no figuraba en el calendario <button type=\"button\" class=\"greek-hint grammar-hint\" data-greek=\"Η αφηγήτρια συγκρίνει την τυπική άδεια για διάλειμμα με τις πραγματικές συνθήκες που το κάνουν δυνατό.\" aria-label=\"Estrategia de lectura: explicación en griego\" aria-expanded=\"false\">ΕΛ</button></h3><p>Cuando la empresa anunció una sala de descanso, pensé que por fin había escuchado nuestras peticiones. Habían colocado plantas, sillones y una cafetera nueva. En el correo se decía que el espacio favorecería el bienestar del equipo. Sin embargo, el teléfono seguía sonando en mi mesa y mis compañeros dejaban allí los asuntos urgentes. Yo entraba en la sala, veía los mensajes pendientes y volvía enseguida a trabajar.</p><p>En la reunión del equipo expliqué que no necesitábamos otro lugar al que llevarnos las prisas. Me preocupaba que se confundiera descansar con cambiar de silla. Mi responsable respondió que nadie nos impedía usar la sala. Le pregunté quién atendería las llamadas mientras estuviéramos fuera. No pretendía eludir mi trabajo; quería que la pausa no se convirtiera en una deuda para después.</p><p>Una compañera propuso turnos de cobertura. Antes de la reunión había preguntado a otros departamentos cómo lo hacían. No todos podían interrumpir su actividad a la misma hora, de modo que se acordó una prueba por equipos. Al principio me costó dejar el teléfono; me parecía que estaba abandonando a los demás. Cuando supe quién cubría mi puesto, empecé a salir sin revisar la pantalla.</p><p>La sala sigue siendo la misma. Lo que ha cambiado es que ahora podemos entrar sin pedir disculpas. Todavía hay días en los que el sistema falla y hay que reorganizarlo. Aun así, ya no medimos el éxito por cuántos sillones se ocupan, sino por si las personas logran volver a su tarea sin haber acumulado otra urgencia.</p>",
+        "2. Texto B: condiciones y decisiones": "<h3>Texto B. Respuesta a una solicitud de cambio <button type=\"button\" class=\"greek-hint grammar-hint\" data-greek=\"Διακρίνουμε επιλογή, προϋπόθεση και εκκρεμή απόφαση. Η αναστολή δεν εγγυάται διατήρηση θέσης.\" aria-label=\"Estrategia de lectura: explicación en griego\" aria-expanded=\"false\">ΕΛ</button></h3><p><strong>Asunto: solicitud de adaptación del grupo de actividad</strong></p><p>Estimada señora Rivas:</p><p>Hemos recibido su petición de cambio al grupo de la tarde. Entendemos que el nuevo horario de trabajo le impide asistir al grupo de la mañana. En este momento, el grupo solicitado ha alcanzado el aforo. Por ello, no podemos confirmar el traslado, aunque hemos incorporado su solicitud a la lista de espera. El orden se establece por fecha de petición y no por antigüedad como socia.</p><p>Mientras tanto, puede mantener su plaza actual sin coste adicional o solicitar que se suspenda temporalmente su inscripción. En este segundo caso, no se le cobrará la cuota durante la suspensión, pero tampoco se conservará automáticamente la plaza del grupo de la mañana. La bonificación que tiene reconocida se aplicará de nuevo cuando se reactive su inscripción, siempre que sigan cumpliéndose los requisitos.</p><p>Usted también preguntaba por una adaptación del acceso a la sala. La entrada lateral evita las escaleras y puede abrirse desde recepción. Le agradeceríamos que nos avisara antes de su primera asistencia por esa entrada, para que el equipo pueda organizar la apertura. Esta posibilidad no depende del cambio de grupo.</p><p>Si lo desea, podemos llamarla para aclarar las opciones antes de que tome una decisión. ¿Podría indicarnos una franja en la que podamos localizarla? No es necesario que nos envíe información sobre su salud para responder a esta gestión.</p><p>Atentamente,<br>Equipo de atención a socios</p>",
+        "3. Texto C: inclusión y límites de una evaluación": "<h3>Texto C. Caminar juntos no significa caminar igual <button type=\"button\" class=\"greek-hint grammar-hint\" data-greek=\"Ρωτάμε ποια άτομα αντιπροσωπεύονται στην αξιολόγηση. Όσοι έφυγαν μπορεί να δείχνουν δυσκολίες που δεν φαίνονται στις απαντήσεις όσων έμειναν.\" aria-label=\"Estrategia de lectura: explicación en griego\" aria-expanded=\"false\">ΕΛ</button></h3><p>El grupo de paseos del barrio empezó con una idea sencilla: salir acompañado ayudaría a mantener la actividad. Pronto surgió una dificultad que no aparecía en el cartel. Algunas personas querían recorrer más distancia; otras necesitaban detenerse a menudo. Cuando el grupo se dividía sin avisar, quienes quedaban atrás tenían la sensación de estar retrasando a los demás.</p><p>En una conversación posterior, Irene defendió que se fijara un ritmo único. Temía que separar recorridos acabara creando un grupo «de los buenos» y otro «de los lentos». Samuel compartía esa preocupación, pero recordaba que obligar a todos a seguir el mismo paso también excluía: unos abandonaban porque se aburrían y otros porque no podían sostener el esfuerzo.</p><p>El acuerdo no fue publicar una clasificación. Se propusieron dos recorridos con el mismo punto de encuentro y un cierre compartido. Cada persona podría elegir recorrido en cada salida, sin tener que justificar su elección. Además, habría una persona de referencia al principio y al final de cada grupo. No se anunciaron beneficios médicos ni se prometieron resultados: el objetivo era hacer posible una actividad compartida y observar qué dificultades seguían apareciendo.</p><p>Tras las primeras salidas, hubo participantes que cambiaron de recorrido y otros que prefirieron no hacerlo. El equipo recogió tanto las valoraciones de quienes volvieron como las razones de quienes dejaron de asistir. Para Irene, esa última decisión fue fundamental: si solo preguntaban a los que se habían quedado, podían concluir demasiado pronto que el problema estaba resuelto. La propuesta continúa abierta a cambios.</p>"
       },
       "activityOrder": [
         {
@@ -4892,20 +4892,20 @@ window.ISP10_UNITS[4] = {
           "type": "choice",
           "q": "Estás en una consulta y quieres que la persona que te atiende repita una indicación. Mantienes usted.",
           "options": [
-            "¿Podría repetir la última indicación, por favor?",
+            "¿Podrías repetirme su indicación?",
             "¿Te importa si repito la última indicación?",
-            "¿Podrías repetirme su indicación?"
+            "¿Podría repetir la última indicación, por favor?"
           ],
-          "answer": 0,
+          "answer": 2,
           "ex": "La acción se solicita al interlocutor y se mantiene usted. Repasa 4.5."
         },
         {
           "type": "choice",
           "q": "En un taller quieres salir tú antes. ¿Qué frase pide permiso con claridad?",
           "options": [
-            "¿Podrías salir antes hoy?",
+            "¿Le importaría salir antes hoy?",
             "¿Le importa si salgo antes hoy?",
-            "¿Le importaría salir antes hoy?"
+            "¿Podrías salir antes hoy?"
           ],
           "answer": 1,
           "ex": "La acción salgo corresponde a quien pide autorización. Las otras piden una acción ajena. Repasa 4.5."
@@ -4925,22 +4925,22 @@ window.ISP10_UNITS[4] = {
           "type": "choice",
           "q": "Te piden revisar un documento hoy, pero solo puedes mañana. ¿Qué respuesta negocia sin dar el acuerdo por cerrado?",
           "options": [
+            "Ya sabes que siempre te lo resuelvo.",
             "Hoy no llego; podría revisarlo mañana. ¿Te sirve?",
-            "De acuerdo, hoy está hecho.",
-            "Ya sabes que siempre te lo resuelvo."
+            "De acuerdo, hoy está hecho."
           ],
-          "answer": 0,
+          "answer": 1,
           "ex": "Ofrece una alternativa y espera confirmación. Repasa 4.5."
         },
         {
           "type": "choice",
           "q": "«Yo en tu lugar pediría que revisaran la solicitud». La intención global es…",
           "options": [
-            "informar de una revisión ya terminada.",
             "aconsejar una gestión, sin confirmar su resultado.",
-            "solicitar permiso para dejar de revisar."
+            "solicitar permiso para dejar de revisar.",
+            "informar de una revisión ya terminada."
           ],
-          "answer": 1,
+          "answer": 0,
           "ex": "El condicional presenta un consejo; pedir una revisión no asegura que se realice. Repasa 4.1 y 4.5."
         },
         {
@@ -4948,10 +4948,10 @@ window.ISP10_UNITS[4] = {
           "q": "«Le agradecería que me avisara si queda una plaza». En una gestión actual, avisara expresa…",
           "options": [
             "una acción ya terminada ayer.",
-            "un reproche por una llamada recibida.",
-            "una petición atenuada sobre una acción pendiente."
+            "una petición atenuada sobre una acción pendiente.",
+            "un reproche por una llamada recibida."
           ],
-          "answer": 2,
+          "answer": 1,
           "ex": "El imperfecto puede atenuar una petición actual; no indica pasado por sí solo. Repasa 4.2 y 4.5."
         },
         {
@@ -4959,8 +4959,8 @@ window.ISP10_UNITS[4] = {
           "q": "«Ha notado una mejoría, pero aún no se ha recuperado del todo». ¿Qué interpretación es fiel?",
           "options": [
             "Hay un cambio favorable, sin recuperación completa confirmada.",
-            "La dolencia se ha curado definitivamente.",
-            "Ha sufrido necesariamente una recaída."
+            "Ha sufrido necesariamente una recaída.",
+            "La dolencia se ha curado definitivamente."
           ],
           "answer": 0,
           "ex": "Mejoría y recuperación completa no son equivalentes. Repasa 4.6."
@@ -4969,11 +4969,11 @@ window.ISP10_UNITS[4] = {
           "type": "choice",
           "q": "Para preguntar por la cantidad indicada en una toma, eliges…",
           "options": [
-            "aforo.",
             "dosis.",
+            "aforo.",
             "derivación."
           ],
-          "answer": 1,
+          "answer": 0,
           "ex": "Dosis es cantidad; la posología comprende la pauta de administración. Repasa 4.6."
         },
         {
@@ -4991,11 +4991,11 @@ window.ISP10_UNITS[4] = {
           "type": "choice",
           "q": "«Necesita una medida ___ para prevenir lesiones». El adjetivo adecuado es…",
           "options": [
-            "preventiva.",
+            "prevista.",
             "prevenida.",
-            "prevista."
+            "preventiva."
           ],
-          "answer": 0,
+          "answer": 2,
           "ex": "Medida preventiva pertenece a la familia de prevención y expresa finalidad preventiva. Repasa 4.6."
         },
         {
@@ -5003,76 +5003,76 @@ window.ISP10_UNITS[4] = {
           "q": "«La jornada fue agotadora; ella terminó ___».",
           "options": [
             "agotadora.",
-            "agotada.",
-            "agotamiento."
+            "agotamiento.",
+            "agotada."
           ],
-          "answer": 1,
+          "answer": 2,
           "ex": "Agotada describe a la persona; agotadora, lo que produce cansancio. Repasa 4.6."
         },
         {
           "type": "choice",
           "q": "Un socio no podrá asistir y quiere liberar su reserva. La colocación es…",
           "options": [
+            "anular la cita.",
             "dar de alta la cita.",
-            "seguir la cita.",
-            "anular la cita."
+            "seguir la cita."
           ],
-          "answer": 2,
+          "answer": 0,
           "ex": "Anular cancela la reserva; cambiarla busca otra fecha. Repasa 4.6."
         },
         {
           "type": "choice",
           "q": "«La bonificación no modifica el aforo» significa que…",
           "options": [
-            "la reducción del coste no aumenta la capacidad máxima.",
+            "la capacidad determina una pauta de medicación.",
             "la reducción garantiza una plaza.",
-            "la capacidad determina una pauta de medicación."
+            "la reducción del coste no aumenta la capacidad máxima."
           ],
-          "answer": 0,
+          "answer": 2,
           "ex": "Se distinguen una condición económica y otra de capacidad. Repasa 4.6."
         },
         {
           "type": "choice",
           "q": "En una marcha, «dosificar el esfuerzo» significa…",
           "options": [
-            "hacer el máximo esfuerzo al principio.",
             "repartir la intensidad para poder mantener la actividad.",
+            "hacer el máximo esfuerzo al principio.",
             "prescindir de todo equipamiento."
           ],
-          "answer": 1,
+          "answer": 0,
           "ex": "Dosificar no es agotar de golpe ni eliminar material. Repasa 4.6."
         },
         {
           "type": "choice",
           "q": "Mensaje: Μπορώ να φύγω νωρίτερα; Quien habla pide permiso para su propia acción.",
           "options": [
-            "¿Puedes salir antes?",
             "¿Podría salir usted antes?",
-            "¿Puedo salir antes?"
+            "¿Puedo salir antes?",
+            "¿Puedes salir antes?"
           ],
-          "answer": 2,
+          "answer": 1,
           "ex": "La primera persona conserva quién realizará la acción. Repasa 4.5."
         },
         {
           "type": "choice",
           "q": "Mensaje: Δεν μπορώ σήμερα, αλλά μπορώ αύριο μέχρι τις πέντε.",
           "options": [
-            "Hoy no puedo, pero mañana puedo hasta las cinco.",
             "Puedo hoy y mañana a partir de las cinco.",
+            "Hoy no puedo, pero mañana puedo hasta las cinco.",
             "Mañana puedo quedarme toda la tarde."
           ],
-          "answer": 0,
+          "answer": 1,
           "ex": "Se conserva la alternativa y su límite, no solo la disponibilidad. Repasa 4.5 y 4.7."
         },
         {
           "type": "choice",
           "q": "Mensaje: Η έκπτωση δεν εγγυάται θέση.",
           "options": [
+            "No hay ningún descuento disponible.",
             "La cuota garantiza una reserva.",
-            "El descuento no garantiza una plaza.",
-            "No hay ningún descuento disponible."
+            "El descuento no garantiza una plaza."
           ],
-          "answer": 1,
+          "answer": 2,
           "ex": "La negación afecta a la garantía de plaza, no a la existencia del descuento. Repasa 4.6 y 4.7."
         },
         {
@@ -5080,10 +5080,10 @@ window.ISP10_UNITS[4] = {
           "q": "Mensaje: Πήρε εξιτήριο, αλλά συνεχίζει την ανάρρωση στο σπίτι.",
           "options": [
             "Terminó de recuperarse y volvió al trabajo.",
-            "Sigue ingresado sin mejoría.",
-            "Le dieron el alta hospitalaria, pero sigue recuperándose en casa."
+            "Le dieron el alta hospitalaria, pero sigue recuperándose en casa.",
+            "Sigue ingresado sin mejoría."
           ],
-          "answer": 2,
+          "answer": 1,
           "ex": "Alta no se sustituye por curación ni se omite la recuperación pendiente. Repasa 4.6."
         },
         {
@@ -5091,8 +5091,8 @@ window.ISP10_UNITS[4] = {
           "q": "Mensaje: Μήπως μπορείτε να μου εξηγήσετε τη διαδικασία; En recepción, de usted:",
           "options": [
             "¿Podría explicarme el procedimiento?",
-            "Quizás me explicas tu procedimiento.",
-            "¿Puedo explicarle el procedimiento?"
+            "¿Puedo explicarle el procedimiento?",
+            "Quizás me explicas tu procedimiento."
           ],
           "answer": 0,
           "ex": "Se conserva la petición de una explicación al interlocutor; μήπως no exige quizás. Repasa 4.5."
@@ -5101,9 +5101,9 @@ window.ISP10_UNITS[4] = {
           "type": "choice",
           "q": "Mensaje: Η αλλαγή θα εξεταστεί, αλλά δεν έχει επιβεβαιωθεί.",
           "options": [
-            "El cambio se ha aprobado.",
+            "El cambio está denegado definitivamente.",
             "Estudiarán el cambio, pero todavía no está confirmado.",
-            "El cambio está denegado definitivamente."
+            "El cambio se ha aprobado."
           ],
           "answer": 1,
           "ex": "Examinar una posibilidad no equivale a aprobarla o denegarla. Repasa 4.7."
@@ -5112,11 +5112,11 @@ window.ISP10_UNITS[4] = {
           "type": "choice",
           "q": "¿Por qué no basta con valorar solo las solicitudes recibidas por la aplicación?",
           "options": [
-            "Porque todas son inválidas.",
+            "Porque dejaría fuera parte de la demanda potencial.",
             "Porque la asociación ya ha cerrado las reservas.",
-            "Porque dejaría fuera parte de la demanda potencial."
+            "Porque todas son inválidas."
           ],
-          "answer": 2,
+          "answer": 0,
           "ex": "Las dificultades digitales impiden que algunas necesidades se reflejen en ese recuento."
         },
         {
@@ -5134,11 +5134,11 @@ window.ISP10_UNITS[4] = {
           "type": "choice",
           "q": "¿Qué acepta realmente Lucía?",
           "options": [
-            "Cualquier horario que le asignen.",
             "Una colaboración con un límite de disponibilidad.",
-            "Cubrir todas las sesiones ella sola."
+            "Cubrir todas las sesiones ella sola.",
+            "Cualquier horario que le asignen."
           ],
-          "answer": 1,
+          "answer": 0,
           "ex": "Solo confirma las sesiones que no coincidan con sus turnos."
         },
         {
@@ -5156,11 +5156,11 @@ window.ISP10_UNITS[4] = {
           "type": "choice",
           "q": "¿Cuál sería una conclusión excesiva?",
           "options": [
-            "La prueba resolverá todas las barreras de acceso.",
+            "La colaboración de Lucía no es ilimitada.",
             "Se han tenido en cuenta barreras digitales.",
-            "La colaboración de Lucía no es ilimitada."
+            "La prueba resolverá todas las barreras de acceso."
           ],
-          "answer": 0,
+          "answer": 2,
           "ex": "El texto reconoce límites y no garantiza una solución total."
         },
         {
@@ -5178,44 +5178,44 @@ window.ISP10_UNITS[4] = {
           "type": "choice",
           "q": "Un estudiante cree que «Me alegra que hayas venido» pone en duda la visita. ¿Qué debe revisar?",
           "options": [
+            "La regla de que toda visita exige imperfecto.",
             "La relación entre modo y función: se valora una visita presentada como ocurrida.",
-            "La obligación de usar siempre indicativo con emociones.",
-            "La regla de que toda visita exige imperfecto."
+            "La obligación de usar siempre indicativo con emociones."
           ],
-          "answer": 0,
+          "answer": 1,
           "ex": "El subjuntivo puede presentar una reacción ante un hecho, sin negarlo. Repasa 4.3."
         },
         {
           "type": "choice",
           "q": "Tras «Ayer me pidió que…», se sitúa la acción como pendiente desde aquel momento pasado. ¿Qué continuación encaja?",
           "options": [
+            "le habría enviado el formulario ayer.",
             "le envío el formulario al día siguiente.",
-            "le enviara o le enviase el formulario al día siguiente.",
-            "le habría enviado el formulario ayer."
+            "le enviara o le enviase el formulario al día siguiente."
           ],
-          "answer": 1,
+          "answer": 2,
           "ex": "El imperfecto sitúa la acción como simultánea o posterior al punto pasado según el contexto. Repasa 4.4."
         },
         {
           "type": "choice",
           "q": "«Si yo sería tú, pediría otra cita». ¿Qué revisión conserva el consejo?",
           "options": [
-            "Si yo seré tú, pediría otra cita.",
+            "Si yo fuera/fuese tú, pediría otra cita.",
             "Si yo soy tú, pediría otra cita.",
-            "Si yo fuera/fuese tú, pediría otra cita."
+            "Si yo seré tú, pediría otra cita."
           ],
-          "answer": 2,
+          "answer": 0,
           "ex": "En esta hipótesis con si se usa imperfecto de subjuntivo; la consecuencia lleva condicional. Repasa 4.1 y 4.2."
         },
         {
           "type": "choice",
           "q": "Alguien resume «No podemos confirmar el cambio» como «Han rechazado el cambio». ¿Qué ha hecho?",
           "options": [
-            "Ha convertido una falta de confirmación en una decisión negativa definitiva.",
             "Ha conservado exactamente la incertidumbre del mensaje.",
+            "Ha convertido una falta de confirmación en una decisión negativa definitiva.",
             "Ha trasladado correctamente una cita al pasado."
           ],
-          "answer": 0,
+          "answer": 1,
           "ex": "La ausencia de confirmación no equivale a rechazo. Repasa 4.7."
         }
       ],
@@ -5228,7 +5228,7 @@ window.ISP10_UNITS[4] = {
         "34": "6. Diagnosticar un error de interpretación"
       },
       "readingGroups": {
-        "5. Lectura: una decisión revisable": "<h3>Una inscripción que también se pueda pedir en persona</h3><p>La asociación recibió pocas solicitudes para un taller de movimiento. Al principio pensó que faltaba interés. Sin embargo, varias personas explicaron que no habían sabido completar la reserva digital. Otras no podían asistir al horario anunciado. La coordinadora propuso que se aceptaran solicitudes presenciales y se probara una sesión adicional, sin modificar el aforo.</p><p>Lucía se ofreció a colaborar, pero aclaró que solo podría cubrir las sesiones que no coincidieran con sus turnos de trabajo. La coordinadora aceptó ese límite y pidió a recepción que comprobara si la sala estaba libre. Al terminar la llamada, todavía esperaba la confirmación de la reserva.</p><p>Durante la prueba se recogerían la asistencia y las dificultades encontradas. Después se contactaría también con quienes no hubieran vuelto. La asociación no pretendía demostrar que todo funcionaba, sino decidir qué podía mantener con los recursos disponibles.</p>"
+        "5. Lectura: una decisión revisable": "<h3>Una inscripción que también se pueda pedir en persona <button type=\"button\" class=\"greek-hint grammar-hint\" data-greek=\"Για κάθε επιλογή αναζήτησε ένδειξη στο κείμενο. Η δοκιμή, η εθελοντική βοήθεια και η κράτηση έχουν διαφορετικούς περιορισμούς.\" aria-label=\"Estrategia de lectura: explicación en griego\" aria-expanded=\"false\">ΕΛ</button></h3><p>La asociación recibió pocas solicitudes para un taller de movimiento. Al principio pensó que faltaba interés. Sin embargo, varias personas explicaron que no habían sabido completar la reserva digital. Otras no podían asistir al horario anunciado. La coordinadora propuso que se aceptaran solicitudes presenciales y se probara una sesión adicional, sin modificar el aforo.</p><p>Lucía se ofreció a colaborar, pero aclaró que solo podría cubrir las sesiones que no coincidieran con sus turnos de trabajo. La coordinadora aceptó ese límite y pidió a recepción que comprobara si la sala estaba libre. Al terminar la llamada, todavía esperaba la confirmación de la reserva.</p><p>Durante la prueba se recogerían la asistencia y las dificultades encontradas. Después se contactaría también con quienes no hubieran vuelto. La asociación no pretendía demostrar que todo funcionaba, sino decidir qué podía mantener con los recursos disponibles.</p>"
       },
       "activityOrder": [
         {
@@ -5645,3 +5645,4 @@ window.ISP10_UNITS[4] = {
     }
   ]
 };
+

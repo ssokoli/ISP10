@@ -198,3 +198,6 @@ body,button,input,textarea,select{font-family:var(--sans)}
   .topbar #trail-current{max-width:38vw}
   .sidebar .unit-options{max-height:44vh}
 }
+/* Allow long Unit 4 headings to fit narrow mobile viewports. */
+#main[data-unit="4"] .page-title { overflow-wrap:anywhere; }
+
