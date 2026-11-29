@@ -10,7 +10,6 @@ window.ISP10_UNITS[4] = {
       "id": "consejos",
       "title": "Dar consejos y recomendaciones",
       "icon": "❝",
-      "minutes": 70,
       "type": "Comunicación",
       "index": "4.1"
     },
@@ -18,7 +17,6 @@ window.ISP10_UNITS[4] = {
       "id": "imperfecto",
       "title": "Pretérito imperfecto de subjuntivo",
       "icon": "◷",
-      "minutes": 90,
       "type": "Gramática",
       "index": "4.2"
     },
@@ -26,7 +24,6 @@ window.ISP10_UNITS[4] = {
       "id": "sustantivas",
       "title": "Oraciones subordinadas sustantivas",
       "icon": "✦",
-      "minutes": 85,
       "type": "Gramática",
       "index": "4.3"
     },
@@ -34,7 +31,6 @@ window.ISP10_UNITS[4] = {
       "id": "correlacion",
       "title": "Correlación de los tiempos verbales",
       "icon": "▤",
-      "minutes": 75,
       "type": "Gramática",
       "index": "4.4"
     },
@@ -42,7 +38,6 @@ window.ISP10_UNITS[4] = {
       "id": "peticiones",
       "title": "Formular peticiones",
       "icon": "❖",
-      "minutes": 25,
       "type": "Comunicación",
       "index": "4.5"
     },
@@ -50,7 +45,6 @@ window.ISP10_UNITS[4] = {
       "id": "vocabulario4",
       "title": "Vocabulario de salud, deporte y bienestar",
       "icon": "☷",
-      "minutes": 25,
       "type": "Léxico",
       "index": "4.6"
     },
@@ -58,7 +52,6 @@ window.ISP10_UNITS[4] = {
       "id": "destrezas4",
       "title": "Comprensión y producción escrita y oral",
       "icon": "▧",
-      "minutes": 45,
       "type": "Destrezas",
       "index": "4.7"
     },
@@ -66,7 +59,6 @@ window.ISP10_UNITS[4] = {
       "id": "repaso4",
       "title": "Repaso y autoevaluación",
       "icon": "✓",
-      "minutes": 30,
       "type": "Evaluación",
       "index": "4.8"
     }
@@ -4824,9 +4816,10 @@ window.ISP10_UNITS[4] = {
       ]
     },
     "repaso4": {
-      "blocks": "<section class=\"lesson-block\"><h2>Antes de empezar</h2><p>Realiza las actividades sin consultar las explicaciones. Corrige al terminar y revisa los errores antes de repetirlas. Las tareas de reformulación y mediación se revisan comparando las respuestas con los modelos; no forman parte de la puntuación automática.</p></section>",
-      "exerciseTitle": "Autoevaluación",
-      "exerciseNote": "Completa las actividades. En las preguntas cerradas, pulsa «Corregir respuestas»; en las abiertas, consulta el modelo después de responder.",
+      "introduction": "Comprueba lo que reconoces y puedes interpretar. Este bloque no incluye redacción, exposición oral ni grabación.",
+      "blocks": "<section class=\"lesson-block\"><h2>Autoevaluación integrada <button type=\"button\" class=\"greek-hint grammar-hint\" data-greek=\"Εδώ ελέγχεις την κατανόηση και την επιλογή κατάλληλων μορφών και μηνυμάτων. Δεν χρειάζεται παραγωγή γραπτού ή προφορικού λόγου. Μετά τη διόρθωση, χρησιμοποίησε την εξήγηση κάθε απάντησης για να δεις ποιο σημείο θα ξαναμελετήσεις.\" aria-label=\"Autoevaluación integrada: explicación en griego\" aria-expanded=\"false\">ΕΛ</button></h2><p>Resuelve sin consultar primero. Después, pulsa «Corregir respuestas» y revisa también las explicaciones de los aciertos. Las preguntas de selección comprueban interpretación y adecuación; las lagunas piden únicamente formas concretas.</p><div class=\"past-cards\"><div class=\"example past-card\"><h3>Forma y significado</h3><p>Consejos, imperfecto, subordinadas y relaciones temporales.</p></div><div class=\"example past-card\"><h3>Decisión comunicativa</h3><p>Acción o permiso, trato, negociación y mediación.</p></div><div class=\"example past-card\"><h3>Lectura y precisión</h3><p>Colocaciones, condiciones, inferencias y límites de una conclusión.</p></div></div><p>La nota describe estas respuestas cerradas; no valora por sí sola tu capacidad de escribir o conversar. Esas destrezas se desarrollan en <a href=\"#destrezas4\">4.7</a>.</p></section><section class=\"lesson-block\"><h2>Decide qué repasar después</h2><p>Si falla la intención del consejo, vuelve a <a href=\"#consejos\">4.1</a>. Si falla la forma, consulta <a href=\"#imperfecto\">4.2 y su conjugador</a>. Para el modo y la estructura, revisa <a href=\"#sustantivas\">4.3</a>; para el punto temporal, <a href=\"#correlacion\">4.4</a>. Si confundes quién actúa o cómo responder, vuelve a <a href=\"#peticiones\">4.5</a>. Para colocaciones y matices, usa <a href=\"#vocabulario4\">4.6</a>. Para inferir y conservar condiciones, relee los textos de <a href=\"#destrezas4\">4.7</a>.</p><p>Antes de repetir, comprueba si puedes explicar para ti por qué una alternativa resulta adecuada en ese contexto. No hace falta escribir ni entregar una respuesta.</p></section>",
+      "exerciseTitle": "Comprueba y revisa",
+      "exerciseNote": "Selecciona la mejor respuesta o completa únicamente la forma indicada. Se aceptan las variantes -ra y -se cuando corresponden. No hay tareas de producción en este bloque.",
       "questions": [
         {
           "type": "gap",
@@ -4897,312 +4890,372 @@ window.ISP10_UNITS[4] = {
         },
         {
           "type": "choice",
-          "q": "Una amiga te cuenta que no consigue desconectar del trabajo. Quieres sugerir un pequeño cambio sin imponerlo.",
+          "q": "Estás en una consulta y quieres que la persona que te atiende repita una indicación. Mantienes usted.",
           "options": [
-            "Tienes que dejar de trabajar tanto, sin excusas.",
-            "¿Y si reservaras una tarde para ti?",
-            "No entiendo que sigas trabajando."
+            "¿Podría repetir la última indicación, por favor?",
+            "¿Te importa si repito la última indicación?",
+            "¿Podrías repetirme su indicación?"
           ],
-          "answer": 1,
-          "ex": "La interrogación atenúa el consejo y propone un cambio asumible."
+          "answer": 0,
+          "ex": "La acción se solicita al interlocutor y se mantiene usted. Repasa 4.5."
         },
         {
           "type": "choice",
-          "q": "En una consulta, necesitas pedir a una profesional que repita una información. La tratas de usted.",
+          "q": "En un taller quieres salir tú antes. ¿Qué frase pide permiso con claridad?",
           "options": [
-            "¿Te importaría repetirlo?",
-            "Me gustaría que me lo explicaras otra vez.",
-            "¿Podría repetirlo, por favor?"
+            "¿Podrías salir antes hoy?",
+            "¿Le importa si salgo antes hoy?",
+            "¿Le importaría salir antes hoy?"
+          ],
+          "answer": 1,
+          "ex": "La acción salgo corresponde a quien pide autorización. Las otras piden una acción ajena. Repasa 4.5."
+        },
+        {
+          "type": "choice",
+          "q": "—¿Te importaría dejarme pasar? —No, en absoluto; pasa. ¿Qué expresa la respuesta?",
+          "options": [
+            "Que pasar está prohibido.",
+            "Que aún debe consultar el permiso.",
+            "Que no le molesta y permite el paso."
           ],
           "answer": 2,
-          "ex": "Podría mantiene el tratamiento de usted."
+          "ex": "No niega el permiso: niega la molestia y lo aclara con pasa. Repasa 4.5."
         },
         {
           "type": "choice",
-          "q": "El casco es obligatorio en una actividad. Debes comunicar claramente la norma.",
+          "q": "Te piden revisar un documento hoy, pero solo puedes mañana. ¿Qué respuesta negocia sin dar el acuerdo por cerrado?",
           "options": [
-            "Tenéis que llevar casco para participar.",
-            "Quizá os conviniera llevar casco.",
-            "Yo que vosotros llevaría casco."
+            "Hoy no llego; podría revisarlo mañana. ¿Te sirve?",
+            "De acuerdo, hoy está hecho.",
+            "Ya sabes que siempre te lo resuelvo."
           ],
           "answer": 0,
-          "ex": "La obligación debe distinguirse de una recomendación opcional."
+          "ex": "Ofrece una alternativa y espera confirmación. Repasa 4.5."
         },
         {
           "type": "choice",
-          "q": "El responsable dice: «Insisto en que el grupo llegue a las ocho». ¿Cuál es su intención?",
+          "q": "«Yo en tu lugar pediría que revisaran la solicitud». La intención global es…",
           "options": [
-            "Informar de una costumbre del grupo.",
-            "Solicitar que el grupo llegue a esa hora.",
-            "Confirmar que el grupo llegó puntualmente."
+            "informar de una revisión ya terminada.",
+            "aconsejar una gestión, sin confirmar su resultado.",
+            "solicitar permiso para dejar de revisar."
           ],
           "answer": 1,
-          "ex": "Insistir en que + subjuntivo expresa aquí influencia."
+          "ex": "El condicional presenta un consejo; pedir una revisión no asegura que se realice. Repasa 4.1 y 4.5."
         },
         {
           "type": "choice",
-          "q": "«Me alegra que hayas conseguido plaza». ¿Qué comunica el hablante?",
+          "q": "«Le agradecería que me avisara si queda una plaza». En una gestión actual, avisara expresa…",
           "options": [
-            "Una duda sobre la inscripción.",
-            "Una instrucción para inscribirse.",
-            "Una reacción positiva ante la inscripción."
+            "una acción ya terminada ayer.",
+            "un reproche por una llamada recibida.",
+            "una petición atenuada sobre una acción pendiente."
           ],
           "answer": 2,
-          "ex": "El subjuntivo expresa una reacción, no niega el hecho."
+          "ex": "El imperfecto puede atenuar una petición actual; no indica pasado por sí solo. Repasa 4.2 y 4.5."
         },
         {
           "type": "choice",
-          "q": "En una biblioteca, quieres pedir permiso para abrir la ventana.",
+          "q": "«Ha notado una mejoría, pero aún no se ha recuperado del todo». ¿Qué interpretación es fiel?",
           "options": [
-            "¿Te importaría que abriera la ventana?",
-            "Te recomiendo que abras la ventana.",
-            "Me preocupa que abras la ventana."
+            "Hay un cambio favorable, sin recuperación completa confirmada.",
+            "La dolencia se ha curado definitivamente.",
+            "Ha sufrido necesariamente una recaída."
           ],
           "answer": 0,
-          "ex": "La pregunta solicita permiso para una acción del hablante."
+          "ex": "Mejoría y recuperación completa no son equivalentes. Repasa 4.6."
         },
         {
           "type": "choice",
-          "q": "Después de la consulta, el médico le entregó el documento necesario para adquirir el medicamento.",
+          "q": "Para preguntar por la cantidad indicada en una toma, eliges…",
           "options": [
-            "Una lista de espera",
-            "Una receta médica",
-            "Una prueba diagnóstica"
+            "aforo.",
+            "dosis.",
+            "derivación."
           ],
           "answer": 1,
-          "ex": "La receta prescribe un medicamento."
+          "ex": "Dosis es cantidad; la posología comprende la pauta de administración. Repasa 4.6."
         },
         {
           "type": "choice",
-          "q": "Antes de iniciar la actividad física, el grupo realiza ejercicios suaves de preparación.",
+          "q": "Le dieron el alta hospitalaria. ¿Qué dato NO queda confirmado solo por esa frase?",
           "options": [
-            "Una recaída",
-            "Un ingreso",
-            "Un calentamiento"
+            "Que ha terminado ese ingreso.",
+            "Que puede continuar recuperándose fuera del hospital.",
+            "Que está plenamente recuperado para cualquier actividad."
           ],
           "answer": 2,
-          "ex": "El calentamiento prepara para la actividad física."
+          "ex": "El alta hospitalaria no garantiza una recuperación total. Repasa 4.6."
         },
         {
           "type": "choice",
-          "q": "Lleva horas en la cama, pero no consigue quedarse dormida.",
+          "q": "«Necesita una medida ___ para prevenir lesiones». El adjetivo adecuado es…",
           "options": [
-            "Le cuesta conciliar el sueño.",
-            "Le cuesta estar en forma.",
-            "Le cuesta afrontar una recaída."
+            "preventiva.",
+            "prevenida.",
+            "prevista."
           ],
           "answer": 0,
-          "ex": "Conciliar el sueño significa quedarse dormido."
+          "ex": "Medida preventiva pertenece a la familia de prevención y expresa finalidad preventiva. Repasa 4.6."
         },
         {
           "type": "choice",
-          "q": "Ha vuelto a manifestarse un problema de salud después de una mejoría.",
+          "q": "«La jornada fue agotadora; ella terminó ___».",
           "options": [
-            "Un efecto secundario necesariamente",
-            "Una recaída",
-            "Un tratamiento"
+            "agotadora.",
+            "agotada.",
+            "agotamiento."
           ],
           "answer": 1,
-          "ex": "Recaída es la reaparición de un problema tras mejorar."
+          "ex": "Agotada describe a la persona; agotadora, lo que produce cansancio. Repasa 4.6."
         },
         {
           "type": "choice",
-          "q": "Le han asignado una consulta, pero todavía debe esperar a que haya una cita disponible.",
+          "q": "Un socio no podrá asistir y quiere liberar su reserva. La colocación es…",
           "options": [
-            "Está en una lista de espera.",
-            "Está en forma.",
-            "Está de ingreso hospitalario."
-          ],
-          "answer": 0,
-          "ex": "La lista de espera reúne personas pendientes de recibir un servicio."
-        },
-        {
-          "type": "choice",
-          "q": "Trabaja sentado y apenas realiza actividad física fuera del trabajo.",
-          "options": [
-            "Sigue un entrenamiento intensivo.",
-            "Tiene mucha resistencia física.",
-            "Lleva una vida sedentaria."
+            "dar de alta la cita.",
+            "seguir la cita.",
+            "anular la cita."
           ],
           "answer": 2,
-          "ex": "Sedentaria describe una vida con poca actividad física."
+          "ex": "Anular cancela la reserva; cambiarla busca otra fecha. Repasa 4.6."
         },
         {
           "type": "choice",
-          "q": "Ha tomado un medicamento por su cuenta, sin indicación profesional para ese uso.",
+          "q": "«La bonificación no modifica el aforo» significa que…",
           "options": [
-            "Ha solicitado atención primaria.",
-            "Se ha automedicado.",
-            "Ha realizado una prueba diagnóstica."
-          ],
-          "answer": 1,
-          "ex": "Automedicarse implica tomar medicamentos por iniciativa propia sin esa indicación."
-        },
-        {
-          "type": "choice",
-          "q": "Un tratamiento produce una reacción distinta de su efecto principal.",
-          "options": [
-            "Un efecto secundario",
-            "Un equipamiento",
-            "Un calentamiento"
+            "la reducción del coste no aumenta la capacidad máxima.",
+            "la reducción garantiza una plaza.",
+            "la capacidad determina una pauta de medicación."
           ],
           "answer": 0,
-          "ex": "Un efecto secundario es distinto del efecto principal."
+          "ex": "Se distinguen una condición económica y otra de capacidad. Repasa 4.6."
         },
         {
           "type": "choice",
-          "q": "¿Qué motivó la iniciativa de la asociación?",
+          "q": "En una marcha, «dosificar el esfuerzo» significa…",
           "options": [
-            "La falta de interés por el bienestar.",
-            "Las dificultades para acceder a las actividades existentes.",
-            "La intención de sustituir el centro deportivo."
+            "hacer el máximo esfuerzo al principio.",
+            "repartir la intensidad para poder mantener la actividad.",
+            "prescindir de todo equipamiento."
           ],
           "answer": 1,
-          "ex": "La propuesta responde a horarios incompatibles y barreras económicas."
+          "ex": "Dosificar no es agotar de golpe ni eliminar material. Repasa 4.6."
         },
         {
           "type": "choice",
-          "q": "¿Qué había sucedido antes de la reunión?",
+          "q": "Mensaje: Μπορώ να φύγω νωρίτερα; Quien habla pide permiso para su propia acción.",
           "options": [
-            "Se había distribuido una encuesta.",
-            "Se había aprobado el programa definitivo.",
-            "Se habían contratado monitores."
-          ],
-          "answer": 0,
-          "ex": "La encuesta se distribuyó la semana anterior."
-        },
-        {
-          "type": "choice",
-          "q": "¿Por qué se propone una prueba de seis semanas?",
-          "options": [
-            "Para garantizar que todos participarán.",
-            "Para evitar evaluar el coste.",
-            "Para valorar asistencia y viabilidad antes de decidir."
+            "¿Puedes salir antes?",
+            "¿Podría salir usted antes?",
+            "¿Puedo salir antes?"
           ],
           "answer": 2,
-          "ex": "La prueba permite reunir información antes de asumir compromisos."
+          "ex": "La primera persona conserva quién realizará la acción. Repasa 4.5."
         },
         {
           "type": "choice",
-          "q": "¿Qué preocupación expresa la coordinadora?",
+          "q": "Mensaje: Δεν μπορώ σήμερα, αλλά μπορώ αύριο μέχρι τις πέντε.",
           "options": [
-            "Que no se haya informado de la encuesta.",
-            "Que el programa deje fuera a quienes más lo necesitan.",
-            "Que los vecinos prefieran actividades gratuitas."
-          ],
-          "answer": 1,
-          "ex": "Quiere que el programa sea accesible a quienes tienen más dificultades."
-        },
-        {
-          "type": "choice",
-          "q": "¿Qué implica «pidió que se reservaran algunas plazas»?",
-          "options": [
-            "Las plazas ya estaban reservadas.",
-            "Se solicitó una medida cuya realización no queda confirmada.",
-            "Se prohibió la participación de otros vecinos."
-          ],
-          "answer": 1,
-          "ex": "Una petición no confirma su cumplimiento."
-        },
-        {
-          "type": "choice",
-          "q": "¿Qué conclusión recoge mejor la posición del texto?",
-          "options": [
-            "Promover el bienestar exige considerar tanto la accesibilidad como los recursos disponibles.",
-            "La actividad física debe ser obligatoria para todos.",
-            "La única dificultad es la falta de instalaciones."
+            "Hoy no puedo, pero mañana puedo hasta las cinco.",
+            "Puedo hoy y mañana a partir de las cinco.",
+            "Mañana puedo quedarme toda la tarde."
           ],
           "answer": 0,
-          "ex": "El proyecto busca equilibrar acceso, demanda y recursos."
+          "ex": "Se conserva la alternativa y su límite, no solo la disponibilidad. Repasa 4.5 y 4.7."
+        },
+        {
+          "type": "choice",
+          "q": "Mensaje: Η έκπτωση δεν εγγυάται θέση.",
+          "options": [
+            "La cuota garantiza una reserva.",
+            "El descuento no garantiza una plaza.",
+            "No hay ningún descuento disponible."
+          ],
+          "answer": 1,
+          "ex": "La negación afecta a la garantía de plaza, no a la existencia del descuento. Repasa 4.6 y 4.7."
+        },
+        {
+          "type": "choice",
+          "q": "Mensaje: Πήρε εξιτήριο, αλλά συνεχίζει την ανάρρωση στο σπίτι.",
+          "options": [
+            "Terminó de recuperarse y volvió al trabajo.",
+            "Sigue ingresado sin mejoría.",
+            "Le dieron el alta hospitalaria, pero sigue recuperándose en casa."
+          ],
+          "answer": 2,
+          "ex": "Alta no se sustituye por curación ni se omite la recuperación pendiente. Repasa 4.6."
+        },
+        {
+          "type": "choice",
+          "q": "Mensaje: Μήπως μπορείτε να μου εξηγήσετε τη διαδικασία; En recepción, de usted:",
+          "options": [
+            "¿Podría explicarme el procedimiento?",
+            "Quizás me explicas tu procedimiento.",
+            "¿Puedo explicarle el procedimiento?"
+          ],
+          "answer": 0,
+          "ex": "Se conserva la petición de una explicación al interlocutor; μήπως no exige quizás. Repasa 4.5."
+        },
+        {
+          "type": "choice",
+          "q": "Mensaje: Η αλλαγή θα εξεταστεί, αλλά δεν έχει επιβεβαιωθεί.",
+          "options": [
+            "El cambio se ha aprobado.",
+            "Estudiarán el cambio, pero todavía no está confirmado.",
+            "El cambio está denegado definitivamente."
+          ],
+          "answer": 1,
+          "ex": "Examinar una posibilidad no equivale a aprobarla o denegarla. Repasa 4.7."
+        },
+        {
+          "type": "choice",
+          "q": "¿Por qué no basta con valorar solo las solicitudes recibidas por la aplicación?",
+          "options": [
+            "Porque todas son inválidas.",
+            "Porque la asociación ya ha cerrado las reservas.",
+            "Porque dejaría fuera parte de la demanda potencial."
+          ],
+          "answer": 2,
+          "ex": "Las dificultades digitales impiden que algunas necesidades se reflejen en ese recuento."
+        },
+        {
+          "type": "choice",
+          "q": "¿Qué revela la elección de una prueba limitada?",
+          "options": [
+            "Se busca obtener información antes de asumir un compromiso mayor.",
+            "Se garantiza que la solución será permanente.",
+            "Se ha descartado cualquier adaptación."
+          ],
+          "answer": 0,
+          "ex": "La prueba y el registro de dificultades permiten revisar la decisión."
+        },
+        {
+          "type": "choice",
+          "q": "¿Qué acepta realmente Lucía?",
+          "options": [
+            "Cualquier horario que le asignen.",
+            "Una colaboración con un límite de disponibilidad.",
+            "Cubrir todas las sesiones ella sola."
+          ],
+          "answer": 1,
+          "ex": "Solo confirma las sesiones que no coincidan con sus turnos."
+        },
+        {
+          "type": "choice",
+          "q": "¿Qué condición debe conservar una nota que resuma la llamada?",
+          "options": [
+            "La autorización para superar el aforo.",
+            "La gratuidad permanente de todas las actividades.",
+            "Que la reserva de la sala aún depende de confirmación."
+          ],
+          "answer": 2,
+          "ex": "La respuesta pendiente de recepción no puede transformarse en una reserva hecha."
+        },
+        {
+          "type": "choice",
+          "q": "¿Cuál sería una conclusión excesiva?",
+          "options": [
+            "La prueba resolverá todas las barreras de acceso.",
+            "Se han tenido en cuenta barreras digitales.",
+            "La colaboración de Lucía no es ilimitada."
+          ],
+          "answer": 0,
+          "ex": "El texto reconoce límites y no garantiza una solución total."
+        },
+        {
+          "type": "choice",
+          "q": "¿Qué función cumple preguntar a quienes no volvieron?",
+          "options": [
+            "Eliminar las valoraciones de quienes sí participan.",
+            "Comprobar si la propuesta sigue dejando dificultades sin detectar.",
+            "Sustituir el registro de asistencia por una opinión única."
+          ],
+          "answer": 1,
+          "ex": "Permite contrastar la asistencia con información sobre barreras que permanecen."
+        },
+        {
+          "type": "choice",
+          "q": "Un estudiante cree que «Me alegra que hayas venido» pone en duda la visita. ¿Qué debe revisar?",
+          "options": [
+            "La relación entre modo y función: se valora una visita presentada como ocurrida.",
+            "La obligación de usar siempre indicativo con emociones.",
+            "La regla de que toda visita exige imperfecto."
+          ],
+          "answer": 0,
+          "ex": "El subjuntivo puede presentar una reacción ante un hecho, sin negarlo. Repasa 4.3."
+        },
+        {
+          "type": "choice",
+          "q": "Tras «Ayer me pidió que…», se sitúa la acción como pendiente desde aquel momento pasado. ¿Qué continuación encaja?",
+          "options": [
+            "le envío el formulario al día siguiente.",
+            "le enviara o le enviase el formulario al día siguiente.",
+            "le habría enviado el formulario ayer."
+          ],
+          "answer": 1,
+          "ex": "El imperfecto sitúa la acción como simultánea o posterior al punto pasado según el contexto. Repasa 4.4."
+        },
+        {
+          "type": "choice",
+          "q": "«Si yo sería tú, pediría otra cita». ¿Qué revisión conserva el consejo?",
+          "options": [
+            "Si yo seré tú, pediría otra cita.",
+            "Si yo soy tú, pediría otra cita.",
+            "Si yo fuera/fuese tú, pediría otra cita."
+          ],
+          "answer": 2,
+          "ex": "En esta hipótesis con si se usa imperfecto de subjuntivo; la consecuencia lleva condicional. Repasa 4.1 y 4.2."
+        },
+        {
+          "type": "choice",
+          "q": "Alguien resume «No podemos confirmar el cambio» como «Han rechazado el cambio». ¿Qué ha hecho?",
+          "options": [
+            "Ha convertido una falta de confirmación en una decisión negativa definitiva.",
+            "Ha conservado exactamente la incertidumbre del mensaje.",
+            "Ha trasladado correctamente una cita al pasado."
+          ],
+          "answer": 0,
+          "ex": "La ausencia de confirmación no equivale a rechazo. Repasa 4.7."
         }
       ],
       "exerciseGroups": {
-        "0": "1. Gramática en contexto: Completa el diálogo con la forma adecuada del verbo",
-        "8": "2. Intención y registro: Selecciona la intervención más adecuada para cada situación",
-        "14": "3. Vocabulario en contexto: Elige la expresión que completa cada situación",
-        "22": "5. Comprensión lectora: Lee el texto y responde"
+        "0": "1. Gramática en contexto",
+        "8": "2. Intención, permiso y negociación",
+        "14": "3. Léxico y matices",
+        "22": "4. Mediación: elegir una versión fiel",
+        "28": "5. Lectura: una decisión revisable",
+        "34": "6. Diagnosticar un error de interpretación"
       },
-      "openGroups": [
-        {
-          "title": "4. Reformulación: Mantén el significado y sigue la indicación",
-          "items": [
-            {
-              "type": "open",
-              "q": "«Deberías pedir información antes de inscribirte». Reformula con Si yo fuera tú.",
-              "model": "Si yo fuera tú, pediría información antes de inscribirme."
-            },
-            {
-              "type": "open",
-              "q": "«Quiero que descanses». Cuenta lo que te dijo ayer, desde una perspectiva pasada.",
-              "model": "Me dijo que quería que descansara/descansase."
-            },
-            {
-              "type": "open",
-              "q": "«Me alegra que hayas encontrado una solución». Traslada la reacción y el punto de referencia al pasado, manteniendo la anterioridad.",
-              "model": "Me alegró que hubieras/hubieses encontrado una solución."
-            },
-            {
-              "type": "open",
-              "q": "«¿Puedes hablar un poco más bajo?». Reformula como petición atenuada y utiliza usted.",
-              "model": "¿Podría hablar un poco más bajo, por favor?"
-            },
-            {
-              "type": "open",
-              "q": "«Te permito que utilices mi material». Reformula con infinitivo.",
-              "model": "Te permito utilizar mi material."
-            }
-          ]
-        },
-        {
-          "title": "6. Mediación: Transmite el mensaje en español sin traducir palabra por palabra",
-          "items": [
-            {
-              "type": "open",
-              "q": "Un amigo necesita conocer las instrucciones del centro: Πρέπει να κάνεις κράτηση. Καλό θα ήταν να φτάσεις δέκα λεπτά νωρίτερα.",
-              "model": "Tienes que reservar. Sería conveniente que llegaras diez minutos antes."
-            },
-            {
-              "type": "open",
-              "q": "Transmite una petición del responsable: Μας ζήτησε να μην χρησιμοποιήσουμε την αίθουσα μέχρι την επόμενη μέρα.",
-              "model": "Nos pidió que no utilizáramos/utilizásemos la sala hasta el día siguiente."
-            },
-            {
-              "type": "open",
-              "q": "Comunica una reacción y una propuesta: Χαίρομαι που βρήκες λύση. Τι θα έλεγες να πηγαίναμε μαζί για περπάτημα αύριο;",
-              "model": "Me alegra que hayas encontrado una solución. ¿Y si fuéramos a caminar juntos mañana?"
-            }
-          ]
-        }
-      ],
+      "readingGroups": {
+        "5. Lectura: una decisión revisable": "<h3>Una inscripción que también se pueda pedir en persona</h3><p>La asociación recibió pocas solicitudes para un taller de movimiento. Al principio pensó que faltaba interés. Sin embargo, varias personas explicaron que no habían sabido completar la reserva digital. Otras no podían asistir al horario anunciado. La coordinadora propuso que se aceptaran solicitudes presenciales y se probara una sesión adicional, sin modificar el aforo.</p><p>Lucía se ofreció a colaborar, pero aclaró que solo podría cubrir las sesiones que no coincidieran con sus turnos de trabajo. La coordinadora aceptó ese límite y pidió a recepción que comprobara si la sala estaba libre. Al terminar la llamada, todavía esperaba la confirmación de la reserva.</p><p>Durante la prueba se recogerían la asistencia y las dificultades encontradas. Después se contactaría también con quienes no hubieran vuelto. La asociación no pretendía demostrar que todo funcionaba, sino decidir qué podía mantener con los recursos disponibles.</p>"
+      },
       "activityOrder": [
         {
-          "title": "1. Gramática en contexto: Completa el diálogo con la forma adecuada del verbo",
+          "title": "1. Gramática en contexto",
           "open": false
         },
         {
-          "title": "2. Intención y registro: Selecciona la intervención más adecuada para cada situación",
+          "title": "2. Intención, permiso y negociación",
           "open": false
         },
         {
-          "title": "3. Vocabulario en contexto: Elige la expresión que completa cada situación",
+          "title": "3. Léxico y matices",
           "open": false
         },
         {
-          "title": "4. Reformulación: Mantén el significado y sigue la indicación",
-          "open": true
-        },
-        {
-          "title": "5. Comprensión lectora: Lee el texto y responde",
+          "title": "4. Mediación: elegir una versión fiel",
           "open": false
         },
         {
-          "title": "6. Mediación: Transmite el mensaje en español sin traducir palabra por palabra",
-          "open": true
+          "title": "5. Lectura: una decisión revisable",
+          "open": false
+        },
+        {
+          "title": "6. Diagnosticar un error de interpretación",
+          "open": false
         }
-      ],
-      "readingGroups": {
-        "5. Comprensión lectora: Lee el texto y responde": "<h3>Un programa de bienestar accesible</h3><p>Una asociación vecinal quiere impulsar un programa de actividad física para personas que tienen dificultades para asistir al centro deportivo. Algunas trabajan en horarios irregulares; otras consideran que el precio de las actividades es demasiado elevado. La semana anterior a la reunión, la asociación había distribuido una encuesta entre los vecinos.</p><p>Durante la reunión, la coordinadora se alegró de que hubieran respondido tantas personas. Sin embargo, le preocupaba que el programa dejara fuera precisamente a quienes más lo necesitaban. Por eso propuso que se ofrecieran actividades gratuitas al aire libre y pidió que se reservaran algunas plazas para personas con dificultades económicas.</p><p>El responsable del centro consideró que la propuesta era interesante, pero explicó que los recursos eran limitados. Sugirió que se realizara una prueba de seis semanas para valorar la asistencia y los gastos. Si la experiencia funcionara bien, la asociación estudiaría la posibilidad de ampliar el programa. Por ahora, la decisión definitiva sigue pendiente.</p>"
-      }
+      ]
     }
   },
   "vocabulary": [
