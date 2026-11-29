@@ -3815,91 +3815,362 @@ window.ISP10_UNITS[4] = {
       }
     },
     "peticiones": {
-      "blocks": "<section class=\"lesson-block\"><h2>Registro y cortesía</h2><div style=\"overflow-x:auto\"><table><thead><tr><th>Trato de tú</th><th>Trato de usted</th></tr></thead><tbody><tr><td>¿Me ayudas, por favor?</td><td>¿Me ayuda, por favor?</td></tr><tr><td>¿Puedes abrir la puerta?</td><td>¿Puede abrir la puerta?</td></tr><tr><td>¿Podrías hablar más bajo?</td><td>¿Podría hablar más bajo?</td></tr><tr><td>¿Te importaría esperar?</td><td>¿Le importaría esperar?</td></tr><tr><td>Me gustaría que me avisaras.</td><td>Me gustaría que me avisara.</td></tr></tbody></table></div><p>El condicional y el imperfecto de subjuntivo pueden suavizar una petición. También influyen la entonación y la relación con el interlocutor.</p></section>",
-      "exerciseTitle": "Ejercicios",
-      "exerciseNote": "Responde y pulsa «Corregir respuestas».",
+      "introduction": "Pide una acción o autorización, adapta el trato y llega a acuerdos sin imponerlos.",
+      "blocks": "<section class=\"lesson-block\"><h2>¿Quién realiza la acción? <button type=\"button\" class=\"greek-hint grammar-hint\" data-greek=\"Για να ξεχωρίσουμε την παράκληση από το αίτημα άδειας, ρωτάμε ποιος θα κάνει την πράξη. ¿Puedes abrir? = εσύ ανοίγεις. ¿Puedo abrir? = εγώ ανοίγω, εσύ επιτρέπεις.\" aria-label=\"¿Quién realiza la acción?: explicación en griego\" aria-expanded=\"false\">ΕΛ</button></h2><div class=\"table-scroll\"><table class=\"content-table\"><thead><tr><th>Intención</th><th>Ejemplo</th><th>Qué se solicita</th></tr></thead><tbody><tr><td>Pedir una acción</td><td>¿Podrías bajar la música?</td><td>La otra persona baja la música.</td></tr><tr><td>Pedir permiso</td><td>¿Podría salir antes hoy?</td><td>Yo salgo; la otra persona lo autoriza.</td></tr><tr><td>Pedir permiso con que</td><td>¿Te importaría que usara tu esterilla?</td><td>Yo uso un objeto tuyo.</td></tr><tr><td>Dar una instrucción</td><td>Deje la tarjeta en recepción.</td><td>Se indica un procedimiento; el contexto puede legitimarlo.</td></tr></tbody></table></div><p>Una pregunta sobre capacidad puede funcionar como petición: «¿Puedes acercarme la silla?». En cambio, «¿Puedes nadar?» en una entrevista suele preguntar por una capacidad. La intención se interpreta en contexto.</p></section><section class=\"lesson-block\"><h2>Trato y distancia <button type=\"button\" class=\"greek-hint grammar-hint\" data-greek=\"Το usted συνδυάζεται με γ΄ ενικό: puede, podría, le. Το tú με β΄ ενικό: puedes, podrías, te. Οι κοινωνικές συμβάσεις διαφέρουν ανά περιοχή και περίσταση.\" aria-label=\"Trato y distancia: explicación en griego\" aria-expanded=\"false\">ΕΛ</button></h2><div class=\"table-scroll\"><table class=\"content-table\"><thead><tr><th>Relación</th><th>Tú</th><th>Usted</th></tr></thead><tbody><tr><td>Petición habitual</td><td>¿Puedes enviarme el horario?</td><td>¿Puede enviarme el horario?</td></tr><tr><td>Mayor atenuación</td><td>¿Podrías avisarme?</td><td>¿Podría avisarme?</td></tr><tr><td>Consideración por la molestia</td><td>¿Te importaría esperar aquí?</td><td>¿Le importaría esperar aquí?</td></tr><tr><td>Permiso para mi acción</td><td>¿Te importa si me siento aquí?</td><td>¿Le importa si me siento aquí?</td></tr></tbody></table></div><p>El trato depende de la relación, de las preferencias del interlocutor y de los usos del lugar. «Usted» no implica frialdad; «tú» no autoriza a imponer. Evita mezclar «te» con formas de usted en una misma intervención.</p></section><section class=\"lesson-block\"><h2>Atenuar sin perder claridad <button type=\"button\" class=\"greek-hint grammar-hint\" data-greek=\"Η ευγένεια δεν είναι μαθηματική κλίμακα. Μετράνε ο τόνος, η σχέση και το βάρος της χάρης. Η αιτιολόγηση και μια εναλλακτική λύση αφήνουν χώρο στον άλλο να απαντήσει.\" aria-label=\"Atenuar sin perder claridad: explicación en griego\" aria-expanded=\"false\">ΕΛ</button></h2><div class=\"past-cards\"><div class=\"example past-card\"><h3>Petición directa</h3><p>Déjame pasar, por favor.</p></div><div class=\"example past-card\"><h3>Pregunta habitual</h3><p>¿Puedes dejarme pasar?</p></div><div class=\"example past-card\"><h3>Mayor distancia</h3><p>¿Podrías dejarme pasar?</p></div><div class=\"example past-card\"><h3>Reconocer la molestia</h3><p>Perdona, ¿te importaría apartar la mochila? Necesito pasar.</p></div></div><p><strong>Recorrido orientativo, no escala absoluta.</strong> El tono, la urgencia y el esfuerzo solicitado cambian el efecto. «Por favor» no convierte por sí solo una orden brusca en una petición adecuada. No hace falta acumular fórmulas: «Perdone, ¿podría indicarme dónde se recoge la tarjeta?» resulta claro y suficiente.</p><p>Para una gestión: <strong>contexto breve → petición concreta → margen de respuesta → agradecimiento</strong>. «Mi turno termina después del cierre. ¿Sería posible recoger la tarjeta el sábado? Si no, puedo autorizar a otra persona. Gracias por su ayuda».</p></section><section class=\"lesson-block\"><h2>Aceptar, rechazar y negociar <button type=\"button\" class=\"greek-hint grammar-hint\" data-greek=\"Στο ¿Te importaría…? το No, en absoluto σημαίνει «δεν με πειράζει», άρα αποδοχή. Για να μη μείνει αμφιβολία, προσθέτουμε τι θα κάνουμε ή ποιο είναι το όριό μας.\" aria-label=\"Aceptar, rechazar y negociar: explicación en griego\" aria-expanded=\"false\">ΕΛ</button></h2><div class=\"table-scroll\"><table class=\"content-table\"><thead><tr><th>Respuesta</th><th>Recurso</th><th>Ejemplo</th></tr></thead><tbody><tr><td>Aceptar</td><td>Confirmar qué y cuándo</td><td>Claro, te envío el documento esta tarde.</td></tr><tr><td>Rechazar</td><td>Límite claro y motivo breve</td><td>Lo siento, hoy no puedo cubrir tu turno; tengo otra cita.</td></tr><tr><td>Negociar</td><td>Alternativa viable</td><td>Puedo ayudarte mañana, pero necesitaría terminar a las seis.</td></tr><tr><td>Aclarar</td><td>Precisar antes de comprometerse</td><td>¿Te refieres a cambiar solo la clase de hoy?</td></tr></tbody></table></div><div class=\"example\"><h3>Una respuesta que puede confundir</h3><p>—¿Te importaría cerrar la puerta?<br>—No, en absoluto. Ahora la cierro.</p><p>«No» niega la molestia y acepta la petición. «Sí, me importa: necesito que quede abierta» expresa una objeción. Una respuesta completa evita ambigüedades; «sí, claro» también puede aceptar la petición en el uso real.</p></div></section><section class=\"lesson-block\"><h2>Dos conversaciones, dos objetivos</h2><div class=\"rule-split\"><div class=\"compare-card\"><h3>Entre compañeros</h3><p>—Oye, ¿podrías cubrirme el jueves? Me han cambiado una cita.<br>—El jueves entero no puedo. ¿Te serviría que me quedara hasta las cinco?<br>—Sí; preguntaré a Laura por la última hora. Gracias.</p></div><div class=\"compare-card\"><h3>En recepción</h3><p>—Perdone, ¿podría dejar mi mochila aquí mientras hago la gestión?<br>—Aquí no podemos guardarla. Puede usar las taquillas del vestíbulo.<br>—De acuerdo. ¿Podría indicarme dónde están?<br>—Al fondo, a la derecha.</p></div></div><p>En el primer diálogo se limita el compromiso y se negocia. En el segundo se deniega el permiso y se ofrece una alternativa. Se retoman recursos ya estudiados en <a href=\"#imperfecto\">4.2</a> y <a href=\"#sustantivas\">4.3</a>; aquí importa elegirlos según la situación.</p></section><section class=\"lesson-block\"><h2>Mediar entre griego y español <button type=\"button\" class=\"greek-hint grammar-hint\" data-greek=\"Το μήπως δεν αποδίδεται πάντα με quizás. Σε μια παράκληση μπορεί να εκφραστεί με podría ή με μια σύντομη εισαγωγή. Διατηρούμε τη λειτουργία και όχι τη λέξη.\" aria-label=\"Mediar entre griego y español: explicación en griego\" aria-expanded=\"false\">ΕΛ</button></h2><p>No traduzcas cada palabra: conserva quién actúa, la relación y el margen para responder.</p><div class=\"table-scroll\"><table class=\"content-table\"><thead><tr><th>Mensaje griego</th><th>Versión situada</th></tr></thead><tbody><tr><td>Μήπως μπορείτε να μου εξηγήσετε τη διαδικασία;</td><td>Perdone, ¿podría explicarme el procedimiento?</td></tr><tr><td>Σε πειράζει να φύγω λίγο νωρίτερα;</td><td>¿Te importa si salgo un poco antes?</td></tr><tr><td>Δεν μπορώ σήμερα, αλλά μπορώ αύριο.</td><td>Hoy no puedo, pero mañana sí podría ayudarte.</td></tr></tbody></table></div></section>",
+      "exerciseTitle": "Peticiones en situaciones reales",
+      "exerciseNote": "Elige o completa según el contexto. Las respuestas abiertas se contrastan con modelos orientativos y no reciben nota automática.",
       "questions": [
         {
           "type": "choice",
-          "q": "En una recepción, ¿qué petición utiliza el tratamiento de usted?",
+          "q": "En la sala de espera hace frío. «¿Podría cerrar la ventana, por favor?», dice una usuaria a otra. ¿Qué espera?",
           "options": [
-            "¿Puedes ayudarme?",
-            "¿Podría ayudarme, por favor?",
-            "Ayúdame un momento."
+            "Cerrar ella misma la ventana.",
+            "Que la otra usuaria cierre la ventana.",
+            "Saber si la ventana tiene cierre."
           ],
           "answer": 1,
-          "ex": "Podría es compatible con el tratamiento de usted en esta petición."
+          "ex": "El sujeto omitido de podría es aquí usted, la destinataria; se le pide una acción."
+        },
+        {
+          "type": "choice",
+          "q": "«¿Puedo utilizar esta sala si no hay clase?», pregunta un socio a recepción.",
+          "options": [
+            "Solicita autorización para usarla.",
+            "Pide que recepción use la sala.",
+            "Se ofrece a organizar una clase."
+          ],
+          "answer": 0,
+          "ex": "El socio realizará la acción; recepción puede autorizarla."
+        },
+        {
+          "type": "choice",
+          "q": "Durante una prueba de acceso, el monitor pregunta: «¿Puedes nadar sin ayuda?».",
+          "options": [
+            "Pide que el candidato le ayude.",
+            "Pide permiso para nadar.",
+            "Comprueba una capacidad del candidato."
+          ],
+          "answer": 2,
+          "ex": "La entrevista sobre capacidades favorece la lectura literal de poder."
+        },
+        {
+          "type": "choice",
+          "q": "En el control de acceso: «Muestre su tarjeta antes de pasar».",
+          "options": [
+            "Es una petición de permiso del personal.",
+            "Es una instrucción del procedimiento.",
+            "Es una propuesta para cambiar el sistema."
+          ],
+          "answer": 1,
+          "ex": "El personal indica al usuario qué debe hacer."
+        },
+        {
+          "type": "choice",
+          "q": "«¿Te importa si dejo aquí la bolsa mientras me cambio?».",
+          "options": [
+            "Quien pregunta dejará su bolsa.",
+            "Quien escucha debe cambiarse.",
+            "Quien escucha debe llevarse la bolsa."
+          ],
+          "answer": 0,
+          "ex": "Importar si introduce aquí una petición de permiso."
+        },
+        {
+          "type": "choice",
+          "q": "Quieres que un amigo recoja tus documentos; no quieres pedir permiso para recoger los suyos. ¿Qué eliges?",
+          "options": [
+            "¿Te importa si recojo tus documentos?",
+            "¿Puedo recoger mis documentos?",
+            "¿Podrías recoger mis documentos?"
+          ],
+          "answer": 2,
+          "ex": "Se explicita la acción que realizará el amigo."
+        },
+        {
+          "type": "choice",
+          "q": "Primera consulta con una administrativa que te trata de usted. Necesitas cambiar una cita.",
+          "options": [
+            "¿Podrías mirarme otra fecha, señora?",
+            "Perdone, ¿podría comprobar si queda otra fecha?",
+            "¿Puedes cambiarme la cita? Le espero."
+          ],
+          "answer": 1,
+          "ex": "Mantiene usted sin mezclar pronombres o formas verbales."
+        },
+        {
+          "type": "choice",
+          "q": "Una compañera con la que te tuteas debe repetir una indicación. Quieres una petición natural y considerada.",
+          "options": [
+            "¿Podrías repetir el último paso? No he llegado a anotarlo.",
+            "Exijo que repita el último paso, por favor.",
+            "¿Le importaría que yo repitiera el último paso?"
+          ],
+          "answer": 0,
+          "ex": "Mantiene el tuteo y explica la dificultad sin exigir ni cambiar quién repite."
+        },
+        {
+          "type": "choice",
+          "q": "En una emergencia, una persona bloquea la salida. ¿Qué intervención prioriza claridad y urgencia?",
+          "options": [
+            "Si no fuera mucha molestia, quizá algún día…",
+            "Sería deseable reflexionar sobre el paso.",
+            "¡Deje libre la salida, por favor!"
+          ],
+          "answer": 2,
+          "ex": "La urgencia justifica una instrucción breve; no exige acumular atenuantes."
+        },
+        {
+          "type": "choice",
+          "q": "Pides a una compañera que cambie un turno. ¿Qué frase le deja margen real para negarse?",
+          "options": [
+            "Si no puedes, buscaré otra solución.",
+            "Sé que me dirás que sí.",
+            "No te cuesta nada; tienes que hacerlo."
+          ],
+          "answer": 0,
+          "ex": "Reconoce su disponibilidad sin dar la aceptación por hecha."
         },
         {
           "type": "gap",
-          "q": "¿Le importaría que ____ (cerrar, nosotros; imperfecto de subjuntivo) la ventana?",
+          "q": "Completa solo el pronombre, con trato de usted: «¿___ importaría esperar mientras consulto su solicitud?»",
           "answers": [
-            "cerráramos",
-            "cerrásemos"
+            "le"
           ],
-          "ex": "La petición atenuada admite las dos variantes."
-        },
-        {
-          "type": "choice",
-          "q": "¿Qué forma corresponde al trato de tú?",
-          "options": [
-            "¿Me puede indicar la salida?",
-            "¿Me puedes indicar la salida?",
-            "¿Me pueden indicar la salida?"
-          ],
-          "answer": 1,
-          "ex": "Puedes corresponde a tú."
+          "ex": "A usted le importa; con tú sería te."
         },
         {
           "type": "gap",
-          "q": "¿Te importaría que ____ (sentarse, yo; imperfecto de subjuntivo) aquí?",
+          "q": "Completa solo el verbo, con tú: «¿___ (poder, condicional) acercarme el formulario?»",
           "answers": [
-            "me sentara",
-            "me sentase"
+            "podrías"
           ],
-          "ex": "La forma pronominal conserva me."
-        },
-        {
-          "type": "gap",
-          "q": "Me gustaría que usted me ____ (explicar; imperfecto de subjuntivo) el procedimiento.",
-          "answers": [
-            "explicara",
-            "explicase"
-          ],
-          "ex": "Me gustaría que + imperfecto de subjuntivo."
+          "ex": "El condicional atenúa; la terminación -s mantiene el tuteo."
         },
         {
           "type": "choice",
-          "q": "¿Qué petición emplea el tratamiento de usted?",
+          "q": "—¿Te importaría bajar el volumen? —No, en absoluto; lo bajo ahora.",
           "options": [
-            "¿Te importaría esperar?",
-            "¿Le importaría esperar?",
-            "¿Podrías esperar?"
+            "Rechaza porque le molesta.",
+            "Acepta y confirma la acción.",
+            "Pide que lo baje quien pregunta."
           ],
           "answer": 1,
-          "ex": "Le corresponde aquí al trato de usted."
+          "ex": "No niega que vaya a hacerlo: niega la molestia."
         },
         {
           "type": "choice",
-          "q": "¿Qué petición emplea el condicional?",
+          "q": "—¿Puedes sustituirme toda la tarde? —Hasta las cinco sí; después tengo clase.",
           "options": [
-            "¿Me ayudas?",
-            "¿Me ayudarías?",
-            "Ayúdame."
+            "Acepta toda la tarde.",
+            "Se niega sin alternativa.",
+            "Acepta solo una parte y fija un límite."
           ],
-          "answer": 1,
-          "ex": "Ayudarías es condicional."
+          "answer": 2,
+          "ex": "La disponibilidad está limitada; falta acordar quién cubre el resto."
         },
         {
           "type": "choice",
-          "q": "¿Qué frase pide permiso para que el hablante abra la ventana?",
+          "q": "Te piden datos que no tienes. ¿Qué respuesta evita comprometerte sin información?",
           "options": [
-            "¿Le importaría abrir la ventana?",
-            "¿Le importaría que abriera yo la ventana?",
-            "Abra la ventana."
+            "¿Necesitas las cifras de este mes o las del año completo?",
+            "Claro, te las envío ya, aunque no sé cuáles son.",
+            "Ya lo resolverás tú."
+          ],
+          "answer": 0,
+          "ex": "Aclarar el alcance permite responder de forma responsable."
+        },
+        {
+          "type": "choice",
+          "q": "No puedes prestar tu tarjeta personal de acceso. Quieres mantener el límite y ayudar.",
+          "options": [
+            "Si insistes, te la prestaré.",
+            "No puedo prestarla; es personal. Podemos preguntar cómo solicitar un pase.",
+            "No podrás entrar nunca."
           ],
           "answer": 1,
-          "ex": "Yo identifica a quien realiza la acción."
+          "ex": "Rechaza la acción concreta y ofrece una vía alternativa sin inventar una prohibición absoluta."
+        },
+        {
+          "type": "choice",
+          "q": "—¿Podrías revisar mi solicitud hoy? —Hoy no llego; mañana a primera hora sí. ¿Te sirve? ¿Qué queda pendiente?",
+          "options": [
+            "Saber si la revisión se hará hoy.",
+            "Confirmar que la solicitud ya fue enviada.",
+            "Que quien pide acepte o no el nuevo plazo."
+          ],
+          "answer": 2,
+          "ex": "La alternativa no constituye todavía un acuerdo confirmado."
+        },
+        {
+          "type": "choice",
+          "q": "Quieres aceptar una petición sin que se interprete como un compromiso inmediato.",
+          "options": [
+            "De acuerdo; te lo entregaré el viernes.",
+            "Ya veremos, supongo.",
+            "No, claro."
+          ],
+          "answer": 0,
+          "ex": "Confirma la aceptación y precisa el plazo."
+        },
+        {
+          "type": "choice",
+          "q": "¿Por qué Isabel explica que ya ha anunciado la actividad?",
+          "options": [
+            "Para negar cualquier cambio.",
+            "Para hacer visible el coste de modificar el horario.",
+            "Para exigir una sala más grande."
+          ],
+          "answer": 1,
+          "ex": "El anuncio explica la dificultad, pero no cierra la negociación."
+        },
+        {
+          "type": "choice",
+          "q": "¿Qué alternativa acepta finalmente Marcos?",
+          "options": [
+            "Cambiar el día de su ensayo.",
+            "Compartir la sala con la charla.",
+            "Usar otra sala y reducir el material."
+          ],
+          "answer": 2,
+          "ex": "Acepta la sala pequeña y adapta el ensayo a sus condiciones."
+        },
+        {
+          "type": "choice",
+          "q": "¿Qué acción sigue sin confirmarse al final?",
+          "options": [
+            "Que recepción autorice el cambio de sala.",
+            "Que Isabel mantenga su charla.",
+            "Que Marcos esté dispuesto a usar menos material."
+          ],
+          "answer": 0,
+          "ex": "Consultar no equivale a obtener autorización."
+        },
+        {
+          "type": "choice",
+          "q": "«Si te viene bien» cumple aquí la función de…",
+          "options": [
+            "garantizar que el cambio no molesta.",
+            "condicionar la propuesta a la disponibilidad del otro.",
+            "retirar la petición inicial."
+          ],
+          "answer": 1,
+          "ex": "La fórmula abre un espacio de respuesta; no presupone aceptación."
+        }
+      ],
+      "exerciseGroups": {
+        "0": "1. Acción, permiso o información",
+        "6": "2. Adecuación al interlocutor",
+        "12": "3. Interpretar y negociar respuestas",
+        "18": "4. Leer entre líneas: una reserva compartida"
+      },
+      "openGroups": [
+        {
+          "title": "5. Reparar intervenciones poco adecuadas",
+          "items": [
+            {
+              "type": "open",
+              "q": "A una persona que tratas de usted: «¿Te importaría explicarme dónde se solicita?». Ajusta solo el trato.",
+              "model": "¿Le importaría explicarme dónde se solicita? Se mantiene el resto de la petición."
+            },
+            {
+              "type": "open",
+              "q": "En recepción dices «¿Puede usar la taquilla?», pero tú quieres usarla. Formula tu petición.",
+              "model": "¿Puedo usar la taquilla? / ¿Podría utilizar la taquilla? Lo decisivo es que la acción corresponda a quien pide permiso."
+            },
+            {
+              "type": "open",
+              "q": "«Cúbreme el turno; total, no tienes nada que hacer». Sustituye la suposición por una petición considerada con alternativa.",
+              "model": "¿Podrías cubrirme el turno del sábado? Si no te viene bien, buscaré otra solución. Son válidas otras fórmulas que no den por hecha su disponibilidad."
+            },
+            {
+              "type": "open",
+              "q": "Una amiga pide tu ayuda hoy. No puedes hasta mañana y necesitas acabar antes de las seis. Contesta.",
+              "model": "Hoy no puedo, pero mañana podría ayudarte hasta las seis. ¿Te serviría? El modelo incluye el límite y deja pendiente la aceptación."
+            }
+          ]
+        },
+        {
+          "title": "6. Mediación griego-español",
+          "items": [
+            {
+              "type": "open",
+              "q": "En la recepción de un centro, transmite tu propia petición: Μήπως μπορείτε να μου στείλετε τη βεβαίωση με email;",
+              "model": "Perdone, ¿podría enviarme el justificante por correo electrónico? También vale ¿Me lo podría enviar por email? Se pide una acción a recepción; μήπως no necesita traducirse con quizás."
+            },
+            {
+              "type": "open",
+              "q": "Pide permiso a una compañera para tu acción: Σε πειράζει να χρησιμοποιήσω το γραφείο σου για λίγο;",
+              "model": "¿Te importa si uso tu escritorio un rato? / ¿Te importaría que usara/usase tu escritorio un momento? Ambas versiones dejan claro quién lo usará."
+            },
+            {
+              "type": "open",
+              "q": "Explica a un compañero la respuesta recibida: Δεν μπορούν να αλλάξουν το ραντεβού, αλλά μας πρότειναν να μας καλέσουν αν ακυρωθεί κάποιο.",
+              "model": "No pueden cambiar la cita, pero nos han ofrecido llamarnos si se cancela alguna. No hay una nueva cita confirmada."
+            },
+            {
+              "type": "open",
+              "q": "Responde a un amigo: Δεν μπορώ να μείνω όλο το απόγευμα. Αν σε βοηθάει, μπορώ μέχρι τις πέντε.",
+              "model": "No puedo quedarme toda la tarde. Si te sirve, puedo estar hasta las cinco. También: podría ayudarte hasta las cinco. Conserva el límite temporal."
+            }
+          ]
+        },
+        {
+          "title": "7. Resolver situaciones con varios turnos",
+          "items": [
+            {
+              "type": "open",
+              "q": "Tu grupo necesita una sala accesible. A recepción, de usted: pide información; ante la falta de plazas, solicita una alternativa y confirma el siguiente paso.",
+              "model": "—¿Podría indicarme si queda alguna sala con acceso sin escaleras? —Hoy están ocupadas. —¿Sería posible reservar una para mañana? —Lo consultaré. —Gracias; quedo pendiente de su confirmación. Valora la claridad, el trato coherente y no presentar la reserva como confirmada."
+            },
+            {
+              "type": "open",
+              "q": "Con una amiga: pide que recoja un paquete; ella solo puede mañana. Negocia sin presionarla y cierra el acuerdo.",
+              "model": "—¿Podrías recoger mi paquete? —Hoy no puedo; mañana sí. —Me sirve. ¿Te mando el código esta tarde? —Sí. —Gracias, te lo envío. Son válidos otros diálogos que incluyan petición, alternativa y confirmación."
+            },
+            {
+              "type": "open",
+              "q": "Pides permiso para salir antes de un taller. El responsable exige dejar preparado el material. Formula el intercambio completo.",
+              "model": "—¿Podría salir antes hoy? —Sí, siempre que deje el material preparado. —De acuerdo; lo dejaré listo antes de irme. Gracias. Comprueba que la condición se reconoce expresamente."
+            },
+            {
+              "type": "open",
+              "q": "Un compañero interpreta tu «No, en absoluto» como rechazo. Aclara tu respuesta a «¿Te importaría compartir tus notas?».",
+              "model": "No me molesta compartirlas; sí, te las paso al terminar. No se trata de una fórmula única: basta con aclarar inequívocamente la aceptación y el momento."
+            }
+          ]
+        }
+      ],
+      "readingGroups": {
+        "4. Leer entre líneas: una reserva compartida": "<h3>Mensajes de la asociación</h3><p><strong>Marcos:</strong> Hola, Isabel. ¿Podrías dejarme la sala grande el jueves? Necesitamos ensayar con el material de la muestra.</p><p><strong>Isabel:</strong> La charla ya está anunciada y vienen personas de fuera. Cambiarla ahora sería complicado. La sala pequeña está libre; allí no cabe todo el material, pero quizá os sirva para ensayar una parte.</p><p><strong>Marcos:</strong> Nos sirve si llevamos solo las colchonetas. ¿Te importaría consultar con recepción si podemos usarla?</p><p><strong>Isabel:</strong> Claro. Lo consultaré esta tarde y te aviso. Si te viene bien, mantenemos así la charla y vuestro ensayo.</p><p><strong>Marcos:</strong> Perfecto; quedo pendiente de la confirmación de recepción.</p>"
+      },
+      "activityOrder": [
+        {
+          "title": "1. Acción, permiso o información",
+          "open": false
+        },
+        {
+          "title": "2. Adecuación al interlocutor",
+          "open": false
+        },
+        {
+          "title": "3. Interpretar y negociar respuestas",
+          "open": false
+        },
+        {
+          "title": "4. Leer entre líneas: una reserva compartida",
+          "open": false
+        },
+        {
+          "title": "5. Reparar intervenciones poco adecuadas",
+          "open": true
+        },
+        {
+          "title": "6. Mediación griego-español",
+          "open": true
+        },
+        {
+          "title": "7. Resolver situaciones con varios turnos",
+          "open": true
         }
       ]
     },
