@@ -50,3 +50,6 @@
 .relative-guide .relative-detail{padding:16px;border:1px solid #cbd6db;border-radius:8px;margin:20px 0}
 .relative-guide .relative-detail summary{font-weight:700;cursor:pointer}
 @media(max-width:700px){.relative-guide .rule-split{grid-template-columns:1fr}.relative-guide .compare-card{padding:16px}.relative-guide .relative-step{padding:12px}}
+
+/* Sentence combining: concise cues and individual feedback. */
+.join-cues p{margin:8px 0}.join-target{display:inline-block;margin-inline-start:1em;padding:2px 8px;background:#edf2f7;border-radius:4px;font-size:.9em}.join-check{margin-top:10px}.join-cues+.answer-input{width:100%}.feedback p{margin:8px 0}

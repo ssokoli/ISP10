@@ -317,7 +317,7 @@ window.ISP10_UNITS[2] = {
       "introduction": "Practica los relativos más usados y diferencia las construcciones preposicionales y posesivas.",
       "blocks": "<section class=\"lesson-block\"><h2>1. «Que» y «quien» <button type=\"button\" class=\"greek-hint grammar-hint\" data-greek=\"Το «que» αναφέρεται σε πρόσωπα ή πράγματα. Το «quien/quienes» αναφέρεται σε πρόσωπα και χρησιμοποιείται, μεταξύ άλλων, μετά από πρόθεση ή χωρίς ρητό όρο αναφοράς. Οι τύποι αυτοί δεν είναι εναλλάξιμοι σε κάθε σύνταξη.\" aria-expanded=\"false\" aria-label=\"Επεξήγηση στα ελληνικά\">ΕΛ</button></h2><p><strong>Que</strong> es el relativo más general y puede referirse a personas o cosas. <strong>Quien/quienes</strong> se refiere a personas; aparece, por ejemplo, después de una preposición («La colega con quien trabajo») o en relativas sin antecedente expreso («Quien termine primero puede ayudar»).</p><div class=\"table-scroll\"><table class=\"content-table\"><thead><tr><th>Forma</th><th>Ejemplo propio</th><th>Idea clave</th></tr></thead><tbody><tr><td>que</td><td>El programa <b>que</b> elegí es semestral. <button type=\"button\" class=\"greek-hint grammar-hint\" data-greek=\"Το πρόγραμμα που επέλεξα διαρκεί ένα εξάμηνο. Το «que elegí» μας λέει ποιο πρόγραμμα εννοώ.\" aria-expanded=\"false\" aria-label=\"Μετάφραση και εξήγηση του παραδείγματος στα ελληνικά\">ΕΛ</button></td><td>Puede referirse a cosas o personas.</td></tr><tr><td>con quien</td><td>La tutora <b>con quien</b> hablo es argentina. <button type=\"button\" class=\"greek-hint grammar-hint\" data-greek=\"Η καθηγήτρια με την οποία μιλάω είναι Αργεντινή. Το «con quien» αναφέρεται στην καθηγήτρια.\" aria-expanded=\"false\" aria-label=\"Μετάφραση και εξήγηση του παραδείγματος στα ελληνικά\">ΕΛ</button></td><td>«Quien» alude a una persona.</td></tr><tr><td>con el que / con la que</td><td>El compañero <b>con el que</b> estudio vive cerca. <button type=\"button\" class=\"greek-hint grammar-hint\" data-greek=\"Ο συμφοιτητής με τον οποίο διαβάζω μένει κοντά. Το «el» συμφωνεί με το αρσενικό «compañero».\" aria-expanded=\"false\" aria-label=\"Μετάφραση και εξήγηση του παραδείγματος στα ελληνικά\">ΕΛ</button></td><td>El artículo concuerda con el antecedente.</td></tr><tr><td>lo que</td><td><b>Lo que</b> necesito es practicar más. <button type=\"button\" class=\"greek-hint grammar-hint\" data-greek=\"Αυτό που χρειάζομαι είναι περισσότερη εξάσκηση. Το «lo que» σημαίνει εδώ «αυτό που».\" aria-expanded=\"false\" aria-label=\"Μετάφραση και εξήγηση του παραδείγματος στα ελληνικά\">ΕΛ</button></td><td>Se refiere a una idea o contenido neutro, no a un sustantivo masculino.</td></tr></tbody></table></div></section><section class=\"lesson-block relative-guide\"><h2>2. Preposición y artículo en las oraciones de relativo <button type=\"button\" class=\"greek-hint grammar-hint\" data-greek=\"Ξεκίνα από την απλή φράση. Αν χρειάζεται πρόθεση για τη σχέση που θέλεις να εκφράσεις, τη διατηρείς πριν από το αναφορικό. Με το «el que / la que / los que / las que», επιλέγεις άρθρο σύμφωνα με το ουσιαστικό στο οποίο αναφέρεσαι.\" aria-expanded=\"false\" aria-label=\"Επεξήγηση στα ελληνικά\">ΕΛ</button></h2><p>Primero construye una frase sencilla. Después sustituye la persona o la cosa que se repite por el relativo.</p><div class=\"rule-split\"><div class=\"compare-card\"><h3>Sin preposición → que</h3><p>En estos ejemplos no necesitas una preposición delante del relativo ni un artículo delante de <strong>que</strong>.</p><div class=\"relative-step\"><span class=\"relative-step-label\">ELEGIR algo</span><p>Elegí <u>un curso</u>.</p><div class=\"relative-arrow\" aria-label=\"se transforma en\">↓</div><p class=\"relative-result\">El curso <strong>que</strong> elegí es intensivo.</p><p class=\"relative-greek\" lang=\"el\">Επέλεξα ένα μάθημα. → Το μάθημα που επέλεξα είναι εντατικό. Το «elegir algo» δεν χρειάζεται πρόθεση.</p></div><div class=\"relative-step\"><span class=\"relative-step-label\">Una persona HACE algo</span><p><u>Una profesora</u> trabaja aquí.</p><div class=\"relative-arrow\" aria-label=\"se transforma en\">↓</div><p class=\"relative-result\">La profesora <strong>que</strong> trabaja aquí es Ana.</p><p class=\"relative-greek\" lang=\"el\">Μια καθηγήτρια εργάζεται εδώ. → Η καθηγήτρια που εργάζεται εδώ είναι η Ana. Το «que» είναι το υποκείμενο του «trabaja».</p></div></div><div class=\"compare-card\"><h3>Con preposición → preposición + artículo + que</h3><p>Conserva la preposición de la frase sencilla. Si eliges <strong>el que / la que / los que / las que</strong>, el artículo concuerda con la persona o cosa mencionada.</p><div class=\"relative-step\"><span class=\"relative-step-label\">COMPARTIR PISO CON alguien</span><p>Comparto piso <mark class=\"relative-prep\">con</mark> <u>una persona</u>.</p><div class=\"relative-arrow\" aria-label=\"se transforma en\">↓</div><p class=\"relative-result\">La persona <mark class=\"relative-prep\">con</mark> <mark class=\"relative-article\">la</mark> <strong>que</strong> comparto piso habla italiano.</p><p class=\"relative-greek\" lang=\"el\">Μοιράζομαι διαμέρισμα με ένα άτομο. → Το άτομο με το οποίο μοιράζομαι διαμέρισμα μιλά ιταλικά. CON: με ποιον συγκατοικώ; LA: επειδή η λέξη «persona» είναι θηλυκή ενικού, ανεξάρτητα από το φύλο του ατόμου.</p></div></div></div><h3>La preposición: mira la frase sencilla</h3><p lang=\"el\" class=\"relative-greek\">Η πρόθεση εξαρτάται από τη σύνταξη του ρήματος ή από τη σχέση που θέλουμε να εκφράσουμε: μιλάω <strong>για</strong> κάτι, βασίζομαι <strong>σε</strong> κάποιον, ταξιδεύω <strong>με</strong> κάποιον. Δεν τη διαλέγουμε από το γένος του ουσιαστικού.</p><div class=\"relative-examples\"><div class=\"relative-step\"><span class=\"relative-step-label\">HABLAR DE algo</span><p>Hablamos <mark class=\"relative-prep\">de</mark> <u>un curso</u>.</p><div class=\"relative-arrow\" aria-label=\"se transforma en\">↓</div><p class=\"relative-result\">El curso <mark class=\"relative-prep\">del</mark> <strong>que</strong> hablamos empieza mañana.</p><p class=\"relative-greek\" lang=\"el\">Μιλάμε για ένα μάθημα. → Το μάθημα για το οποίο μιλάμε αρχίζει αύριο. DE + EL γράφονται μαζί: DEL.</p></div><div class=\"relative-step\"><span class=\"relative-step-label\">CONFIAR EN alguien</span><p>Confío <mark class=\"relative-prep\">en</mark> <u>estas compañeras</u>.</p><div class=\"relative-arrow\" aria-label=\"se transforma en\">↓</div><p class=\"relative-result\">Las compañeras <mark class=\"relative-prep\">en</mark> <mark class=\"relative-article\">las</mark> <strong>que</strong> confío me ayudan.</p><p class=\"relative-greek\" lang=\"el\">Εμπιστεύομαι αυτές τις συμφοιτήτριες. → Οι συμφοιτήτριες τις οποίες εμπιστεύομαι με βοηθούν. Στα ισπανικά λέμε «confiar EN alguien», παρόλο που στα ελληνικά το «εμπιστεύομαι» δεν παίρνει πρόθεση.</p></div><div class=\"relative-step\"><span class=\"relative-step-label\">VIAJAR CON alguien</span><p>Viajo <mark class=\"relative-prep\">con</mark> <u>unos amigos</u>.</p><div class=\"relative-arrow\" aria-label=\"se transforma en\">↓</div><p class=\"relative-result\">Los amigos <mark class=\"relative-prep\">con</mark> <mark class=\"relative-article\">los</mark> <strong>que</strong> viajo viven en Madrid.</p><p class=\"relative-greek\" lang=\"el\">Ταξιδεύω με μερικούς φίλους. → Οι φίλοι με τους οποίους ταξιδεύω μένουν στη Μαδρίτη. Το CON δηλώνει παρέα· το LOS συμφωνεί με το «amigos».</p></div></div><h3>El artículo: mira el nombre</h3><div class=\"relative-agreement\"><p>el compañero → con <mark class=\"relative-article\">el</mark> que</p><p>la persona → con <mark class=\"relative-article\">la</mark> que</p><p>los compañeros → con <mark class=\"relative-article\">los</mark> que</p><p>las personas → con <mark class=\"relative-article\">las</mark> que</p></div><p lang=\"el\" class=\"relative-greek\">Το άρθρο συμφωνεί σε γένος και αριθμό με το ουσιαστικό στο οποίο αναφέρεται η αναφορική πρόταση. Δεν αντιγράφουμε το αρχικό «una»: <strong>con una persona → la persona con la que…</strong></p><div class=\"notice\"><strong>Contracciones:</strong> de + el → <strong>del</strong> que · a + el → <strong>al</strong> que. Con los demás artículos no hay contracción: de la que, a las que.</div><h3>Otra opción para personas: quien / quienes</h3><div class=\"example\">La persona <strong>con la que</strong> comparto piso…<br>= La persona <strong>con quien</strong> comparto piso…<br><span class=\"translation\" lang=\"el\">Το άτομο με το οποίο συγκατοικώ… Και οι δύο τύποι είναι σωστοί. Το «quien» δεν παίρνει άρθρο: con quien, όχι con la quien. Στον πληθυντικό: con quienes.</span></div><details class=\"relative-detail\"><summary>Otros usos que conviene reconocer</summary><p>A veces también verás <strong>preposición + que</strong> sin artículo: <em>el tema de que hablamos</em>, <em>la casa en que vivo</em>. En estos ejemplos puedes usar igualmente <em>del que</em> y <em>en la que</em>.</p><p lang=\"el\">Η πρόθεση δεν απαιτεί πάντοτε άρθρο. Για τις δικές σου προτάσεις, το σχήμα «πρόθεση + el/la/los/las + que» είναι μια χρήσιμη επιλογή στα παραπάνω παραδείγματα.</p><p><strong>El que</strong> también puede aparecer sin preposición cuando no repetimos el nombre: <em>El que vive aquí es mi hermano.</em> <span lang=\"el\">Αυτός που μένει εδώ είναι ο αδερφός μου.</span></p><p>Con personas también puedes encontrar: <em>La profesora que saludé</em> / <em>La profesora a la que saludé</em>. <span lang=\"el\">Η καθηγήτρια που χαιρέτησα. Το προσωπικό «a» δεν μεταφέρεται μπροστά στο απλό «que».</span></p><p>En textos formales: <strong>con el cual / con la cual / con los cuales / con las cuales</strong>.</p></details><div class=\"notice warm\"><strong>Para construir tu frase:</strong> ① Escribe la frase sencilla. ② Comprueba si lleva preposición. ③ Si usas <em>el que / la que / los que / las que</em>, elige el artículo según el nombre.<p lang=\"el\">Δεν αρκεί να θυμάσαι «με πρόθεση = με άρθρο». Πρώτα βρίσκεις την πρόθεση και μετά επιλέγεις αναφορικό τύπο. Με το «quien» δεν βάζεις άρθρο.</p></div></section><section class=\"lesson-block\"><h2>3. «Cuyo»: posesión y concordancia <button type=\"button\" class=\"greek-hint grammar-hint\" data-greek=\"Το «cuyo» συνδέει κάποιον με κάτι που του ανήκει ή σχετίζεται μαζί του. Στα ισπανικά συμφωνεί με το ουσιαστικό που ακολουθεί: «cuyo artículo», επειδή το «artículo» είναι αρσενικό ενικού. Δεν προσθέτουμε άρθρο ανάμεσα στο «cuyo» και στο ουσιαστικό.\" aria-expanded=\"false\" aria-label=\"Επεξήγηση στα ελληνικά\">ΕΛ</button></h2><p><strong>Cuyo, cuya, cuyos, cuyas</strong> conectan un poseedor con algo poseído y <strong>concuerdan con el sustantivo poseído</strong>, no con el antecedente.</p><div class=\"table-scroll\"><table class=\"content-table\"><thead><tr><th>Ejemplo</th><th>Poseedor</th><th>Sustantivo con el que concuerda</th></tr></thead><tbody><tr><td>La investigadora <b>cuyo artículo</b> leí… <button type=\"button\" class=\"greek-hint grammar-hint\" data-greek=\"Η ερευνήτρια της οποίας το άρθρο διάβασα… Το άρθρο είναι της ερευνήτριας. Στα ελληνικά λέμε «της οποίας» επειδή αναφερόμαστε στην ερευνήτρια. Στα ισπανικά βάζουμε «cuyo» επειδή το «artículo» είναι αρσενικό ενικού.\" aria-expanded=\"false\" aria-label=\"Μετάφραση και εξήγηση του παραδείγματος στα ελληνικά\">ΕΛ</button></td><td>la investigadora</td><td>artículo (masculino singular)</td></tr><tr><td>El profesor <b>cuya propuesta</b> aprobaron… <button type=\"button\" class=\"greek-hint grammar-hint\" data-greek=\"Ο καθηγητής του οποίου την πρόταση ενέκριναν… Το «cuya» είναι θηλυκό ενικού επειδή συνοδεύει το «propuesta».\" aria-expanded=\"false\" aria-label=\"Μετάφραση και εξήγηση του παραδείγματος στα ελληνικά\">ΕΛ</button></td><td>el profesor</td><td>propuesta (femenino singular)</td></tr><tr><td>La escuela <b>cuyos cursos</b> recomendamos… <button type=\"button\" class=\"greek-hint grammar-hint\" data-greek=\"Η σχολή της οποίας τα μαθήματα προτείνουμε… Το «cuyos» είναι αρσενικό πληθυντικού επειδή συνοδεύει το «cursos».\" aria-expanded=\"false\" aria-label=\"Μετάφραση και εξήγηση του παραδείγματος στα ελληνικά\">ΕΛ</button></td><td>la escuela</td><td>cursos (masculino plural)</td></tr></tbody></table></div><div class=\"notice warm\"><strong>Atención:</strong> no se pone artículo entre «cuyo» y el nombre. Se dice «la alumna cuya tesis se publicó», no «la alumna cuya la tesis…».</div></section><section class=\"lesson-block\"><h2>4. Relativos e interrogativos: uso de la tilde <button type=\"button\" class=\"greek-hint grammar-hint\" data-greek=\"Τα αναφορικά «que, quien, donde, cuando, como» γράφονται χωρίς τόνο. Οι αντίστοιχοι ερωτηματικοί τύποι τονίζονται και στις πλάγιες ερωτήσεις: «No sé quién…». Δεν αρκεί να ελέγχουμε αν υπάρχουν ερωτηματικά.\" aria-expanded=\"false\" aria-label=\"Επεξήγηση στα ελληνικά\">ΕΛ</button></h2><p>«No sé <strong>quién</strong> dirigió el curso» contiene un interrogativo indirecto con tilde. «La persona con <strong>quien</strong> hablé» contiene un relativo sin tilde. La tilde distingue funciones distintas.</p></section>",
       "exerciseTitle": "Practica: que, quien, el que, lo que y cuyo",
-      "exerciseNote": "En la actividad 2, une las frases en una sola oración con el comienzo y el relativo indicados. Mantén el orden y las demás palabras; elimina las repeticiones. Escribe la oración completa, con sus tildes y comas. La corrección sigue el modelo solicitado; otras reformulaciones pueden ser gramaticales. Las explicaciones incluyen una paráfrasis en griego.",
+      "exerciseNote": "Actividad 1: completa o elige la respuesta correcta. Actividad 2: une cada par de frases en una sola oración. Usa el comienzo indicado, elimina las repeticiones y conserva el significado. Si aparece «Forma», utiliza ese relativo. Cuida las tildes y las comas. Pulsa «Comprobar» junto a tu respuesta para ver la corrección, una solución modelo y la explicación en griego.",
       "questions": [
         {
           "type": "gap",
@@ -422,171 +422,238 @@ window.ISP10_UNITS[2] = {
         },
         {
           "type": "gap",
-          "q": "Elegí un curso. El curso empieza el lunes. Empieza por «El curso» y usa «que».",
+          "q": "Elegí un curso. El curso empieza el lunes.",
           "answers": [
             "El curso que elegí empieza el lunes."
           ],
-          "ex": "Modelo: El curso que elegí empieza el lunes. Ελληνικά: Χωρίς πρόθεση: «elegí un curso» → «el curso que elegí»."
+          "ex": "Ελληνικά: Χωρίς πρόθεση: «elegí un curso» → «el curso que elegí».",
+          "joinStart": "El curso…",
+          "sentenceJoin": true
         },
         {
           "type": "gap",
-          "q": "Comparto piso con una persona. La persona habla italiano. Empieza por «La persona» y usa «con la que».",
+          "q": "Comparto piso con una persona. Esa persona habla italiano.",
           "answers": [
-            "La persona con la que comparto piso habla italiano."
+            "La persona con la que comparto piso habla italiano.",
+            "La persona con quien comparto piso habla italiano.",
+            "La persona con la cual comparto piso habla italiano."
           ],
-          "ex": "Modelo: La persona con la que comparto piso habla italiano. Ελληνικά: Συγκατοικώ ΜΕ ένα άτομο → CON. Το «persona» είναι θηλυκό ενικού → LA."
+          "ex": "Ελληνικά: Συγκατοικώ ΜΕ ένα άτομο → CON. Το «persona» είναι θηλυκό ενικού → LA.",
+          "joinStart": "La persona…",
+          "sentenceJoin": true
         },
         {
           "type": "gap",
-          "q": "Viajo con unos compañeros. Los compañeros estudian español. Empieza por «Los compañeros» y usa «con los que».",
+          "q": "Viajo con unos compañeros. Esos compañeros estudian español.",
           "answers": [
-            "Los compañeros con los que viajo estudian español."
+            "Los compañeros con los que viajo estudian español.",
+            "Los compañeros con quienes viajo estudian español.",
+            "Los compañeros con los cuales viajo estudian español."
           ],
-          "ex": "Modelo: Los compañeros con los que viajo estudian español. Ελληνικά: Το CON δηλώνει με ποιους ταξιδεύω. Το LOS συμφωνεί με το «compañeros»."
+          "ex": "Ελληνικά: Το CON δηλώνει με ποιους ταξιδεύω. Το LOS συμφωνεί με το «compañeros».",
+          "joinStart": "Los compañeros…",
+          "sentenceJoin": true
         },
         {
           "type": "gap",
-          "q": "Confío en unas compañeras. Las compañeras viven cerca. Empieza por «Las compañeras» y usa «en las que».",
+          "q": "Confío en unas compañeras. Esas compañeras viven cerca.",
           "answers": [
-            "Las compañeras en las que confío viven cerca."
+            "Las compañeras en las que confío viven cerca.",
+            "Las compañeras en quienes confío viven cerca.",
+            "Las compañeras en las cuales confío viven cerca."
           ],
-          "ex": "Modelo: Las compañeras en las que confío viven cerca. Ελληνικά: Στα ισπανικά: «confiar EN alguien». Το LAS συμφωνεί με το «compañeras»."
+          "ex": "Ελληνικά: Στα ισπανικά: «confiar EN alguien». Το LAS συμφωνεί με το «compañeras».",
+          "joinStart": "Las compañeras…",
+          "sentenceJoin": true
         },
         {
           "type": "gap",
-          "q": "Hablamos de un curso. El curso es gratuito. Empieza por «El curso» y usa «del que».",
+          "q": "Hablamos de un curso. Ese curso es gratuito.",
           "answers": [
-            "El curso del que hablamos es gratuito."
+            "El curso del que hablamos es gratuito.",
+            "El curso del cual hablamos es gratuito.",
+            "El curso de que hablamos es gratuito."
           ],
-          "ex": "Modelo: El curso del que hablamos es gratuito. Ελληνικά: Μιλάμε ΓΙΑ ένα μάθημα: «hablar DE». DE + EL → DEL."
+          "ex": "Ελληνικά: Μιλάμε ΓΙΑ ένα μάθημα: «hablar DE». DE + EL → DEL.",
+          "joinStart": "El curso…",
+          "sentenceJoin": true
         },
         {
           "type": "gap",
-          "q": "Me he inscrito en un programa. El programa dura un mes. Empieza por «El programa» y usa «en el cual».",
+          "q": "Me he inscrito en un programa. Ese programa dura un mes.",
           "answers": [
             "El programa en el cual me he inscrito dura un mes."
           ],
-          "ex": "Modelo: El programa en el cual me he inscrito dura un mes. Ελληνικά: Διατηρούμε το EN από το «inscribirse EN». Το «el cual» συμφωνεί με το «programa»."
+          "ex": "Ελληνικά: Διατηρούμε το EN από το «inscribirse EN». Το «el cual» συμφωνεί με το «programa».",
+          "joinStart": "El programa…",
+          "sentenceJoin": true,
+          "joinTarget": "el cual"
         },
         {
           "type": "gap",
-          "q": "Conversé con una profesora. La profesora es argentina. Empieza por «La profesora» y usa «con quien».",
+          "q": "Conversé con una profesora. Esa profesora es argentina.",
           "answers": [
             "La profesora con quien conversé es argentina."
           ],
-          "ex": "Modelo: La profesora con quien conversé es argentina. Ελληνικά: Η καθηγήτρια με την οποία συζήτησα είναι Αργεντινή. Με το «quien» δεν βάζουμε άρθρο."
+          "ex": "Ελληνικά: Η καθηγήτρια με την οποία συζήτησα είναι Αργεντινή. Με το «quien» δεν βάζουμε άρθρο.",
+          "joinStart": "La profesora…",
+          "sentenceJoin": true,
+          "joinTarget": "quien"
         },
         {
           "type": "gap",
-          "q": "Leí el artículo de una investigadora. La investigadora trabaja aquí. Empieza por «La investigadora» y usa «cuyo».",
+          "q": "Leí el artículo de una investigadora. Esa investigadora trabaja aquí.",
           "answers": [
             "La investigadora cuyo artículo leí trabaja aquí."
           ],
-          "ex": "Modelo: La investigadora cuyo artículo leí trabaja aquí. Ελληνικά: Η ερευνήτρια της οποίας το άρθρο διάβασα εργάζεται εδώ. CUYO συμφωνεί με το «artículo»."
+          "ex": "Ελληνικά: Η ερευνήτρια της οποίας το άρθρο διάβασα εργάζεται εδώ. CUYO συμφωνεί με το «artículo».",
+          "joinStart": "La investigadora…",
+          "sentenceJoin": true,
+          "joinTarget": "cuyo / cuya / cuyos / cuyas"
         },
         {
           "type": "gap",
-          "q": "Aprobaron la propuesta de un profesor. El profesor trabaja aquí. Empieza por «El profesor» y usa «cuya».",
+          "q": "Aprobaron la propuesta de un profesor. Ese profesor trabaja aquí.",
           "answers": [
             "El profesor cuya propuesta aprobaron trabaja aquí."
           ],
-          "ex": "Modelo: El profesor cuya propuesta aprobaron trabaja aquí. Ελληνικά: Ο καθηγητής του οποίου την πρόταση ενέκριναν εργάζεται εδώ. CUYA συμφωνεί με το «propuesta»."
+          "ex": "Ελληνικά: Ο καθηγητής του οποίου την πρόταση ενέκριναν εργάζεται εδώ. CUYA συμφωνεί με το «propuesta».",
+          "joinStart": "El profesor…",
+          "sentenceJoin": true,
+          "joinTarget": "cuyo / cuya / cuyos / cuyas"
         },
         {
           "type": "gap",
-          "q": "Revisé los apuntes de unas compañeras. Las compañeras me ayudaron. Empieza por «Las compañeras» y usa «cuyos».",
+          "q": "Revisé los apuntes de unas compañeras. Esas compañeras me ayudaron.",
           "answers": [
             "Las compañeras cuyos apuntes revisé me ayudaron."
           ],
-          "ex": "Modelo: Las compañeras cuyos apuntes revisé me ayudaron. Ελληνικά: Οι συμφοιτήτριες των οποίων τις σημειώσεις κοίταξα με βοήθησαν. CUYOS συμφωνεί με το «apuntes», αρσενικό πληθυντικού."
+          "ex": "Ελληνικά: Οι συμφοιτήτριες των οποίων τις σημειώσεις κοίταξα με βοήθησαν. CUYOS συμφωνεί με το «apuntes», αρσενικό πληθυντικού.",
+          "joinStart": "Las compañeras…",
+          "sentenceJoin": true,
+          "joinTarget": "cuyo / cuya / cuyos / cuyas"
         },
         {
           "type": "gap",
-          "q": "Leí las novelas de una escritora. La escritora vive en Lima. Empieza por «La escritora» y usa «cuyas».",
+          "q": "Leí las novelas de una escritora. Esa escritora vive en Lima.",
           "answers": [
             "La escritora cuyas novelas leí vive en Lima."
           ],
-          "ex": "Modelo: La escritora cuyas novelas leí vive en Lima. Ελληνικά: Η συγγραφέας της οποίας τα μυθιστορήματα διάβασα ζει στη Λίμα. CUYAS συμφωνεί με το «novelas»."
+          "ex": "Ελληνικά: Η συγγραφέας της οποίας τα μυθιστορήματα διάβασα ζει στη Λίμα. CUYAS συμφωνεί με το «novelas».",
+          "joinStart": "La escritora…",
+          "sentenceJoin": true,
+          "joinTarget": "cuyo / cuya / cuyos / cuyas"
         },
         {
           "type": "gap",
-          "q": "Necesito algo. Ese algo es practicar más. Empieza por «Lo que necesito» y usa «lo que».",
+          "q": "Me has explicado algo. No lo entiendo.",
           "answers": [
-            "Lo que necesito es practicar más."
+            "No entiendo lo que me has explicado."
           ],
-          "ex": "Modelo: Lo que necesito es practicar más. Ελληνικά: Αυτό που χρειάζομαι είναι περισσότερη εξάσκηση. Γράψε το περιεχόμενο του «necesito» μετά το «es»."
+          "ex": "Ελληνικά: Δεν καταλαβαίνω αυτό που μου εξήγησες. Το «lo que» αντικαθιστά αυτό που εξηγήθηκε, χωρίς να επαναλαμβάνουμε τη λέξη «algo».",
+          "joinStart": "No entiendo…",
+          "sentenceJoin": true
         },
         {
           "type": "gap",
-          "q": "Estudio en una biblioteca. La biblioteca abre los sábados. Empieza por «La biblioteca» y usa «donde».",
+          "q": "Estudio en una biblioteca. Esa biblioteca abre los sábados.",
           "answers": [
-            "La biblioteca donde estudio abre los sábados."
+            "La biblioteca donde estudio abre los sábados.",
+            "La biblioteca en la que estudio abre los sábados.",
+            "La biblioteca en que estudio abre los sábados.",
+            "La biblioteca en la cual estudio abre los sábados."
           ],
-          "ex": "Modelo: La biblioteca donde estudio abre los sábados. Ελληνικά: Η βιβλιοθήκη όπου διαβάζω ανοίγει τα Σάββατα. Το «donde» δηλώνει τόπο και δεν τονίζεται."
+          "ex": "Ελληνικά: Η βιβλιοθήκη όπου διαβάζω ανοίγει τα Σάββατα. Το «donde» δηλώνει τόπο και δεν τονίζεται.",
+          "joinStart": "La biblioteca…",
+          "sentenceJoin": true
         },
         {
           "type": "gap",
-          "q": "Llegaste un día. Recuerdo aquel día. Empieza por «Recuerdo» y usa «en que».",
+          "q": "Llegaste aquel día. Recuerdo aquel día.",
           "answers": [
-            "Recuerdo el día en que llegaste."
+            "Recuerdo el día en que llegaste.",
+            "Recuerdo el día en el que llegaste.",
+            "Recuerdo el día cuando llegaste.",
+            "Recuerdo el día en el cual llegaste.",
+            "Recuerdo el día que llegaste."
           ],
-          "ex": "Modelo: Recuerdo el día en que llegaste. Ελληνικά: Θυμάμαι την ημέρα που έφτασες. Χρησιμοποιούμε το «el día» για να αντικαταστήσουμε το «aquel día»."
+          "ex": "Ελληνικά: Θυμάμαι την ημέρα που έφτασες. Χρησιμοποιούμε το «el día» για να αντικαταστήσουμε το «aquel día».",
+          "joinStart": "Recuerdo el día…",
+          "sentenceJoin": true
         },
         {
           "type": "gap",
-          "q": "Explicas las reglas de una manera. Me gusta esa manera. Empieza por «Me gusta» y usa «como».",
+          "q": "Explicas las reglas de una manera. Me gusta esa manera.",
           "answers": [
             "Me gusta la manera como explicas las reglas."
           ],
-          "ex": "Modelo: Me gusta la manera como explicas las reglas. Ελληνικά: Μου αρέσει ο τρόπος με τον οποίο εξηγείς τους κανόνες. Το αναφορικό «como» γράφεται χωρίς τόνο."
+          "ex": "Ελληνικά: Μου αρέσει ο τρόπος με τον οποίο εξηγείς τους κανόνες. Το αναφορικό «como» γράφεται χωρίς τόνο.",
+          "joinStart": "Me gusta la manera…",
+          "sentenceJoin": true,
+          "joinTarget": "como"
         },
         {
           "type": "gap",
-          "q": "Busco un profesor. Quiero que dé clases por Internet. Todavía no he encontrado a nadie. Empieza por «Busco» y usa «que».",
+          "q": "Busco un profesor. Necesito que dé clases por Internet.",
           "answers": [
             "Busco un profesor que dé clases por Internet."
           ],
-          "ex": "Modelo: Busco un profesor que dé clases por Internet. Ελληνικά: Ψάχνω έναν καθηγητή που να κάνει μαθήματα μέσω διαδικτύου. Περιγράφω τι αναζητώ: υποτακτική «dé». Μην επαναλάβεις την τελευταία πρόταση."
+          "ex": "Ελληνικά: Ψάχνω έναν καθηγητή που να κάνει μαθήματα μέσω διαδικτύου. Περιγράφω τι αναζητώ: υποτακτική «dé».",
+          "joinStart": "Busco un profesor…",
+          "sentenceJoin": true,
+          "joinContext": "Todavía no he encontrado a nadie."
         },
         {
           "type": "gap",
-          "q": "He encontrado un profesor. Da clases por Internet. Empieza por «He encontrado» y usa «que».",
+          "q": "He encontrado un profesor. Ese profesor da clases por Internet.",
           "answers": [
             "He encontrado un profesor que da clases por Internet."
           ],
-          "ex": "Modelo: He encontrado un profesor que da clases por Internet. Ελληνικά: Έχω βρει έναν καθηγητή που κάνει μαθήματα μέσω διαδικτύου. Δηλώνω τι κάνει ο καθηγητής που βρήκα: οριστική «da»."
+          "ex": "Ελληνικά: Έχω βρει έναν καθηγητή που κάνει μαθήματα μέσω διαδικτύου. Δηλώνω τι κάνει ο καθηγητής που βρήκα: οριστική «da».",
+          "joinStart": "He encontrado un profesor…",
+          "sentenceJoin": true
         },
         {
           "type": "gap",
-          "q": "Hay treinta alumnos. Solo seis solicitaron una beca. Esos seis recibieron un correo. Empieza por «Los alumnos» y usa «que».",
+          "q": "Algunos alumnos solicitaron una beca. Esos alumnos recibieron un correo.",
           "answers": [
             "Los alumnos que solicitaron una beca recibieron un correo."
           ],
-          "ex": "Modelo: Los alumnos que solicitaron una beca recibieron un correo. Ελληνικά: Email έλαβαν μόνο όσοι ζήτησαν υποτροφία. Η αναφορική ξεχωρίζει αυτή την ομάδα: χωρίς κόμματα. Γράψε μόνο ποιοι έλαβαν email."
+          "ex": "Ελληνικά: Οι μαθητές που ζήτησαν υποτροφία έλαβαν ένα email. Αναφερόμαστε σε όσους ζήτησαν υποτροφία. Η αναφορική πρόταση τους ξεχωρίζει και δεν χωρίζεται με κόμματα.",
+          "joinStart": "Los alumnos…",
+          "sentenceJoin": true
         },
         {
           "type": "gap",
-          "q": "Mi profesora se llama Ana. Ana nació en Quito. Ana nos visita mañana. Empieza por «Ana» y usa «que».",
+          "q": "Ana nació en Quito. Ana nos visita mañana.",
           "answers": [
             "Ana, que nació en Quito, nos visita mañana."
           ],
-          "ex": "Modelo: Ana, que nació en Quito, nos visita mañana. Ελληνικά: Η Ana, που γεννήθηκε στο Κίτο, θα μας επισκεφθεί αύριο. Το όνομα προσδιορίζει ήδη το πρόσωπο. Η επιπλέον πληροφορία μπαίνει ανάμεσα σε δύο κόμματα. Μην επαναλάβεις το «Mi profesora se llama»."
+          "ex": "Ελληνικά: Η Ana, που γεννήθηκε στο Κίτο, θα μας επισκεφθεί αύριο. Η πληροφορία για τον τόπο γέννησης προστίθεται ανάμεσα σε δύο κόμματα.",
+          "joinStart": "Ana,…",
+          "sentenceJoin": true,
+          "joinContext": "Añade el lugar de nacimiento como información adicional."
         },
         {
           "type": "gap",
-          "q": "Una persona llega primero. Esa persona abre la sala. Es una norma habitual. Empieza por «Quien» y usa «quien».",
+          "q": "Una persona llega primero. Esa persona abre la sala.",
           "answers": [
             "Quien llega primero abre la sala."
           ],
-          "ex": "Modelo: Quien llega primero abre la sala. Ελληνικά: Όποιος φτάνει πρώτος ανοίγει την αίθουσα. Πρόκειται για συνήθεια, γι’ αυτό χρησιμοποιούμε οριστική. Δεν επαναλαμβάνουμε το «una persona»."
+          "ex": "Ελληνικά: Όποιος φτάνει πρώτος ανοίγει την αίθουσα. Πρόκειται για καθημερινή συνήθεια, γι’ αυτό χρησιμοποιούμε οριστική: «llega». Το «quien» γράφεται χωρίς τόνο.",
+          "joinStart": "Quien…",
+          "sentenceJoin": true,
+          "joinContext": "Es una costumbre: ocurre todos los días."
         },
         {
           "type": "gap",
-          "q": "Estudiábamos juntos en una época. Recuerdo aquella época. Empieza por «Recuerdo» y usa «cuando». No repitas «época».",
+          "q": "Estudiábamos juntos en aquella época. Recuerdo aquella época.",
           "answers": [
             "Recuerdo cuando estudiábamos juntos."
           ],
-          "ex": "Modelo: Recuerdo cuando estudiábamos juntos. Ελληνικά: Θυμάμαι τότε που διαβάζαμε μαζί. Το αναφορικό «cuando» δηλώνει χρόνο και δεν τονίζεται."
+          "ex": "Ελληνικά: Θυμάμαι τότε που διαβάζαμε μαζί. Το αναφορικό «cuando» δηλώνει χρόνο και δεν τονίζεται.",
+          "joinStart": "Recuerdo cuando…",
+          "sentenceJoin": true
         }
       ],
       "exerciseGroups": {
