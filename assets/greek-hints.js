@@ -178,7 +178,7 @@ apenas había empezado|μόλις είχε αρχίσει
 una carrera de cuatro años|τετραετείς σπουδές
 la carrera de un grupo|η καλλιτεχνική πορεία ενός συγκροτήματος
 consolidar una carrera|εδραιώνω την επαγγελματική μου πορεία
-cuya tesis se publicó|της οποίας δημοσιεύτηκε η διατριβή
+cuya tesis se publicó|της οποίας η διατριβή δημοσιεύτηκε
 una tesis posible|μια πιθανή κεντρική θέση
 defender la tesis|υποστηρίζω την κεντρική θέση
 alcance del dato|όρια του συμπεράσματος που επιτρέπει το στοιχείο
@@ -203,7 +203,7 @@ programas de movilidad|προγράμματα κινητικότητας
 programa de movilidad|πρόγραμμα κινητικότητας
 experiencias de movilidad|εμπειρίες μετακίνησης ή διαμονής σε άλλον τόπο
 cursos compatibles con su carrera|μαθήματα συμβατά με τις σπουδές του
-la alumna cuya tesis se publicó|η φοιτήτρια της οποίας δημοσιεύτηκε η διατριβή
+la alumna cuya tesis se publicó|η φοιτήτρια της οποίας η διατριβή δημοσιεύτηκε
 cuya la tesis|λανθασμένη σύνταξη για το «της οποίας η διατριβή»
 identifica la tesis|εντόπισε την κεντρική θέση
 formula una tesis|διατύπωσε μια κεντρική θέση
