@@ -422,7 +422,7 @@ window.ISP10_UNITS[2] = {
         },
         {
           "type": "gap",
-          "q": "Une las frases en una sola oración. Elegí un curso. El curso empieza el lunes. Empieza por «El curso» y usa «que».",
+          "q": "Elegí un curso. El curso empieza el lunes. Empieza por «El curso» y usa «que».",
           "answers": [
             "El curso que elegí empieza el lunes."
           ],
@@ -430,7 +430,7 @@ window.ISP10_UNITS[2] = {
         },
         {
           "type": "gap",
-          "q": "Une las frases en una sola oración. Comparto piso con una persona. La persona habla italiano. Empieza por «La persona» y usa «con la que».",
+          "q": "Comparto piso con una persona. La persona habla italiano. Empieza por «La persona» y usa «con la que».",
           "answers": [
             "La persona con la que comparto piso habla italiano."
           ],
@@ -438,7 +438,7 @@ window.ISP10_UNITS[2] = {
         },
         {
           "type": "gap",
-          "q": "Une las frases en una sola oración. Viajo con unos compañeros. Los compañeros estudian español. Empieza por «Los compañeros» y usa «con los que».",
+          "q": "Viajo con unos compañeros. Los compañeros estudian español. Empieza por «Los compañeros» y usa «con los que».",
           "answers": [
             "Los compañeros con los que viajo estudian español."
           ],
@@ -446,7 +446,7 @@ window.ISP10_UNITS[2] = {
         },
         {
           "type": "gap",
-          "q": "Une las frases en una sola oración. Confío en unas compañeras. Las compañeras viven cerca. Empieza por «Las compañeras» y usa «en las que».",
+          "q": "Confío en unas compañeras. Las compañeras viven cerca. Empieza por «Las compañeras» y usa «en las que».",
           "answers": [
             "Las compañeras en las que confío viven cerca."
           ],
@@ -454,7 +454,7 @@ window.ISP10_UNITS[2] = {
         },
         {
           "type": "gap",
-          "q": "Une las frases en una sola oración. Hablamos de un curso. El curso es gratuito. Empieza por «El curso» y usa «del que».",
+          "q": "Hablamos de un curso. El curso es gratuito. Empieza por «El curso» y usa «del que».",
           "answers": [
             "El curso del que hablamos es gratuito."
           ],
@@ -462,7 +462,7 @@ window.ISP10_UNITS[2] = {
         },
         {
           "type": "gap",
-          "q": "Une las frases en una sola oración. Me he inscrito en un programa. El programa dura un mes. Empieza por «El programa» y usa «en el cual».",
+          "q": "Me he inscrito en un programa. El programa dura un mes. Empieza por «El programa» y usa «en el cual».",
           "answers": [
             "El programa en el cual me he inscrito dura un mes."
           ],
@@ -470,7 +470,7 @@ window.ISP10_UNITS[2] = {
         },
         {
           "type": "gap",
-          "q": "Une las frases en una sola oración. Conversé con una profesora. La profesora es argentina. Empieza por «La profesora» y usa «con quien».",
+          "q": "Conversé con una profesora. La profesora es argentina. Empieza por «La profesora» y usa «con quien».",
           "answers": [
             "La profesora con quien conversé es argentina."
           ],
@@ -478,7 +478,7 @@ window.ISP10_UNITS[2] = {
         },
         {
           "type": "gap",
-          "q": "Une las frases en una sola oración. Leí el artículo de una investigadora. La investigadora trabaja aquí. Empieza por «La investigadora» y usa «cuyo».",
+          "q": "Leí el artículo de una investigadora. La investigadora trabaja aquí. Empieza por «La investigadora» y usa «cuyo».",
           "answers": [
             "La investigadora cuyo artículo leí trabaja aquí."
           ],
@@ -486,7 +486,7 @@ window.ISP10_UNITS[2] = {
         },
         {
           "type": "gap",
-          "q": "Une las frases en una sola oración. Aprobaron la propuesta de un profesor. El profesor trabaja aquí. Empieza por «El profesor» y usa «cuya».",
+          "q": "Aprobaron la propuesta de un profesor. El profesor trabaja aquí. Empieza por «El profesor» y usa «cuya».",
           "answers": [
             "El profesor cuya propuesta aprobaron trabaja aquí."
           ],
@@ -494,7 +494,7 @@ window.ISP10_UNITS[2] = {
         },
         {
           "type": "gap",
-          "q": "Une las frases en una sola oración. Revisé los apuntes de unas compañeras. Las compañeras me ayudaron. Empieza por «Las compañeras» y usa «cuyos».",
+          "q": "Revisé los apuntes de unas compañeras. Las compañeras me ayudaron. Empieza por «Las compañeras» y usa «cuyos».",
           "answers": [
             "Las compañeras cuyos apuntes revisé me ayudaron."
           ],
@@ -502,7 +502,7 @@ window.ISP10_UNITS[2] = {
         },
         {
           "type": "gap",
-          "q": "Une las frases en una sola oración. Leí las novelas de una escritora. La escritora vive en Lima. Empieza por «La escritora» y usa «cuyas».",
+          "q": "Leí las novelas de una escritora. La escritora vive en Lima. Empieza por «La escritora» y usa «cuyas».",
           "answers": [
             "La escritora cuyas novelas leí vive en Lima."
           ],
@@ -510,7 +510,7 @@ window.ISP10_UNITS[2] = {
         },
         {
           "type": "gap",
-          "q": "Une las frases en una sola oración. Necesito algo. Ese algo es practicar más. Empieza por «Lo que necesito» y usa «lo que».",
+          "q": "Necesito algo. Ese algo es practicar más. Empieza por «Lo que necesito» y usa «lo que».",
           "answers": [
             "Lo que necesito es practicar más."
           ],
@@ -518,7 +518,7 @@ window.ISP10_UNITS[2] = {
         },
         {
           "type": "gap",
-          "q": "Une las frases en una sola oración. Estudio en una biblioteca. La biblioteca abre los sábados. Empieza por «La biblioteca» y usa «donde».",
+          "q": "Estudio en una biblioteca. La biblioteca abre los sábados. Empieza por «La biblioteca» y usa «donde».",
           "answers": [
             "La biblioteca donde estudio abre los sábados."
           ],
@@ -526,7 +526,7 @@ window.ISP10_UNITS[2] = {
         },
         {
           "type": "gap",
-          "q": "Une las frases en una sola oración. Llegaste un día. Recuerdo aquel día. Empieza por «Recuerdo» y usa «en que».",
+          "q": "Llegaste un día. Recuerdo aquel día. Empieza por «Recuerdo» y usa «en que».",
           "answers": [
             "Recuerdo el día en que llegaste."
           ],
@@ -534,7 +534,7 @@ window.ISP10_UNITS[2] = {
         },
         {
           "type": "gap",
-          "q": "Une las frases en una sola oración. Explicas las reglas de una manera. Me gusta esa manera. Empieza por «Me gusta» y usa «como».",
+          "q": "Explicas las reglas de una manera. Me gusta esa manera. Empieza por «Me gusta» y usa «como».",
           "answers": [
             "Me gusta la manera como explicas las reglas."
           ],
@@ -542,7 +542,7 @@ window.ISP10_UNITS[2] = {
         },
         {
           "type": "gap",
-          "q": "Une las frases en una sola oración. Busco un profesor. Quiero que dé clases por Internet. Todavía no he encontrado a nadie. Empieza por «Busco» y usa «que».",
+          "q": "Busco un profesor. Quiero que dé clases por Internet. Todavía no he encontrado a nadie. Empieza por «Busco» y usa «que».",
           "answers": [
             "Busco un profesor que dé clases por Internet."
           ],
@@ -550,7 +550,7 @@ window.ISP10_UNITS[2] = {
         },
         {
           "type": "gap",
-          "q": "Une las frases en una sola oración. He encontrado un profesor. Da clases por Internet. Empieza por «He encontrado» y usa «que».",
+          "q": "He encontrado un profesor. Da clases por Internet. Empieza por «He encontrado» y usa «que».",
           "answers": [
             "He encontrado un profesor que da clases por Internet."
           ],
@@ -558,7 +558,7 @@ window.ISP10_UNITS[2] = {
         },
         {
           "type": "gap",
-          "q": "Une las frases en una sola oración. Hay treinta alumnos. Solo seis solicitaron una beca. Esos seis recibieron un correo. Empieza por «Los alumnos» y usa «que».",
+          "q": "Hay treinta alumnos. Solo seis solicitaron una beca. Esos seis recibieron un correo. Empieza por «Los alumnos» y usa «que».",
           "answers": [
             "Los alumnos que solicitaron una beca recibieron un correo."
           ],
@@ -566,7 +566,7 @@ window.ISP10_UNITS[2] = {
         },
         {
           "type": "gap",
-          "q": "Une las frases en una sola oración. Mi profesora se llama Ana. Ana nació en Quito. Ana nos visita mañana. Empieza por «Ana» y usa «que».",
+          "q": "Mi profesora se llama Ana. Ana nació en Quito. Ana nos visita mañana. Empieza por «Ana» y usa «que».",
           "answers": [
             "Ana, que nació en Quito, nos visita mañana."
           ],
@@ -574,7 +574,7 @@ window.ISP10_UNITS[2] = {
         },
         {
           "type": "gap",
-          "q": "Une las frases en una sola oración. Una persona llega primero. Esa persona abre la sala. Es una norma habitual. Empieza por «Quien» y usa «quien».",
+          "q": "Una persona llega primero. Esa persona abre la sala. Es una norma habitual. Empieza por «Quien» y usa «quien».",
           "answers": [
             "Quien llega primero abre la sala."
           ],
@@ -582,7 +582,7 @@ window.ISP10_UNITS[2] = {
         },
         {
           "type": "gap",
-          "q": "Une las frases en una sola oración. Estudiábamos juntos en una época. Recuerdo aquella época. Empieza por «Recuerdo» y usa «cuando». No repitas «época».",
+          "q": "Estudiábamos juntos en una época. Recuerdo aquella época. Empieza por «Recuerdo» y usa «cuando». No repitas «época».",
           "answers": [
             "Recuerdo cuando estudiábamos juntos."
           ],
