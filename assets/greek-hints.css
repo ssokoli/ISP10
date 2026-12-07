@@ -33,3 +33,20 @@
 .grammar-hint:hover,.grammar-hint[aria-expanded="true"] { color:#fff; background:#0a223a; }
 .greek-translation { overflow-wrap:anywhere; max-width:min(28rem,calc(100vw - 16px)); font-size:.95rem; line-height:1.55; }
 @media print { .grammar-hint { display:none; } }
+
+/* Unidad 2: building relative clauses step by step. */
+.relative-guide .relative-step{padding:16px;margin:14px 0;border:1px solid #d5dfe2;border-radius:10px;background:#fff;min-width:0}
+.relative-guide .relative-step-label{display:block;font-size:.78rem;font-weight:750;letter-spacing:.035em;color:#435963}
+.relative-guide .relative-step p{margin:8px 0;overflow-wrap:anywhere}
+.relative-guide .relative-arrow{color:#526a76;font-size:1.6rem;line-height:1;text-align:center}
+.relative-guide .relative-result{padding:12px;background:#f0f5f6;border-radius:6px}
+.relative-guide mark{padding:.06em .24em;border-radius:4px;color:#152e3b;font-weight:750}
+.relative-guide .relative-prep{background:#d7edf7}
+.relative-guide .relative-article{background:#f8e5bf}
+.relative-guide .relative-greek{font-size:.94rem;line-height:1.7;color:#3d5059}
+.relative-guide .relative-examples{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:16px}
+.relative-guide .relative-agreement{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:8px;padding:16px;background:#f3f5f2;border-radius:10px}
+.relative-guide .relative-agreement p{margin:0}
+.relative-guide .relative-detail{padding:16px;border:1px solid #cbd6db;border-radius:8px;margin:20px 0}
+.relative-guide .relative-detail summary{font-weight:700;cursor:pointer}
+@media(max-width:700px){.relative-guide .rule-split{grid-template-columns:1fr}.relative-guide .compare-card{padding:16px}.relative-guide .relative-step{padding:12px}}
