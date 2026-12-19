@@ -37,62 +37,90 @@ window.ISP10_UNITS[5] = {
         {
           "title": "Tener que y haber que",
           "items": [
-            9,
-            6,
-            11,
-            7,
-            10,
-            12,
-            8
+            {
+              "q": "Mis abuelos se veían obligados a ir al banco.",
+              "model": "Mis abuelos tenían que ir al banco.",
+              "ex": "El sujeto «mis abuelos» exige la tercera persona del plural. «Había que ir al banco» dejaría sin identificar a las personas obligadas a ir."
+            },
+            {
+              "q": "Antes era necesario reservar con antelación.",
+              "model": "Antes había que reservar con antelación.",
+              "ex": "La necesidad se presenta sin indicar quién reservaba."
+            },
+            {
+              "q": "¿Tú también necesitabas pedir permiso?",
+              "model": "¿Tú también tenías que pedir permiso?",
+              "ex": "La segunda persona del singular termina en -s."
+            },
+            {
+              "q": "Para entrar en la hemeroteca era preciso mostrar el carné.",
+              "model": "Para entrar en la hemeroteca había que mostrar el carné.",
+              "ex": "Se expresa un requisito general. También puedes empezar con «Había que mostrar el carné…»."
+            },
+            {
+              "q": "Yo necesitaba llevar monedas para llamar desde una cabina.",
+              "model": "Yo tenía que llevar monedas para llamar desde una cabina.",
+              "ex": "También puedes omitir «yo» si el contexto permite identificar a la persona que habla."
+            },
+            {
+              "q": "Mi hermana y yo nos veíamos obligados a compartir ordenador.",
+              "model": "Mi hermana y yo teníamos que compartir ordenador.",
+              "ex": "Mi hermana y yo equivale a nosotros o nosotras."
+            },
+            {
+              "q": "Era obligatorio hacer dos copias de cada solicitud.",
+              "model": "Había que hacer dos copias de cada solicitud.",
+              "ex": "Dos copias es el complemento de hacer. Haber que se mantiene en singular."
+            }
           ],
-          "instruction": "Completa los huecos con tener que o haber que en imperfecto de indicativo. Mantén el sujeto de cada frase de partida y conserva las construcciones impersonales."
+          "instruction": "Reformula cada oración con tener que o haber que. Escribe la frase completa en imperfecto de indicativo. Conserva el sujeto cuando lo haya y mantén las construcciones impersonales."
         },
         {
           "title": "Los significados de poder",
           "items": [
-            13,
-            14,
-            15,
-            16,
-            17,
-            18,
-            19
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
           ],
           "instruction": "¿Qué expresa la persona que habla en cada situación? Elige el valor de poder que corresponda."
         },
         {
           "title": "Deber y deber de",
           "items": [
-            20,
-            21,
-            22,
-            23,
-            24,
-            25
+            13,
+            14,
+            15,
+            16,
+            17,
+            18
           ],
           "instruction": "Completa cada hueco con el presente de deber, con o sin de. Sigue la distinción que hemos practicado entre obligación y suposición."
         },
         {
           "title": "La negación y el alcance de las normas",
           "items": [
-            26,
-            27,
-            28,
-            29,
-            30,
-            31
+            19,
+            20,
+            21,
+            22,
+            23,
+            24
           ],
           "instruction": "Elige la frase con una perífrasis modal que conserve el sentido del mensaje original."
         },
         {
           "title": "Un archivo de barrio · Comprensión lectora",
           "items": [
-            32,
-            33,
-            34,
-            35,
-            36,
-            37
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
           ],
           "intro": "<figure><b>Archivo fotográfico del barrio · Aviso a los vecinos</b><p>¿Guardas fotos de las calles del barrio? Antes pedíamos la dirección exacta de cada imagen. Ahora basta con indicar la zona. Cualquier vecino puede participar, aunque no sea socio.</p><p>Si nos traes los originales, los escaneamos y te los devolvemos en el momento. De lunes a viernes te atendemos sin cita. Los sábados, para entregar originales, hay que reservar hora. No podemos exponer en público imágenes de personas reconocibles sin su autorización.</p><b>Mensaje de Alba al archivo</b><p>En esta foto se ve la antigua estación. La <button type=\"button\" class=\"greek-hint\" data-greek=\"derribar un edificio: κατεδαφίζω ένα κτίριο\" aria-expanded=\"false\">derribaron</button> a finales de 1979, así que la foto debe de ser de antes de 1980. La mujer de la bicicleta puede ser mi tía. Voy a preguntárselo.</p></figure>",
           "instruction": "Lee el aviso y el mensaje de Alba. Responde a las preguntas según la información de los dos textos."
@@ -136,26 +164,74 @@ window.ISP10_UNITS[5] = {
         {
           "title": "Revisión de mensajes",
           "items": [
-            52,
-            53,
-            54,
-            55,
-            56,
-            57
+            {
+              "q": "Antes habían que hacer dos colas.",
+              "model": "Antes había que hacer dos colas.",
+              "ex": "Haber que es impersonal. Dos colas es el complemento de hacer."
+            },
+            {
+              "q": "Los vecinos tienen de solicitar una clave.",
+              "model": "Los vecinos tienen que solicitar una clave.",
+              "ex": "El enlace de tener que es que."
+            },
+            {
+              "q": "Mi hermano debe que renovar el permiso.",
+              "model": "Mi hermano debe renovar el permiso.",
+              "ex": "Para expresar obligación se prefiere debe sin preposición. También se admite debe de."
+            },
+            {
+              "q": "Mis padres tenía que desplazarse cada semana.",
+              "model": "Mis padres tenían que desplazarse cada semana.",
+              "ex": "El auxiliar concuerda con mis padres."
+            },
+            {
+              "q": "Podemos de consultar el archivo desde casa.",
+              "model": "Podemos consultar el archivo desde casa.",
+              "ex": "Poder se une directamente al infinitivo."
+            },
+            {
+              "q": "Para entrar en la sala habrán que mostrar las entradas.",
+              "model": "Para entrar en la sala habrá que mostrar las entradas.",
+              "ex": "El auxiliar impersonal va en singular también en futuro. Las entradas es el complemento de mostrar."
+            }
           ],
-          "instruction": "Corrige únicamente el fragmento tachado. Escribe en la casilla la forma correcta del mismo auxiliar con su enlace, si lo necesita. Mantén el tiempo verbal."
+          "instruction": "Localiza el error en cada perífrasis y escribe la oración completa corregida. Conserva el verbo auxiliar y el tiempo verbal."
         },
         {
           "title": "Del griego al español",
           "items": [
-            38,
-            39,
-            40,
-            41,
-            42,
-            43
+            {
+              "q": "Πρέπει να φύγω. Θα χάσω το τρένο.",
+              "model": "Tengo que irme. Voy a perder el tren.",
+              "ex": "También puedes decir «Debo irme. Voy a perder el tren». La primera persona identifica a quien debe marcharse."
+            },
+            {
+              "q": "Πρέπει να βρεθεί μια λύση.",
+              "model": "Hay que encontrar una solución.",
+              "ex": "«Se debe encontrar una solución» también deja sin identificar a quien ha de actuar."
+            },
+            {
+              "q": "Το φως είναι αναμμένο. Πρέπει να είναι στο σπίτι.",
+              "model": "La luz está encendida. Debe de estar en casa.",
+              "ex": "La luz es el indicio. «Debe estar en casa» también puede expresar una suposición."
+            },
+            {
+              "q": "Δεν χρειάζεται να κλείσεις ραντεβού.",
+              "model": "No tienes que pedir cita.",
+              "ex": "«No tienes que» expresa ausencia de obligación. «No puedes» cambiaría el significado."
+            },
+            {
+              "q": "Απαγορεύεται η φωτογράφιση των επισκεπτών.",
+              "model": "No se puede fotografiar a los visitantes.",
+              "ex": "También vale «No se pueden hacer fotos a los visitantes». En esta versión, pueden concuerda con fotos."
+            },
+            {
+              "q": "Μπορεί να έφυγαν νωρίτερα.",
+              "model": "Pueden haber salido antes.",
+              "ex": "«Pueden haberse ido antes» también expresa una conjetura sobre el pasado. «Pueden salir antes» podría interpretarse como un permiso."
+            }
           ],
-          "instruction": "Completa cada traducción con el auxiliar entre paréntesis en presente de indicativo. Incluye el enlace de la perífrasis cuando corresponda."
+          "instruction": "Traduce al español cada mensaje completo. Usa una perífrasis modal de infinitivo que conserve el sentido del original."
         },
         {
           "title": "Mediación del griego al español",
@@ -166,19 +242,19 @@ window.ISP10_UNITS[5] = {
               "ex": "Conserva el contraste temporal. La gestión por internet se ofrece como posibilidad."
             },
             {
-              "q": "Δεν χρειάζεται να το τυπώσεις, αλλά πρέπει να το υπογράψεις ηλεκτρονικά.",
-              "model": "No tienes que imprimirlo, pero tienes que firmarlo electrónicamente.",
-              "ex": "También puedes decir «No tienes que imprimirlo, pero sí debes firmarlo electrónicamente». La primera acción se puede omitir y la segunda es obligatoria."
+              "q": "Δεν χρειάζεται να τυπώσεις το έντυπο, αλλά πρέπει να το υπογράψεις ηλεκτρονικά.",
+              "model": "No tienes que imprimir el formulario, pero sí debes firmarlo electrónicamente.",
+              "ex": "La impresión es opcional. Para la firma también puedes decir «pero tienes que firmarlo electrónicamente»."
             },
             {
-              "q": "Η φωτογραφία πρέπει να είναι παλιά. Κοίτα τα αυτοκίνητα.",
-              "model": "La foto debe de ser antigua. Fíjate en los coches.",
-              "ex": "Los coches sirven de indicio. También cabe «La foto debe ser antigua»."
+              "q": "Το μουσείο πρέπει να έχει κλείσει για σήμερα. Δεν βλέπω κανέναν μέσα.",
+              "model": "El museo debe de haber cerrado por hoy. No veo a nadie dentro.",
+              "ex": "La falta de gente es el indicio. «Debe de haber cerrado» expresa una suposición sobre algo que ya ha ocurrido."
             },
             {
               "q": "Μπορείς να φέρεις τη φωτογραφία χωρίς να τη σαρώσεις. Αν έρθεις το Σάββατο με το πρωτότυπο, πρέπει να κλείσεις ραντεβού.",
               "model": "Puedes traer la foto sin escanear. Si vienes el sábado con el original, tienes que pedir cita.",
-              "ex": "Comprueba que diferencias una opción y un requisito, y que mantienes la condición del sábado."
+              "ex": "La entrega sin escanear es una opción. La cita es un requisito solo en el caso indicado."
             },
             {
               "q": "Με την τηλεργασία μπορείς να οργανώσεις καλύτερα τον χρόνο σου, αλλά μερικές φορές πρέπει να απαντάς σε κλήσεις εκτός ωραρίου.",
@@ -196,14 +272,14 @@ window.ISP10_UNITS[5] = {
         {
           "title": "Autoevaluación",
           "items": [
-            44,
-            45,
-            46,
-            47,
-            48,
-            49,
-            50,
-            51
+            31,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38
           ],
           "instruction": "Elige una respuesta para cada pregunta. Ten en cuenta tanto la forma de la perífrasis como su significado en contexto."
         }
@@ -274,62 +350,6 @@ window.ISP10_UNITS[5] = {
           ],
           "answer": 2,
           "ex": "Tener está en infinitivo. La forma conjugada de la oración es agobia."
-        },
-        {
-          "q": "Antes era necesario reservar con antelación. → Antes ___ reservar con antelación.",
-          "type": "fill",
-          "answers": [
-            "había que"
-          ],
-          "ex": "La necesidad se presenta sin indicar quién reservaba."
-        },
-        {
-          "q": "Para revelar un carrete era preciso esperar varios días. → Para revelar un carrete ___ esperar varios días.",
-          "type": "fill",
-          "answers": [
-            "había que"
-          ],
-          "ex": "El tiempo de espera se presenta como una condición general."
-        },
-        {
-          "q": "Era obligatorio hacer dos copias de cada solicitud. → ___ hacer dos copias de cada solicitud.",
-          "type": "fill",
-          "answers": [
-            "había que"
-          ],
-          "ex": "Dos copias es el complemento de hacer. Haber que se mantiene en singular."
-        },
-        {
-          "q": "Mis abuelos se veían obligados a ir al banco. → Mis abuelos ___ ir al banco.",
-          "type": "fill",
-          "answers": [
-            "tenían que"
-          ],
-          "ex": "Mis abuelos exige la tercera persona del plural."
-        },
-        {
-          "q": "Yo necesitaba llevar el carné a la biblioteca. → Yo ___ llevar el carné a la biblioteca.",
-          "type": "fill",
-          "answers": [
-            "tenía que"
-          ],
-          "ex": "El sujeto yo requiere la primera persona del singular."
-        },
-        {
-          "q": "¿Tú también necesitabas pedir permiso? → ¿Tú también ___ pedir permiso?",
-          "type": "fill",
-          "answers": [
-            "tenías que"
-          ],
-          "ex": "La segunda persona del singular termina en -s."
-        },
-        {
-          "q": "Mi hermana y yo nos veíamos obligados a compartir ordenador. → Mi hermana y yo ___ compartir ordenador.",
-          "type": "fill",
-          "answers": [
-            "teníamos que"
-          ],
-          "ex": "Mi hermana y yo equivale a nosotros o nosotras."
         },
         {
           "q": "«Puedes usar mi ordenador si quieres».",
@@ -602,55 +622,6 @@ window.ISP10_UNITS[5] = {
           "ex": "Alba no da por segura la identidad de la mujer."
         },
         {
-          "type": "fill",
-          "q": "Πρέπει να φύγω. Θα χάσω το τρένο. → ___ irme. Voy a perder el tren. (tener, yo)",
-          "answers": [
-            "tengo que"
-          ],
-          "ex": "La primera persona indica quién necesita irse."
-        },
-        {
-          "type": "fill",
-          "q": "Πρέπει να βρεθεί μια λύση. → ___ encontrar una solución. (haber, impersonal)",
-          "answers": [
-            "hay que"
-          ],
-          "ex": "La frase expresa una necesidad sin identificar a la persona que debe actuar."
-        },
-        {
-          "type": "fill",
-          "q": "Το φως είναι αναμμένο. Πρέπει να είναι στο σπίτι. → La luz está encendida. ___ estar en casa. (deber, él)",
-          "answers": [
-            "debe de",
-            "debe"
-          ],
-          "ex": "La luz permite hacer una suposición. En este uso practicamos debe de."
-        },
-        {
-          "type": "fill",
-          "q": "Δεν χρειάζεται να κλείσεις ραντεβού. → No ___ pedir cita. (tener, tú)",
-          "answers": [
-            "tienes que"
-          ],
-          "ex": "Δεν χρειάζεται expresa ausencia de obligación."
-        },
-        {
-          "type": "fill",
-          "q": "Απαγορεύεται η φωτογράφιση των επισκεπτών. → Aquí no se ___ fotografiar a los visitantes. (poder)",
-          "answers": [
-            "puede"
-          ],
-          "ex": "La prohibición se expresa con no poder. En esta construcción impersonal con se, el auxiliar va en singular."
-        },
-        {
-          "type": "fill",
-          "q": "Μπορεί να έφυγαν νωρίτερα. → ___ haber salido antes. (poder, ellos)",
-          "answers": [
-            "pueden"
-          ],
-          "ex": "Pueden haber salido expresa una posibilidad anterior al momento en que se habla."
-        },
-        {
           "type": "choice",
           "q": "«Debe de haber una avería». ¿Qué significa aquí haber?",
           "options": [
@@ -737,85 +708,6 @@ window.ISP10_UNITS[5] = {
           ],
           "answer": 0,
           "ex": "No se pueden compartir contraseñas expresa una prohibición en este contexto."
-        },
-        {
-          "type": "fill",
-          "q": "Antes habían que hacer dos colas.",
-          "segments": [
-            "Antes ",
-            "habían que",
-            " hacer dos colas."
-          ],
-          "answers": [
-            "había que"
-          ],
-          "ex": "Haber que es impersonal. Dos colas es el complemento de hacer."
-        },
-        {
-          "type": "fill",
-          "q": "Los vecinos tienen de solicitar una clave.",
-          "segments": [
-            "Los vecinos ",
-            "tienen de",
-            " solicitar una clave."
-          ],
-          "answers": [
-            "tienen que"
-          ],
-          "ex": "El enlace de tener que es que."
-        },
-        {
-          "type": "fill",
-          "q": "Mi hermano debe que renovar el permiso.",
-          "segments": [
-            "Mi hermano ",
-            "debe que",
-            " renovar el permiso."
-          ],
-          "answers": [
-            "debe",
-            "debe de"
-          ],
-          "ex": "Para expresar obligación se prefiere debe sin preposición. También se admite debe de."
-        },
-        {
-          "type": "fill",
-          "q": "Mis padres tenía que desplazarse cada semana.",
-          "segments": [
-            "Mis padres ",
-            "tenía que",
-            " desplazarse cada semana."
-          ],
-          "answers": [
-            "tenían que"
-          ],
-          "ex": "El auxiliar concuerda con mis padres."
-        },
-        {
-          "type": "fill",
-          "q": "Podemos de consultar el archivo desde casa.",
-          "segments": [
-            "",
-            "Podemos de",
-            " consultar el archivo desde casa."
-          ],
-          "answers": [
-            "podemos"
-          ],
-          "ex": "Poder se une directamente al infinitivo."
-        },
-        {
-          "type": "fill",
-          "q": "Para entrar en la sala habrán que mostrar las entradas.",
-          "segments": [
-            "Para entrar en la sala ",
-            "habrán que",
-            " mostrar las entradas."
-          ],
-          "answers": [
-            "habrá que"
-          ],
-          "ex": "El auxiliar impersonal va en singular también en futuro. Las entradas es el complemento de mostrar."
         }
       ]
     }
@@ -840,46 +732,56 @@ window.ISP10_UNITS[5] = {
       const title=add(box,'summary',(i+1)+'. '+g.title),mark=add(title,'span',d.marks[i]||'','mark');
       add(box,'p',g.instruction,'task');
       if(g.intro)box.insertAdjacentHTML('beforeend',g.intro);
-      if(open)add(box,'p','Al comparar tu respuesta con el modelo, comprueba que has usado la perífrasis adecuada y que has conservado el significado. La redacción puede variar.','note');
-      const f=add(box,'form'), fields=g.items.map((item,j)=>{
+            const f=add(box,'form'), fields=g.items.map((item,j)=>{
         const q=open?item:p.questions[item],k=i+'-'+j, field=add(f,'fieldset');
         const legend=add(field,'legend',(j+1)+'. ');
-        if(q.segments){legend.append(q.segments[0]);add(legend,'del',q.segments[1]);legend.append(q.segments[2]);}else legend.append(q.q);
+        legend.append(q.q);
         const val=open?state.writings[key+k]:d.answers[k];
         if(q.options)q.options.forEach((opt,n)=>{
           const label=add(field,'label'),a=add(label,'input');a.type='radio';a.name=k;a.value=String(n);
           a.checked=val===a.value;label.append(' '+opt);
         });else{
           const a=add(field,open?'textarea':'input');a.name=k;a.setAttribute('aria-label','Respuesta '+(j+1));
-          if(open)a.rows=3;else a.type='text';a.value=val||'';
+          if(open){a.rows=i===9?3:2;a.spellcheck=false;}else a.type='text';a.value=val||'';
         }
         const out=add(field,'output');
         field.oninput=e=>{
-          if(open)state.writings[key+k]=e.target.value;else d.answers[k]=e.target.value;
-          out.textContent='';delete d.checked[i];status.textContent='';save();
+          if(open){state.writings[key+k]=e.target.value;
+            const written=fields.filter(x=>f.elements.namedItem(x.k).value.trim()).length;
+            mark.textContent=d.marks[i]=written+' de '+fields.length+' respuestas escritas'+(d.seen?.[i]?' · Soluciones consultadas':'');
+          }else d.answers[k]=e.target.value;
+          if(!open)out.textContent='';delete d.checked[i];status.textContent='';save();
         };
         return {q,k,out};
       });
-      add(f,'button',open?'Ver respuestas modelo':'Corregir respuestas','go');
+      const action=add(f,'button',open?'Ver soluciones':'Corregir respuestas','go');
+      if(open)action.setAttribute('aria-expanded','false');
+      if(open)box.addEventListener('toggle',()=>{if(!box.open&&action.getAttribute('aria-expanded')==='true')review(false)});
             const status=add(f,'p','','note');status.setAttribute('role','status');
       function review(restore){
+        if(open){
+          const hide=action.getAttribute('aria-expanded')==='true';
+          action.setAttribute('aria-expanded',String(!hide));
+          action.textContent=hide?'Ver soluciones':'Ocultar soluciones';
+          if(hide){fields.forEach(({out})=>out.replaceChildren());status.textContent='';return}
+        }
         let count=0,score=0;
         fields.forEach(({q,k,out})=>{
           const v=f.elements.namedItem(k).value.trim();
           if(v)count++;
-          if(open){out.textContent='Una solución posible: '+q.model+' '+q.ex;return}
+          if(open){out.replaceChildren();add(out,'strong',q.model);add(out,'div',q.ex);return}
           if(!v){out.textContent='Sin responder.';return}
           const ok=checkAnswer(q,v);if(ok)score++;
-          const sol=q.segments?q.segments[0]+q.answers[0]+q.segments[2]:q.answers?q.q.split('→').pop().trim().replace('___',q.answers[0]).replace(/\s*\([^)]*\)$/,''):solution(q);
+          const sol=q.answers?q.q.split('→').pop().trim().replace('___',q.answers[0]).replace(/\s*\([^)]*\)$/,''):solution(q);
           const corrected=sol.charAt(0).toUpperCase()+sol.slice(1);
-          out.textContent=(ok?'Correcto. ':'')+(!ok||q.segments?'Solución: '+corrected+(/[.!?]$/.test(corrected)?' ':'. '):'')+q.ex;
+          out.textContent=(ok?'Correcto. ':'')+(!ok?'Solución: '+corrected+(/[.!?]$/.test(corrected)?' ':'. '):'')+q.ex;
         });
         const total=fields.length;
-        status.textContent=open?'Respuestas escritas: '+count+' de '+total+'. Modelos disponibles junto a cada respuesta.':'Aciertos: '+score+' de '+count+' respuestas. Sin responder: '+(total-count)+'.';
+        status.textContent=open?'Respuestas escritas: '+count+' de '+total+'. Compara tus respuestas con las soluciones.':'Aciertos: '+score+' de '+count+' respuestas. Sin responder: '+(total-count)+'.';
         if(restore)return;
-        d.checked[i]=true;
+        d.checked[i]=true;if(open){d.seen??={};d.seen[i]=true;}
         if(open||count){
-          d.marks[i]=mark.textContent=open?'Modelos consultados · '+count+' de '+total+' respuestas escritas':'Último intento: '+score+'/'+count+(count<total?' · '+count+' de '+total+' contestadas':'');
+          d.marks[i]=mark.textContent=open?'Soluciones consultadas · '+count+' de '+total+' respuestas escritas':'Último intento: '+score+'/'+count+(count<total?' · '+count+' de '+total+' contestadas':'');
           if(!open&&count===total){
             d.scores??={};d.scores[i]=score;
             const closed=p.groups.filter(x=>typeof x.items[0]==='number');
@@ -893,7 +795,7 @@ window.ISP10_UNITS[5] = {
         save();
       }
       f.onsubmit=e=>{e.preventDefault();review(false)};
-      if(d.checked[i])review(true);
+      if(!open&&d.checked[i])review(true);
     });
   };
 })(window.ISP10_UNITS[5].pages['perifrasis-modales']);
