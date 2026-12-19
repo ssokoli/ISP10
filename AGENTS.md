@@ -25,14 +25,17 @@ Usar estas referencias como punto de partida y cotejarlas con los archivos actua
 - Escribir en español con tono universitario, claro y accesible. Usar títulos descriptivos, precisos y naturales. Suprimir redundancias, etiquetas superfluas, estadísticas decorativas y reclamos promocionales.
 - Verificar las explicaciones y la terminología en fuentes fiables, especialmente la RAE, el Instituto Cervantes y bibliografía lingüística griega. Evitar simplificaciones engañosas, calcos y equivalencias inventadas.
 - Incorporar dificultades específicas de grecoparlantes en ejemplos, alternativas de respuesta y comentarios de corrección. Considerar el contexto antes de asignar una equivalencia a πρέπει να o μπορώ να. Reservar las aclaraciones en griego para burbujas realmente necesarias.
-- Tachar los ejemplos incorrectos y acompañarlos de su corrección. Distinguir error, variante admisible y diferencia de registro. Usar tablas, esquemas, gráficos y ejemplos contextualizados cuando faciliten la comprensión.
+- En la teoría, tachar los ejemplos incorrectos y acompañarlos de su corrección. En los ejercicios de detección de errores, presentar la frase sin marcas que delaten el error. Distinguir error, variante admisible y diferencia de registro. Usar tablas, esquemas, gráficos y ejemplos contextualizados cuando faciliten la comprensión.
 
 ## Actividades y autonomía
 
 - Crear actividades originales de nivel B2 con instrucciones suficientes para trabajar de manera autónoma. Reutilizar los mecanismos de interacción y corrección existentes.
 - Resolver cada ítem antes de publicarlo. Probar las respuestas válidas, las variantes posibles y los errores previsibles. Si hay varias soluciones legítimas, admitirlas todas o precisar el contexto. Si la respuesta es abierta, ofrecer criterios de revisión en lugar de exigir una coincidencia literal.
 - Explicar por qué funciona cada solución en ese contexto. Distinguir una respuesta gramatical que no cumple la consigna de una forma incorrecta.
-- En producción escrita, explicar cómo usar las casillas, descargar el texto y enviarlo por correo a la tutora, sin indicar una dirección. En producción oral, indicar que se puede grabar un mensaje de audio en Viber y enviárselo a la tutora.
+- Formular una sola consigna breve por ejercicio. Al resolver cada ítem desde la perspectiva del estudiante, comprobar que exige una decisión lingüística y que la numeración, el orden y las pistas no revelan la solución.
+- En reformulaciones, correcciones y traducciones, pedir frases completas sin anticipar fragmentos de la respuesta. Reservar los huecos para la práctica específica de formas. Si se pide una estructura, todas las soluciones deben utilizarla y conservar el sentido. No limitar la producción para facilitar la autocorrección.
+- Seguir el diseño de 5.1 desde la unidad 5. Usar Segoe UI, la paleta del EAP, recuadros con funciones diferenciadas y ayudas griegas al pasar el ratón o tocar, solo para conceptos B2 y léxico difícil. Mantener desplegables, progreso y una corrección por ejercicio. En respuestas abiertas breves, ofrecer «Ver soluciones» con modelos comentados ocultos inicialmente, sin pedir envíos a la tutora.
+- En tareas independientes de producción escrita extensa, explicar cómo usar las casillas, descargar el texto y enviarlo por correo a la tutora, sin indicar una dirección. En producción oral, indicar que se puede grabar un mensaje de audio en Viber y enviárselo a la tutora.
 
 ## Desarrollo y publicación
 
