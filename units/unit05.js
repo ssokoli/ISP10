@@ -20,7 +20,7 @@ window.ISP10_UNITS[5] = {
   ],
   "pages": {
     "perifrasis-modales": {
-      "blocks": "<style>#main[data-unit=\"5\"] .chapter-meta{display:none}\n#main[data-unit=\"5\"]:has(.u51) .page-title{font:normal clamp(32px,4vw,49px)/1.14 Georgia,serif;color:#0a223a}\n#main[data-unit=\"5\"] .u51{font:19px/1.58 Georgia,serif;color:#0a223a;max-width:820px;margin:auto}\n#main .u51 section{padding:24px 0;border-bottom:1px solid #bdcad7}\n#main .u51 h2{font:normal 29px/1.2 Georgia,serif;margin:0 0 16px}\n#main .u51 h3,#main .u51 legend{font:bold 19px/1.4 Georgia,serif;margin:18px 0 8px}\n#main .u51 p,#main .u51 label,#main .u51 td{font:inherit;color:inherit;margin:12px 0}\n#main .u51 .def,#main .u51 figure,#main .u51 .parts{background:white;border:1px solid #bdcad7;margin:20px 0;padding:18px}\n#main .u51 .def{background:#edf3f9;border:0;border-left:4px solid #0a223a}\n#main .u51 :is(.def>b,figure>b,.parts strong,summary,.go){display:block;font:bold 16px/1.4 Arial,sans-serif}\n#main .u51 :is(.foot,small,.phrase span,output,.mark,.note){font:15px/1.5 Arial,sans-serif;color:#364f65}\n#main .u51 :is(figure>b,.phrase strong,sup,.mark,a){color:#a20d6e}\n#main .u51 .phrase,#main .u51 .parts{display:flex;gap:12px}\n#main .u51 .phrase span{flex:1;text-align:center}\n#main .u51 .phrase strong{display:block;font:normal clamp(21px,3vw,30px) Georgia;border-bottom:1px solid;padding:7px 0}\n#main .u51 .parts>div{flex:1;min-width:0}\n#main .u51 .parts>div+div{border-left:1px solid #bdcad7;padding-left:14px}\n#main .u51 .parts p{font-style:italic}\n#main .u51 table{width:100%;font-size:17px;border-collapse:collapse;table-layout:fixed}\n#main .u51 :is(th,td){display:table-cell;text-align:left;overflow-wrap:anywhere;vertical-align:top;padding:10px;border-bottom:1px solid #bdcad7}\n#main .u51 th{font:bold 16px/1.4 Arial,sans-serif;background:#edf3f9}\n#main .u51 summary{display:list-item;cursor:pointer;padding:15px 0}\n#main .u51 details{border-top:1px solid #bdcad7}\n#main .u51 .mark{display:block;padding-left:19px}\n#main .u51 fieldset{margin:18px 0;padding:0;border:0;min-width:0}\n#main .u51 legend{padding:0;max-width:100%}\n#main .u51 label{display:block;cursor:pointer;margin:4px 0}\n#main .u51 input{accent-color:#b00f77}\n#main .u51 :is(input[type=text],textarea){width:100%;max-width:100%;font:inherit;border:1px solid #57728a;padding:7px;background:white}\n#main .u51 input[type=text]{max-width:360px}\n#main .u51 output{display:block;margin:6px 0;border-left:3px solid #b00f77;padding-left:10px}\n#main .u51 output:empty{display:none}\n#main .u51 .go{display:inline-block;background:#b00f77;color:white;border:0;padding:10px 15px;cursor:pointer;margin:0 10px 18px 0}\n#main .u51 .save{background:#0a223a}\n@media(max-width:720px){#main .u51 .parts{display:block}#main .u51 .parts>div+div{border:0;border-top:1px solid #bdcad7;padding:12px 0 0;margin-top:12px}#main .u51 :is(td,th){padding:6px;font-size:15px}#main .u51 .phrase span{font-size:13px}#main .u51 figure{padding:11px}}\n@media print{#main .u51 details::details-content{content-visibility:visible}#main .u51 .go{display:none}#main .u51 fieldset{break-inside:avoid}}\n#main .u51 .gridwrap{overflow-x:auto;max-width:100%}\n#main .u51 .gridwrap table{display:table;margin:0;width:100%;min-width:420px}\n#main .u51 .gridwrap tr{display:table-row}\n#main .u51 .gridwrap :is(td,th){display:table-cell}\n#main .u51 .gridwrap thead{display:table-header-group}\n#main .u51 .gridwrap tbody{display:table-row-group}\n#main .u51 p.task{background:#edf3f9;border-left:3px solid #0a223a;padding:12px 16px;margin:6px 0 20px}\n#main .u51 #practica legend{font-weight:normal}\n#main .u51 .gridwrap:focus-visible{outline:2px solid #b00f77;outline-offset:-2px}</style><div class=\"u51\"><section id=\"s1\"><h2>Estructura de las perífrasis verbales <button type=\"button\" class=\"greek-hint grammar-hint\" data-greek=\"Ρηματική περίφραση: στην ισπανική γραμματική, συνδυασμός βοηθητικού ρήματος και μη προσωπικού ρηματικού τύπου που λειτουργούν ως ενιαίο ρηματικό σύνολο. Δεν αντιστοιχεί απαραίτητα σε ίδια συντακτική δομή στα ελληνικά.\" aria-label=\"Explicación en griego\" aria-expanded=\"false\">ΕΛ</button></h2><div class=\"def\"><b>Definición</b>Una perífrasis verbal es una construcción en la que un verbo auxiliar y una forma no personal de otro verbo funcionan conjuntamente como un solo núcleo verbal.</div><p>En <i>Tengo que estudiar</i>, el auxiliar <i>tengo</i> está en primera persona del singular del presente de indicativo. La perífrasis expresa necesidad. El verbo principal, <i>estudiar</i>, nombra la acción.</p><figure><b>Ejemplo</b><div class=\"phrase\"><span><strong>Tengo</strong>Verbo auxiliar</span><span><strong>que</strong>Enlace</span><span><strong>estudiar</strong>Verbo principal</span></div></figure><p>En <i>tenía que estudiar</i> y <i>tendré que estudiar</i> cambia el tiempo del auxiliar. El enlace <i>que</i> y el infinitivo <i>estudiar</i> se mantienen.</p><p>El auxiliar también puede aparecer en infinitivo, como en <i>Me agobia <b>tener que</b> mudarme</i>. En esta lección trabajaremos con perífrasis cuyo verbo principal está en infinitivo.</p></section>\n<section id=\"s2\"><h2>Clasificación</h2><p>Compara <i>Tengo que salir</i>, <i>Puedo salir</i> y <i>Debe de haber salido</i>. ¿Quién necesita salir? ¿Quién tiene permiso? ¿En qué caso intenta alguien explicar una ausencia?</p><div class=\"parts\"><div><strong>Obligación y necesidad</strong><p>tener que · deber · haber que</p><small>Tengo que salir.</small></div><div><strong>Capacidad, permiso y posibilidad</strong><p>poder</p><small>Puedo salir.</small></div><div><strong>Suposición o probabilidad</strong><p>deber de · tener que</p><small>Debe de estar en casa.</small></div></div><p>La misma expresión puede cambiar de sentido según el contexto. En <i>Tienes que traer el original</i> se exige algo. En <i>Tiene que ser un error</i> se llega a una conclusión.</p></section>\n<section id=\"s3\"><h2>Obligación y necesidad</h2><div><div class=\"gridwrap\" tabindex=\"0\"><table><thead><tr><th scope=\"col\">Perífrasis</th><th scope=\"col\">Uso</th><th scope=\"col\">Ejemplo</th></tr></thead><tbody><tr><td><b>tener que + infinitivo</b></td><td>Obligación o necesidad</td><td>Tengo que renovar el pasaporte.</td></tr><tr><td><b>deber + infinitivo</b></td><td>Obligación, deber o recomendación</td><td>Debes respetar las normas.</td></tr><tr><td><b>haber que + infinitivo</b></td><td>Necesidad u obligación impersonal</td><td>Hay que proteger el medioambiente.</td></tr></tbody></table></div></div><details><summary>Ampliación · Haber de</summary><p><i>Hemos de encontrar una solución</i> equivale aquí a <i>Tenemos que encontrar una solución</i>. La primera formulación suele sonar más formal.</p></details><h3>Obligación personal e impersonal <button type=\"button\" class=\"greek-hint grammar-hint\" data-greek=\"Η σύνταξη haber que + απαρέμφατο είναι απρόσωπη: δεν έχει γραμματικό υποκείμενο. Αντίθετα, στο tenemos que reciclar το υποκείμενο είναι το nosotros (εμείς), ακόμη κι αν δεν εκφέρεται.\" aria-label=\"Explicación en griego\" aria-expanded=\"false\">ΕΛ</button></h3><div class=\"parts\"><div><strong>Personal</strong><p><b>Tenemos que</b> reciclar.</p><small>Nosotros debemos hacerlo.</small></div><div><strong>Impersonal</strong><p><b>Hay que</b> reciclar.</p><small>No se especifica quién debe hacerlo.</small></div></div><p>Haber que se usa en tercera persona del singular, también en otros tiempos:</p><div><div class=\"gridwrap\" tabindex=\"0\"><table><thead><tr><th scope=\"col\">Presente</th><th scope=\"col\">Pasado</th><th scope=\"col\">Futuro</th><th scope=\"col\">Condicional</th></tr></thead><tbody><tr><td>Hay que estudiar.</td><td>Había que estudiar.</td><td>Habrá que estudiar.</td><td>Habría que estudiar.</td></tr></tbody></table></div></div><h3>Tener que y deber</h3><div class=\"parts\"><div><strong>Necesidad circunstancial</strong><p>Tengo que madrugar porque mi avión sale a las siete.</p><small>La situación exige madrugar.</small></div><div><strong>Deber o responsabilidad</strong><p>Debemos respetar los derechos de los demás.</p><small>Se destaca una responsabilidad.</small></div></div><p>Estos matices no son reglas absolutas: ambas construcciones pueden expresar obligación y a menudo son intercambiables.</p></section>\n<section id=\"s4\"><h2>Capacidad, permiso, posibilidad y probabilidad</h2><div><div class=\"gridwrap\" tabindex=\"0\"><table><thead><tr><th scope=\"col\">Construcción</th><th scope=\"col\">Valor</th><th scope=\"col\">Ejemplo</th></tr></thead><tbody><tr><td>poder + infinitivo</td><td>Capacidad</td><td>Puede hablar cinco idiomas.</td></tr><tr><td>poder + infinitivo</td><td>Permiso</td><td>Puedes salir antes.</td></tr><tr><td>poder + infinitivo</td><td>Posibilidad</td><td>Puede llover esta tarde.</td></tr><tr><td>deber de + infinitivo</td><td>Suposición</td><td>Debe de estar en casa.</td></tr></tbody></table></div></div><h3>Comparación de significados</h3><p>Ana no contesta al teléfono. ¿Qué diferencia hay entre estas tres explicaciones?</p><div class=\"parts\"><div><strong>Afirmación</strong><p>Ana está trabajando.</p><small>El hablante presenta la información como cierta.</small></div><div><strong>Suposición</strong><p>Ana debe de estar trabajando.</p><small>El hablante deduce que está trabajando.</small></div><div><strong>Posibilidad</strong><p>Ana puede estar trabajando.</p><small>El hablante contempla una explicación posible.</small></div></div><p>Estas expresiones no corresponden a porcentajes fijos de certeza.</p></section>\n<section id=\"s5\"><h2>Deber y deber de <button type=\"button\" class=\"greek-hint grammar-hint\" data-greek=\"Το «πρέπει να» μπορεί να δηλώνει υποχρέωση ή εκτίμηση. Για την υποχρέωση προτιμάμε το deber και για την εκτίμηση το deber de.\" aria-label=\"Explicación en griego\" aria-expanded=\"false\">ΕΛ</button></h2><p>Para expresar una obligación, usa <b>deber</b>. Para hacer una suposición, usa <b>deber de</b>.<sup>*</sup></p><div class=\"parts\"><div><strong>Obligación · deber + infinitivo</strong><p>Son las ocho. Ana <b>debe abrir</b> la tienda.</p><small>Es su responsabilidad. Hoy le toca a ella.</small></div><div><strong>Suposición · deber de + infinitivo</strong><p>Hay luz dentro. Ana <b>debe de estar</b> en la tienda.</p><small>La luz me hace pensar que está allí.</small></div></div><p class=\"foot\">* El <a href=\"https://www.rae.es/dpd/deber\">Diccionario panhispánico de dudas</a> (2.ª edición, 2025) recoge ambos usos para las dos formas. También se dice <i>Debe estar en la tienda</i> para expresar una suposición. El uso de <i>deber de</i> para expresar obligación es mucho menos frecuente.</p><figure><b>Una suposición sobre el pasado</b><p>La tienda está a oscuras. Ana <b>debe de haber salido</b>.</p><p>También puedes decir <i>Puede que Ana ya haya salido</i>. En ambos casos supones que la salida ya se ha producido.</p></figure></section>\n<section id=\"s6\"><h2>Contraste con el griego</h2><p>En griego, πρέπει να puede expresar obligación o probabilidad; μπορεί να puede expresar capacidad o posibilidad. En español, el contexto orienta la elección de la construcción.</p><div><div class=\"gridwrap\" tabindex=\"0\"><table><thead><tr><th scope=\"col\">Griego</th><th scope=\"col\">Español</th><th scope=\"col\">Valor</th></tr></thead><tbody><tr><td>Πρέπει να μελετήσεις.</td><td>Tienes que estudiar.</td><td>Obligación</td></tr><tr><td>Πρέπει να σέβεσαι τους άλλους.</td><td>Debes respetar a los demás.</td><td>Deber</td></tr><tr><td>Πρέπει να είναι στο σπίτι.</td><td>Debe de estar en casa.</td><td>Probabilidad</td></tr><tr><td>Μπορεί να είναι στο σπίτι.</td><td>Puede estar en casa.</td><td>Posibilidad</td></tr><tr><td>Μπορεί να κολυμπήσει.</td><td>Puede nadar.</td><td>Capacidad</td></tr></tbody></table></div></div></section>\n<section id=\"s7\"><h2>La negación</h2><div><div class=\"gridwrap\" tabindex=\"0\"><table><thead><tr><th scope=\"col\">Enunciado</th><th scope=\"col\">Interpretación habitual</th></tr></thead><tbody><tr><td>Tienes que venir.</td><td>Es necesario venir.</td></tr><tr><td>No tienes que venir.</td><td>No es necesario venir.</td></tr><tr><td>No debes venir.</td><td>No es aconsejable venir o existe una obligación de no venir.</td></tr><tr><td>No puedes venir.</td><td>No tienes permiso o no te resulta posible venir.</td></tr><tr><td>Tienes que evitar venir.</td><td>Es necesario que evites venir.</td></tr></tbody></table></div></div><h3>Ausencia de obligación y prohibición <button type=\"button\" class=\"greek-hint grammar-hint\" data-greek=\"No tienes que entrar = Δεν χρειάζεται να μπεις. No puedes entrar = Δεν επιτρέπεται να μπεις, όταν μιλάμε για απαγόρευση. Δεν είναι το ίδιο.\" aria-label=\"Explicación en griego\" aria-expanded=\"false\">ΕΛ</button></h3><div class=\"parts\"><div><strong>Ausencia de obligación</strong><p>No tienes que entrar.</p><small>Puedes entrar si quieres, siempre que esté permitido.</small></div><div><strong>Prohibición</strong><p>No puedes entrar.</p><small>En un contexto de permiso, está prohibido entrar.</small></div></div><p>No poder también puede expresar imposibilidad física o circunstancial.</p></section>\n<section id=\"s8\"><h2>Errores frecuentes</h2><div><div class=\"gridwrap\" tabindex=\"0\"><table><thead><tr><th scope=\"col\">Incorrecto</th><th scope=\"col\">Correcto</th><th scope=\"col\">Explicación</th></tr></thead><tbody><tr><td><del>Tengo de estudiar.</del></td><td><strong>Tengo que estudiar.</strong></td><td>Tener exige que en esta perífrasis.</td></tr><tr><td><del>Debo que trabajar.</del></td><td><strong>Debo trabajar.</strong></td><td>Deber no admite que como enlace; puede construirse directamente con el infinitivo o con de.</td></tr><tr><td><del>Podemos de salir.</del></td><td><strong>Podemos salir.</strong></td><td>Poder no lleva enlace.</td></tr><tr><td><del>Hay que estudiamos.</del></td><td><strong>Hay que estudiar.</strong></td><td>Después de hay que va un infinitivo.</td></tr><tr><td><del>Habían que buscar soluciones.</del></td><td><strong>Había que buscar soluciones.</strong></td><td>Haber que es impersonal.</td></tr></tbody></table></div></div></section></div>",
+      "blocks": "<style>#main[data-unit=\"5\"] .chapter-meta{display:none}\n#main[data-unit=\"5\"]:has(.u51) .page-title{font:600 clamp(32px,4vw,49px)/1.14 \"Segoe UI\",Arial,sans-serif;color:#0a223a}\n#main[data-unit=\"5\"] .u51{font:18px/1.65 \"Segoe UI\",Arial,sans-serif;color:#0a223a;max-width:820px;margin:auto}\n#main .u51 section{padding:24px 0;border-bottom:1px solid #bdcad7}\n#main .u51 h2{font:600 29px/1.2 \"Segoe UI\",Arial,sans-serif;margin:0 0 16px}\n#main .u51 h3,#main .u51 legend{font:bold 19px/1.4 \"Segoe UI\",Arial,sans-serif;margin:18px 0 8px}\n#main .u51 p,#main .u51 label,#main .u51 td{font:inherit;color:inherit;margin:12px 0}\n#main .u51 .def,#main .u51 figure,#main .u51 .parts{background:white;border:1px solid #bdcad7;margin:20px 0;padding:18px}\n#main .u51 .def{background:#edf3f9;border:0;border-left:4px solid #0a223a}\n#main .u51 :is(.def>b,figure>b,.parts strong,summary,.go){display:block;font:bold 16px/1.4 \"Segoe UI\",Arial,sans-serif}\n#main .u51 :is(.foot,small,.phrase span,output,.mark,.note){font:15px/1.5 \"Segoe UI\",Arial,sans-serif;color:#364f65}\n#main .u51 :is(figure>b,.phrase strong,sup,.mark,a){color:#a20d6e}\n#main .u51 .phrase,#main .u51 .parts{display:flex;gap:12px}\n#main .u51 .phrase span{flex:1;text-align:center}\n#main .u51 .phrase strong{display:block;font:normal clamp(21px,3vw,30px) Georgia;border-bottom:1px solid;padding:7px 0}\n#main .u51 .parts>div{flex:1;min-width:0}\n#main .u51 .parts>div+div{border-left:1px solid #bdcad7;padding-left:14px}\n#main .u51 .parts p{font-style:italic}\n#main .u51 table{width:100%;font-size:17px;border-collapse:collapse;table-layout:fixed}\n#main .u51 :is(th,td){display:table-cell;text-align:left;overflow-wrap:anywhere;vertical-align:top;padding:10px;border-bottom:1px solid #bdcad7}\n#main .u51 th{font:bold 16px/1.4 \"Segoe UI\",Arial,sans-serif;background:#edf3f9}\n#main .u51 summary{display:list-item;cursor:pointer;padding:15px 0}\n#main .u51 details{border-top:1px solid #bdcad7}\n#main .u51 .mark{display:block;padding-left:19px}\n#main .u51 fieldset{margin:18px 0;padding:0;border:0;min-width:0}\n#main .u51 legend{padding:0;max-width:100%}\n#main .u51 label{display:block;cursor:pointer;margin:4px 0}\n#main .u51 input{accent-color:#b00f77}\n#main .u51 :is(input[type=text],textarea){width:100%;max-width:100%;font:inherit;border:1px solid #57728a;padding:7px;background:white}\n#main .u51 input[type=text]{max-width:360px}\n#main .u51 output{display:block;margin:6px 0;border-left:3px solid #b00f77;padding-left:10px}\n#main .u51 output:empty{display:none}\n#main .u51 .go{display:inline-block;background:#b00f77;color:white;border:0;padding:10px 15px;cursor:pointer;margin:0 10px 18px 0}\n#main .u51 .save{background:#0a223a}\n@media(max-width:720px){#main .u51 .parts{display:block}#main .u51 .parts>div+div{border:0;border-top:1px solid #bdcad7;padding:12px 0 0;margin-top:12px}#main .u51 :is(td,th){padding:6px;font-size:15px}#main .u51 .phrase span{font-size:13px}#main .u51 figure{padding:11px}}\n@media print{#main .u51 details::details-content{content-visibility:visible}#main .u51 .go{display:none}#main .u51 fieldset{break-inside:avoid}}\n#main .u51 .gridwrap{overflow-x:auto;max-width:100%}\n#main .u51 .gridwrap table{display:table;margin:0;width:100%;min-width:420px}\n#main .u51 .gridwrap tr{display:table-row}\n#main .u51 .gridwrap :is(td,th){display:table-cell}\n#main .u51 .gridwrap thead{display:table-header-group}\n#main .u51 .gridwrap tbody{display:table-row-group}\n#main .u51 p.task{background:#edf3f9;border-left:3px solid #0a223a;padding:12px 16px;margin:6px 0 20px}\n#main .u51 #practica legend{font-weight:normal}\n#main .u51 .gridwrap:focus-visible{outline:2px solid #b00f77;outline-offset:-2px}\n#main .u51 :is(input,textarea,button,summary,th,td,output,legend,label,small){font-family:\"Segoe UI\",Arial,sans-serif}#main .u51 legend del{color:#8e145c} </style><div class=\"u51\"><section id=\"s1\"><h2>Estructura de las perífrasis verbales <button type=\"button\" class=\"greek-hint grammar-hint\" data-greek=\"Ρηματική περίφραση: στην ισπανική γραμματική, συνδυασμός βοηθητικού ρήματος και μη προσωπικού ρηματικού τύπου που λειτουργούν ως ενιαίο ρηματικό σύνολο. Δεν αντιστοιχεί απαραίτητα σε ίδια συντακτική δομή στα ελληνικά.\" aria-label=\"Explicación en griego\" aria-expanded=\"false\">ΕΛ</button></h2><div class=\"def\"><b>Definición</b>Una perífrasis verbal es una construcción en la que un verbo auxiliar y una forma no personal de otro verbo funcionan conjuntamente como un solo núcleo verbal.</div><p>En <i>Tengo que estudiar</i>, el auxiliar <i>tengo</i> está en primera persona del singular del presente de indicativo. La perífrasis expresa necesidad. El verbo principal, <i>estudiar</i>, nombra la acción.</p><figure><b>Ejemplo</b><div class=\"phrase\"><span><strong>Tengo</strong>Verbo auxiliar</span><span><strong>que</strong>Enlace</span><span><strong>estudiar</strong>Verbo principal</span></div></figure><p>En <i>tenía que estudiar</i> y <i>tendré que estudiar</i> cambia el tiempo del auxiliar. El enlace <i>que</i> y el infinitivo <i>estudiar</i> se mantienen.</p><p>El auxiliar también puede aparecer en infinitivo, como en <i>Me agobia <b>tener que</b> mudarme</i>. En esta lección trabajaremos con perífrasis cuyo verbo principal está en infinitivo.</p></section>\n<section id=\"s2\"><h2>Clasificación</h2><p>Compara <i>Tengo que salir</i>, <i>Puedo salir</i> y <i>Debe de haber salido</i>. ¿Quién necesita salir? ¿Quién tiene permiso? ¿En qué caso intenta alguien explicar una ausencia?</p><div class=\"parts\"><div><strong>Obligación y necesidad</strong><p>tener que · deber · haber que</p><small>Tengo que salir.</small></div><div><strong>Capacidad, permiso y posibilidad</strong><p>poder</p><small>Puedo salir.</small></div><div><strong>Suposición o probabilidad</strong><p>deber de · tener que</p><small>Debe de estar en casa.</small></div></div><p>La misma expresión puede cambiar de sentido según el contexto. En <i>Tienes que traer el original</i> se exige algo. En <i>Tiene que ser un error</i> se llega a una conclusión.</p></section>\n<section id=\"s3\"><h2>Obligación y necesidad</h2><div><div class=\"gridwrap\" tabindex=\"0\"><table><thead><tr><th scope=\"col\">Perífrasis</th><th scope=\"col\">Uso</th><th scope=\"col\">Ejemplo</th></tr></thead><tbody><tr><td><b>tener que + infinitivo</b></td><td>Obligación o necesidad</td><td>Tengo que renovar el pasaporte.</td></tr><tr><td><b>deber + infinitivo</b></td><td>Obligación, deber o recomendación</td><td>Debes respetar las normas.</td></tr><tr><td><b>haber que + infinitivo</b></td><td>Necesidad u obligación impersonal</td><td>Hay que proteger el medioambiente.</td></tr></tbody></table></div></div><details><summary>Ampliación · Haber de</summary><p><i>Hemos de encontrar una solución</i> equivale aquí a <i>Tenemos que encontrar una solución</i>. La primera formulación suele sonar más formal.</p></details><h3>Obligación personal e impersonal <button type=\"button\" class=\"greek-hint grammar-hint\" data-greek=\"Η σύνταξη haber que + απαρέμφατο είναι απρόσωπη: δεν έχει γραμματικό υποκείμενο. Αντίθετα, στο tenemos que reciclar το υποκείμενο είναι το nosotros (εμείς), ακόμη κι αν δεν εκφέρεται.\" aria-label=\"Explicación en griego\" aria-expanded=\"false\">ΕΛ</button></h3><div class=\"parts\"><div><strong>Personal</strong><p><b>Tenemos que</b> reciclar.</p><small>Nosotros debemos hacerlo.</small></div><div><strong>Impersonal</strong><p><b>Hay que</b> reciclar.</p><small>No se especifica quién debe hacerlo.</small></div></div><p>Haber que se usa en tercera persona del singular, también en otros tiempos:</p><div><div class=\"gridwrap\" tabindex=\"0\"><table><thead><tr><th scope=\"col\">Presente</th><th scope=\"col\">Pasado</th><th scope=\"col\">Futuro</th><th scope=\"col\">Condicional</th></tr></thead><tbody><tr><td>Hay que estudiar.</td><td>Había que estudiar.</td><td>Habrá que estudiar.</td><td>Habría que estudiar.</td></tr></tbody></table></div></div><h3>Tener que y deber</h3><div class=\"parts\"><div><strong>Necesidad circunstancial</strong><p>Tengo que madrugar porque mi avión sale a las siete.</p><small>La situación exige madrugar.</small></div><div><strong>Deber o responsabilidad</strong><p>Debemos respetar los derechos de los demás.</p><small>Se destaca una responsabilidad.</small></div></div><p>Estos matices no son reglas absolutas: ambas construcciones pueden expresar obligación y a menudo son intercambiables.</p></section>\n<section id=\"s4\"><h2>Capacidad, permiso, posibilidad y probabilidad</h2><div><div class=\"gridwrap\" tabindex=\"0\"><table><thead><tr><th scope=\"col\">Construcción</th><th scope=\"col\">Valor</th><th scope=\"col\">Ejemplo</th></tr></thead><tbody><tr><td>poder + infinitivo</td><td>Capacidad</td><td>Puede hablar cinco idiomas.</td></tr><tr><td>poder + infinitivo</td><td>Permiso</td><td>Puedes salir antes.</td></tr><tr><td>poder + infinitivo</td><td>Posibilidad</td><td>Puede llover esta tarde.</td></tr><tr><td>deber de + infinitivo</td><td>Suposición</td><td>Debe de estar en casa.</td></tr></tbody></table></div></div><h3>Comparación de significados</h3><p>Ana no contesta al teléfono. ¿Qué diferencia hay entre estas tres explicaciones?</p><div class=\"parts\"><div><strong>Afirmación</strong><p>Ana está trabajando.</p><small>El hablante presenta la información como cierta.</small></div><div><strong>Suposición</strong><p>Ana debe de estar trabajando.</p><small>El hablante deduce que está trabajando.</small></div><div><strong>Posibilidad</strong><p>Ana puede estar trabajando.</p><small>El hablante contempla una explicación posible.</small></div></div><p>Estas expresiones no corresponden a porcentajes fijos de certeza.</p></section>\n<section id=\"s5\"><h2>Deber y deber de <button type=\"button\" class=\"greek-hint grammar-hint\" data-greek=\"Το «πρέπει να» μπορεί να δηλώνει υποχρέωση ή εκτίμηση. Για την υποχρέωση προτιμάμε το deber και για την εκτίμηση το deber de.\" aria-label=\"Explicación en griego\" aria-expanded=\"false\">ΕΛ</button></h2><p>Para expresar una obligación, usa <b>deber</b>. Para hacer una suposición, usa <b>deber de</b>.<sup>*</sup></p><div class=\"parts\"><div><strong>Obligación · deber + infinitivo</strong><p>Son las ocho. Ana <b>debe abrir</b> la tienda.</p><small>Es su responsabilidad. Hoy le toca a ella.</small></div><div><strong>Suposición · deber de + infinitivo</strong><p>Hay luz dentro. Ana <b>debe de estar</b> en la tienda.</p><small>La luz me hace pensar que está allí.</small></div></div><p class=\"foot\">* El <a href=\"https://www.rae.es/dpd/deber\">Diccionario panhispánico de dudas</a> (2.ª edición, 2025) recoge ambos usos para las dos formas. También se dice <i>Debe estar en la tienda</i> para expresar una suposición. El uso de <i>deber de</i> para expresar obligación es mucho menos frecuente.</p><figure><b>Una suposición sobre el pasado</b><p>La tienda está a oscuras. Ana <b>debe de haber salido</b>.</p><p>También puedes decir <i>Puede que Ana ya haya salido</i>. En ambos casos supones que la salida ya se ha producido.</p></figure></section>\n<section id=\"s6\"><h2>Contraste con el griego</h2><p>En griego, πρέπει να puede expresar obligación o probabilidad; μπορεί να puede expresar capacidad o posibilidad. En español, el contexto orienta la elección de la construcción.</p><div><div class=\"gridwrap\" tabindex=\"0\"><table><thead><tr><th scope=\"col\">Griego</th><th scope=\"col\">Español</th><th scope=\"col\">Valor</th></tr></thead><tbody><tr><td>Πρέπει να μελετήσεις.</td><td>Tienes que estudiar.</td><td>Obligación</td></tr><tr><td>Πρέπει να σέβεσαι τους άλλους.</td><td>Debes respetar a los demás.</td><td>Deber</td></tr><tr><td>Πρέπει να είναι στο σπίτι.</td><td>Debe de estar en casa.</td><td>Probabilidad</td></tr><tr><td>Μπορεί να είναι στο σπίτι.</td><td>Puede estar en casa.</td><td>Posibilidad</td></tr><tr><td>Μπορεί να κολυμπήσει.</td><td>Puede nadar.</td><td>Capacidad</td></tr></tbody></table></div></div></section>\n<section id=\"s7\"><h2>La negación</h2><div><div class=\"gridwrap\" tabindex=\"0\"><table><thead><tr><th scope=\"col\">Enunciado</th><th scope=\"col\">Interpretación habitual</th></tr></thead><tbody><tr><td>Tienes que venir.</td><td>Es necesario venir.</td></tr><tr><td>No tienes que venir.</td><td>No es necesario venir.</td></tr><tr><td>No debes venir.</td><td>No es aconsejable venir o existe una obligación de no venir.</td></tr><tr><td>No puedes venir.</td><td>No tienes permiso o no te resulta posible venir.</td></tr><tr><td>Tienes que evitar venir.</td><td>Es necesario que evites venir.</td></tr></tbody></table></div></div><h3>Ausencia de obligación y prohibición <button type=\"button\" class=\"greek-hint grammar-hint\" data-greek=\"No tienes que entrar = Δεν χρειάζεται να μπεις. No puedes entrar = Δεν επιτρέπεται να μπεις, όταν μιλάμε για απαγόρευση. Δεν είναι το ίδιο.\" aria-label=\"Explicación en griego\" aria-expanded=\"false\">ΕΛ</button></h3><div class=\"parts\"><div><strong>Ausencia de obligación</strong><p>No tienes que entrar.</p><small>Puedes entrar si quieres, siempre que esté permitido.</small></div><div><strong>Prohibición</strong><p>No puedes entrar.</p><small>En un contexto de permiso, está prohibido entrar.</small></div></div><p>No poder también puede expresar imposibilidad física o circunstancial.</p></section>\n<section id=\"s8\"><h2>Errores frecuentes</h2><div><div class=\"gridwrap\" tabindex=\"0\"><table><thead><tr><th scope=\"col\">Incorrecto</th><th scope=\"col\">Correcto</th><th scope=\"col\">Explicación</th></tr></thead><tbody><tr><td><del>Tengo de estudiar.</del></td><td><strong>Tengo que estudiar.</strong></td><td>Tener exige que en esta perífrasis.</td></tr><tr><td><del>Debo que trabajar.</del></td><td><strong>Debo trabajar.</strong></td><td>Deber no admite que como enlace; puede construirse directamente con el infinitivo o con de.</td></tr><tr><td><del>Podemos de salir.</del></td><td><strong>Podemos salir.</strong></td><td>Poder no lleva enlace.</td></tr><tr><td><del>Hay que estudiamos.</del></td><td><strong>Hay que estudiar.</strong></td><td>Después de hay que va un infinitivo.</td></tr><tr><td><del>Habían que buscar soluciones.</del></td><td><strong>Había que buscar soluciones.</strong></td><td>Haber que es impersonal.</td></tr></tbody></table></div></div></section></div>",
       "groups": [
         {
           "title": "La estructura de la perífrasis",
@@ -32,20 +32,20 @@ window.ISP10_UNITS[5] = {
             4,
             5
           ],
-          "instruction": "Lee cada pregunta y elige la respuesta correcta. Fíjate en la función que desempeña cada verbo."
+          "instruction": "Distingue los usos de los verbos como auxiliares y como verbos principales. Elige una respuesta en cada caso."
         },
         {
-          "title": "Obligaciones y cambios de hábitos",
+          "title": "Tener que y haber que",
           "items": [
-            6,
-            7,
-            8,
             9,
-            10,
+            6,
             11,
-            12
+            7,
+            10,
+            12,
+            8
           ],
-          "instruction": "Completa las frases en imperfecto de indicativo. En las tres primeras, usa haber que para expresar una necesidad impersonal. En las cuatro últimas, usa tener que y fíjate en el sujeto."
+          "instruction": "Completa los huecos con tener que o haber que en imperfecto de indicativo. Mantén el sujeto de cada frase de partida y conserva las construcciones impersonales."
         },
         {
           "title": "Los significados de poder",
@@ -58,10 +58,10 @@ window.ISP10_UNITS[5] = {
             18,
             19
           ],
-          "instruction": "Elige la interpretación de poder que mejor encaje en cada situación."
+          "instruction": "¿Qué expresa la persona que habla en cada situación? Elige el valor de poder que corresponda."
         },
         {
-          "title": "Obligación o conjetura",
+          "title": "Deber y deber de",
           "items": [
             20,
             21,
@@ -70,7 +70,7 @@ window.ISP10_UNITS[5] = {
             24,
             25
           ],
-          "instruction": "Lee cada enunciado y elige la opción que mejor refleje si se expresa una obligación o se formula una suposición."
+          "instruction": "Completa cada hueco con el presente de deber, con o sin de. Sigue la distinción que hemos practicado entre obligación y suposición."
         },
         {
           "title": "La negación y el alcance de las normas",
@@ -82,7 +82,7 @@ window.ISP10_UNITS[5] = {
             30,
             31
           ],
-          "instruction": "Elige la opción que respete el sentido de cada mensaje. Distingue entre prohibición, falta de necesidad, consejo e imposibilidad."
+          "instruction": "Elige la frase con una perífrasis modal que conserve el sentido del mensaje original."
         },
         {
           "title": "Un archivo de barrio · Comprensión lectora",
@@ -103,12 +103,12 @@ window.ISP10_UNITS[5] = {
             {
               "q": "Antes era necesario llamar para pedir cita.",
               "model": "Antes había que llamar para pedir cita.",
-              "ex": "Conserva el pasado habitual y la construcción impersonal."
+              "ex": "«Había que» expresa una necesidad impersonal en el pasado."
             },
             {
-              "q": "No es obligatorio que enciendas la cámara.",
+              "q": "No es necesario que enciendas la cámara.",
               "model": "No tienes que encender la cámara.",
-              "ex": "No puedes cambiaría la ausencia de obligación por una limitación o prohibición."
+              "ex": "«No tienes que» expresa ausencia de obligación. «No hace falta que enciendas la cámara» conserva el sentido, pero no cumple la consigna."
             },
             {
               "q": "Puede que Marta ya haya salido.",
@@ -116,58 +116,34 @@ window.ISP10_UNITS[5] = {
               "ex": "El infinitivo compuesto presenta la salida como anterior. También cabe «Marta ya puede haber salido»."
             },
             {
-              "q": "Te recomiendo que guardes una copia.",
+              "q": "Sería aconsejable que guardaras una copia.",
               "model": "Deberías guardar una copia.",
               "ex": "El condicional permite formular el consejo con menor fuerza."
             },
             {
-              "q": "Es muy probable que hayan cerrado la tienda.",
+              "q": "Probablemente han cerrado la tienda.",
               "model": "Deben de haber cerrado la tienda.",
               "ex": "También es válida «Deben haber cerrado la tienda». El infinitivo compuesto conserva la anterioridad."
             },
             {
-              "q": "Es necesario crear en el barrio un espacio donde los jóvenes puedan reunirse.",
+              "q": "Es necesario que se cree en el barrio un espacio donde los jóvenes puedan reunirse.",
               "model": "Hay que crear en el barrio un espacio donde los jóvenes puedan reunirse.",
-              "ex": "La necesidad se expresa de forma impersonal. Se mantiene el subjuntivo al describir el espacio buscado."
+              "ex": "Otra posibilidad es «Se debe crear en el barrio un espacio donde los jóvenes puedan reunirse». Se mantiene el subjuntivo al describir el espacio buscado."
             }
           ],
-          "instruction": "Reformula cada frase con una perífrasis modal sin cambiar el sentido ni la referencia temporal. Puedes usar haber que, tener que, poder o deber. Compara tus respuestas con los modelos."
+          "instruction": "Reformula cada oración con una perífrasis modal de infinitivo. Conserva el sentido y la referencia temporal. Puedes usar tener que, haber que, deber o poder."
         },
         {
           "title": "Revisión de mensajes",
           "items": [
-            {
-              "q": "Antes habían que hacer dos colas.",
-              "model": "Antes había que hacer dos colas.",
-              "ex": "Dos colas es complemento de hacer. Haber que permanece en singular."
-            },
-            {
-              "q": "Los vecinos tienen de solicitar una clave.",
-              "model": "Los vecinos tienen que solicitar una clave.",
-              "ex": "El enlace de esta perífrasis es que."
-            },
-            {
-              "model": "Mi hermano debe renovar el permiso.",
-              "ex": "Deber se combina aquí con el infinitivo renovar. Se expresa una obligación.",
-              "q": "Mi hermano debe que renovar el permiso."
-            },
-            {
-              "model": "Mis padres tenían que desplazarse cada semana.",
-              "ex": "El auxiliar tener concuerda en plural con mis padres.",
-              "q": "Mis padres tenía que desplazarse cada semana."
-            },
-            {
-              "q": "Podemos de consultar el archivo desde casa.",
-              "model": "Podemos consultar el archivo desde casa.",
-              "ex": "Poder se une directamente al infinitivo."
-            },
-            {
-              "model": "Hay que avisar a los antiguos socios.",
-              "ex": "La construcción impersonal haber que exige un infinitivo.",
-              "q": "Hay que avisamos a los antiguos socios."
-            }
+            52,
+            53,
+            54,
+            55,
+            56,
+            57
           ],
-          "instruction": "Corrige los errores de construcción de las seis frases. Conserva el verbo auxiliar de cada una y compara tus correcciones con los modelos."
+          "instruction": "Corrige únicamente el fragmento tachado. Escribe en la casilla la forma correcta del mismo auxiliar con su enlace, si lo necesita. Mantén el tiempo verbal."
         },
         {
           "title": "Del griego al español",
@@ -179,10 +155,10 @@ window.ISP10_UNITS[5] = {
             42,
             43
           ],
-          "instruction": "Elige la traducción al español que mejor conserve el sentido del mensaje griego en su contexto."
+          "instruction": "Completa cada traducción con el auxiliar entre paréntesis en presente de indicativo. Incluye el enlace de la perífrasis cuando corresponda."
         },
         {
-          "title": "Mediación y producción en contexto",
+          "title": "Mediación del griego al español",
           "items": [
             {
               "q": "Παλιά έπρεπε να πηγαίνουμε στο κατάστημα. Τώρα μπορούμε να κάνουμε την αίτηση ηλεκτρονικά.",
@@ -191,13 +167,13 @@ window.ISP10_UNITS[5] = {
             },
             {
               "q": "Δεν χρειάζεται να το τυπώσεις, αλλά πρέπει να το υπογράψεις ηλεκτρονικά.",
-              "model": "No hace falta que lo imprimas, pero tienes que firmarlo electrónicamente.",
-              "ex": "Distingue lo que se puede omitir de lo que se exige."
+              "model": "No tienes que imprimirlo, pero tienes que firmarlo electrónicamente.",
+              "ex": "También puedes decir «No tienes que imprimirlo, pero sí debes firmarlo electrónicamente». La primera acción se puede omitir y la segunda es obligatoria."
             },
             {
               "q": "Η φωτογραφία πρέπει να είναι παλιά. Κοίτα τα αυτοκίνητα.",
               "model": "La foto debe de ser antigua. Fíjate en los coches.",
-              "ex": "Los coches sirven de indicio. También cabe «debe ser antigua»."
+              "ex": "Los coches sirven de indicio. También cabe «La foto debe ser antigua»."
             },
             {
               "q": "Μπορείς να φέρεις τη φωτογραφία χωρίς να τη σαρώσεις. Αν έρθεις το Σάββατο με το πρωτότυπο, πρέπει να κλείσεις ραντεβού.",
@@ -211,11 +187,11 @@ window.ISP10_UNITS[5] = {
             },
             {
               "q": "Παλιά έπρεπε να περιμένω να γυρίσω σπίτι για να τηλεφωνήσω. Τώρα έχω το κινητό μαζί μου και δεν χρειάζεται να περιμένω.",
-              "model": "Antes tenía que esperar a llegar a casa para llamar. Ahora ya no tengo que esperar porque llevo el móvil encima.",
+              "model": "Antes tenía que esperar a llegar a casa para llamar. Ahora llevo el móvil encima y ya no tengo que esperar.",
               "ex": "Comprueba si se entiende qué cambió y por qué dejó de ser necesario esperar."
             }
           ],
-          "instruction": "Una compañera que no entiende griego te pide ayuda. Transmítele en español el contenido de cada mensaje con tus propias palabras. Usa al menos una perífrasis modal por respuesta."
+          "instruction": "Transmite estos mensajes a una compañera que no entiende griego. Expresa cada obligación, ausencia de obligación, posibilidad o suposición mediante una perífrasis modal de infinitivo. Conserva los demás detalles del mensaje."
         },
         {
           "title": "Autoevaluación",
@@ -300,7 +276,7 @@ window.ISP10_UNITS[5] = {
           "ex": "Tener está en infinitivo. La forma conjugada de la oración es agobia."
         },
         {
-          "q": "Antes ___ reservar con mucha antelación.",
+          "q": "Antes era necesario reservar con antelación. → Antes ___ reservar con antelación.",
           "type": "fill",
           "answers": [
             "había que"
@@ -308,7 +284,7 @@ window.ISP10_UNITS[5] = {
           "ex": "La necesidad se presenta sin indicar quién reservaba."
         },
         {
-          "q": "Para revelar un carrete ___ esperar varios días.",
+          "q": "Para revelar un carrete era preciso esperar varios días. → Para revelar un carrete ___ esperar varios días.",
           "type": "fill",
           "answers": [
             "había que"
@@ -316,7 +292,7 @@ window.ISP10_UNITS[5] = {
           "ex": "El tiempo de espera se presenta como una condición general."
         },
         {
-          "q": "En aquella época ___ hacer dos copias de cada solicitud.",
+          "q": "Era obligatorio hacer dos copias de cada solicitud. → ___ hacer dos copias de cada solicitud.",
           "type": "fill",
           "answers": [
             "había que"
@@ -324,7 +300,7 @@ window.ISP10_UNITS[5] = {
           "ex": "Dos copias es el complemento de hacer. Haber que se mantiene en singular."
         },
         {
-          "q": "Mis abuelos ___ ir al banco para pagar los recibos.",
+          "q": "Mis abuelos se veían obligados a ir al banco. → Mis abuelos ___ ir al banco.",
           "type": "fill",
           "answers": [
             "tenían que"
@@ -332,7 +308,7 @@ window.ISP10_UNITS[5] = {
           "ex": "Mis abuelos exige la tercera persona del plural."
         },
         {
-          "q": "Yo ___ llevar el carné cada vez que iba a la biblioteca.",
+          "q": "Yo necesitaba llevar el carné a la biblioteca. → Yo ___ llevar el carné a la biblioteca.",
           "type": "fill",
           "answers": [
             "tenía que"
@@ -340,7 +316,7 @@ window.ISP10_UNITS[5] = {
           "ex": "El sujeto yo requiere la primera persona del singular."
         },
         {
-          "q": "¿Tú también ___ pedir permiso para usar el teléfono?",
+          "q": "¿Tú también necesitabas pedir permiso? → ¿Tú también ___ pedir permiso?",
           "type": "fill",
           "answers": [
             "tenías que"
@@ -348,7 +324,7 @@ window.ISP10_UNITS[5] = {
           "ex": "La segunda persona del singular termina en -s."
         },
         {
-          "q": "Mi hermana y yo ___ compartir un solo ordenador.",
+          "q": "Mi hermana y yo nos veíamos obligados a compartir ordenador. → Mi hermana y yo ___ compartir ordenador.",
           "type": "fill",
           "answers": [
             "teníamos que"
@@ -356,213 +332,208 @@ window.ISP10_UNITS[5] = {
           "ex": "Mi hermana y yo equivale a nosotros o nosotras."
         },
         {
-          "type": "choice",
-          "q": "«Puedes usar mi ordenador si quieres». ¿Qué valor tiene poder?",
-          "options": [
-            "Probabilidad",
-            "Permiso",
-            "Obligación"
-          ],
-          "answer": 1,
-          "ex": "El hablante concede permiso."
-        },
-        {
-          "type": "choice",
-          "q": "«A los cinco años ya podía nadar». ¿Qué valor expresa poder?",
+          "q": "«Puedes usar mi ordenador si quieres».",
           "options": [
             "Capacidad",
             "Permiso",
-            "Necesidad"
-          ],
-          "answer": 0,
-          "ex": "Se refiere a una habilidad."
-        },
-        {
-          "type": "choice",
-          "q": "«Puede nevar mañana». ¿Qué expresa poder?",
-          "options": [
-            "Capacidad",
             "Posibilidad",
-            "Permiso"
+            "Petición de un favor"
           ],
+          "type": "choice",
           "answer": 1,
-          "ex": "Se contempla un posible fenómeno meteorológico."
+          "ex": "El dueño autoriza a otra persona a usar el ordenador."
         },
         {
-          "q": "«¿Puedo abrir la ventana o te molesta el ruido?»",
-          "type": "choice",
+          "q": "«A los cinco años ya podía nadar sin ayuda».",
           "options": [
-            "Ofrece ayuda.",
-            "Pide permiso.",
-            "Expresa una duda sobre su fuerza física."
+            "Capacidad",
+            "Permiso",
+            "Posibilidad",
+            "Petición de un favor"
           ],
-          "answer": 1,
-          "ex": "La persona consulta a su interlocutor antes de actuar."
-        },
-        {
           "type": "choice",
-          "q": "«El ascensor está averiado. Mi madre no puede bajar los cinco pisos a pie». ¿Qué se señala?",
-          "options": [
-            "Una prohibición del edificio",
-            "Una negativa a dar permiso",
-            "Una limitación física en esa situación"
-          ],
-          "answer": 2,
-          "ex": "La avería elimina la alternativa al esfuerzo de bajar a pie."
-        },
-        {
-          "type": "choice",
-          "q": "«¿Podrías acercarme el cargador?». ¿Qué espera quien habla?",
-          "options": [
-            "Que le expliquen cómo funciona",
-            "Que le pasen un objeto",
-            "Que le autoricen a usarlo"
-          ],
-          "answer": 1,
-          "ex": "La pregunta sobre la posibilidad de actuar funciona como petición cortés."
-        },
-        {
-          "type": "choice",
-          "q": "«El reglamento dice que cada socio puede traer a un invitado». ¿De dónde viene esa posibilidad?",
-          "options": [
-            "De una autorización",
-            "De una habilidad adquirida",
-            "De una predicción"
-          ],
           "answer": 0,
-          "ex": "La norma reconoce un permiso y fija su límite."
+          "ex": "Se trata de una habilidad que ya había adquirido."
         },
         {
-          "type": "choice",
-          "q": "«No sé dónde está Luis; debe de estar en el gimnasio». ¿Qué expresa?",
+          "q": "«Según el parte meteorológico, puede nevar mañana».",
           "options": [
-            "Prohibición",
-            "Obligación",
-            "Suposición"
+            "Capacidad",
+            "Permiso",
+            "Posibilidad",
+            "Petición de un favor"
           ],
+          "type": "choice",
           "answer": 2,
-          "ex": "El hablante deduce dónde puede estar Luis."
+          "ex": "El pronóstico deja abierta la posibilidad de que nieve."
         },
         {
-          "type": "choice",
-          "q": "«Según el contrato, debes avisar con un mes de antelación». ¿Qué expresa debes avisar?",
+          "q": "«Disculpe, ¿puedo pasar con el perro?».",
           "options": [
-            "Una conjetura sobre el pasado",
-            "Un permiso",
-            "Una obligación"
+            "Capacidad",
+            "Permiso",
+            "Posibilidad",
+            "Petición de un favor"
           ],
-          "answer": 2,
-          "ex": "El contrato establece un requisito. Para expresar obligación usamos aquí deber + infinitivo."
-        },
-        {
-          "q": "«Ya han encendido las farolas. Deben de ser las nueve».",
           "type": "choice",
-          "options": [
-            "Se ha fijado una hora de llegada.",
-            "Se exige puntualidad.",
-            "Se calcula la hora a partir de un indicio."
-          ],
-          "answer": 2,
-          "ex": "El encendido de las farolas sirve de pista. Para esta suposición usamos deber de."
-        },
-        {
-          "type": "choice",
-          "q": "«Tiene que ser la misma calle. Fíjate en el campanario». ¿Qué hace la hablante?",
-          "options": [
-            "Impone una condición al ayuntamiento.",
-            "Saca una conclusión a partir de un indicio.",
-            "Pide indicaciones."
-          ],
           "answer": 1,
-          "ex": "El campanario le permite identificar el lugar de la foto."
+          "ex": "Se pide autorización para entrar con un animal."
         },
         {
-          "type": "choice",
-          "q": "«La calle tiene que quedar libre a las ocho por orden municipal». ¿Qué expresa tener que?",
+          "q": "«Después de meses de rehabilitación, ya puedo subir escaleras sin ayuda».",
           "options": [
-            "Una deducción por el aspecto de la calle",
-            "Una capacidad",
-            "Una exigencia"
+            "Capacidad",
+            "Permiso",
+            "Posibilidad",
+            "Petición de un favor"
           ],
-          "answer": 2,
-          "ex": "La orden municipal es el origen de la obligación."
-        },
-        {
           "type": "choice",
-          "q": "«Puede que hayan cambiado de número». ¿Qué frase conserva la incertidumbre y sitúa el cambio antes de ahora?",
-          "options": [
-            "Pueden haber cambiado de número.",
-            "Pueden cambiar de número mañana.",
-            "Tienen permiso para cambiar de número."
-          ],
           "answer": 0,
-          "ex": "Haber cambiado sitúa el posible cambio antes del momento de hablar."
+          "ex": "La rehabilitación ha permitido recuperar una capacidad física."
         },
         {
+          "q": "«¿Podrías acercarme el cargador, por favor?».",
+          "options": [
+            "Capacidad",
+            "Permiso",
+            "Posibilidad",
+            "Petición de un favor"
+          ],
           "type": "choice",
-          "q": "No es obligatorio asistir a la reunión. ¿Qué frase conserva el significado?",
+          "answer": 3,
+          "ex": "La persona espera que alguien le pase el cargador."
+        },
+        {
+          "q": "«Si sigue subiendo el río, el agua puede llegar hasta la carretera».",
+          "options": [
+            "Capacidad",
+            "Permiso",
+            "Posibilidad",
+            "Petición de un favor"
+          ],
+          "type": "choice",
+          "answer": 2,
+          "ex": "Se contempla una consecuencia posible de la subida del río."
+        },
+        {
+          "q": "La luz del despacho está encendida. Ana ___ estar trabajando todavía.",
+          "type": "fill",
+          "answers": [
+            "debe de",
+            "debe"
+          ],
+          "ex": "La luz es un indicio de que Ana sigue allí. Para la suposición practicamos «debe de». También se admite la forma sin de."
+        },
+        {
+          "q": "Según el contrato, tú ___ avisar con un mes de antelación.",
+          "type": "fill",
+          "answers": [
+            "debes",
+            "debes de"
+          ],
+          "ex": "El contrato te obliga a avisar. Para la obligación practicamos «debes». La variante con de es mucho menos frecuente."
+        },
+        {
+          "q": "Los usuarios ___ devolver los libros en el plazo que fija el reglamento.",
+          "type": "fill",
+          "answers": [
+            "deben",
+            "deben de"
+          ],
+          "ex": "El reglamento impone un plazo de devolución. Para la obligación practicamos «deben». La variante con de es mucho menos frecuente."
+        },
+        {
+          "q": "Por el acento, los dos viajeros ___ ser argentinos.",
+          "type": "fill",
+          "answers": [
+            "deben de",
+            "deben"
+          ],
+          "ex": "El acento permite hacer una conjetura sobre su procedencia. Para la suposición practicamos «deben de». También se admite la forma sin de."
+        },
+        {
+          "q": "No encuentro el móvil. Lo ___ haber dejado en casa, porque allí lo usé por última vez.",
+          "type": "fill",
+          "answers": [
+            "debo de",
+            "debo"
+          ],
+          "ex": "El hablante deduce dónde dejó el móvil. Haber dejado sitúa la acción en el pasado. Para la suposición practicamos «debo de». También se admite la forma sin de."
+        },
+        {
+          "q": "Nosotros, como responsables del archivo, ___ proteger los datos personales de los donantes.",
+          "type": "fill",
+          "answers": [
+            "debemos",
+            "debemos de"
+          ],
+          "ex": "Se presenta una responsabilidad de quienes gestionan el archivo. Para la obligación practicamos «debemos». La variante con de es mucho menos frecuente."
+        },
+        {
+          "q": "La asistencia a la reunión es voluntaria.",
+          "type": "choice",
           "options": [
             "No tienes que asistir.",
             "No puedes asistir.",
-            "Tienes que asistir."
+            "No debes asistir."
           ],
           "answer": 0,
-          "ex": "No tener que expresa ausencia de obligación."
+          "ex": "La asistencia queda a tu elección."
         },
         {
+          "q": "Está prohibido entrar en el laboratorio sin bata.",
           "type": "choice",
-          "q": "El acceso está prohibido. ¿Qué frase expresa esa prohibición?",
           "options": [
-            "No tienes que entrar.",
-            "No puedes entrar.",
-            "Puedes entrar."
+            "No debes entrar con bata.",
+            "No puedes entrar sin bata.",
+            "No tienes que llevar bata para entrar."
           ],
           "answer": 1,
-          "ex": "En un contexto de permiso, no poder expresa prohibición."
+          "ex": "La norma impide entrar sin bata."
         },
         {
+          "q": "Se admite la entrada en papel o en el móvil.",
           "type": "choice",
-          "q": "«No hace falta imprimir la entrada, pero aceptamos copias en papel». ¿Qué puedes hacer?",
           "options": [
-            "Usar únicamente el móvil.",
-            "Llevar obligatoriamente los dos formatos.",
-            "Elegir entre el papel y el móvil."
+            "Tienes que imprimir la entrada.",
+            "No puedes imprimir la entrada.",
+            "No tienes que imprimir la entrada."
           ],
           "answer": 2,
-          "ex": "No hace falta elimina una exigencia. La segunda parte confirma que el papel está permitido."
+          "ex": "El formato en papel es una opción."
         },
         {
+          "q": "El archivo supera el límite de tamaño y el sistema rechaza el envío.",
           "type": "choice",
-          "q": "«No puedo enviar el archivo porque pesa demasiado». ¿Qué lo impide?",
           "options": [
-            "Una limitación técnica",
-            "Una norma de confidencialidad",
-            "Una recomendación del remitente"
+            "No debo enviar el archivo.",
+            "No puedo enviar el archivo.",
+            "No tengo que enviar el archivo."
+          ],
+          "answer": 1,
+          "ex": "El tamaño impide el envío."
+        },
+        {
+          "q": "Te aconsejo que no difundas esa foto.",
+          "type": "choice",
+          "options": [
+            "No deberías difundir esa foto.",
+            "No tienes que difundir esa foto.",
+            "No puedes difundir esa foto."
           ],
           "answer": 0,
-          "ex": "La causa explícita es el tamaño del archivo."
+          "ex": "El condicional de deber expresa aquí un consejo."
         },
         {
+          "q": "Para la entrevista basta con una copia del título.",
           "type": "choice",
-          "q": "«No debes difundir esa foto sin permiso». ¿Qué consejo transmite?",
           "options": [
-            "Puedes difundirla si te apetece.",
-            "Evita difundirla sin autorización.",
-            "No es necesario pedir permiso."
+            "No puedes llevar el original.",
+            "No debes llevar el original.",
+            "No tienes que llevar el original."
           ],
-          "answer": 1,
-          "ex": "La recomendación afecta a la acción de difundir la foto sin autorización."
-        },
-        {
-          "type": "choice",
-          "q": "«Para la entrevista no hay que traer el original. Basta una copia». ¿Qué entiende el candidato?",
-          "options": [
-            "Está prohibido llevar el original.",
-            "La copia es suficiente.",
-            "Se exigen ambos documentos."
-          ],
-          "answer": 1,
-          "ex": "Basta una copia aclara que el original es innecesario. No se dice que esté prohibido."
+          "answer": 2,
+          "ex": "Basta una copia, así que llevar el original es innecesario."
         },
         {
           "type": "choice",
@@ -601,8 +572,8 @@ window.ISP10_UNITS[5] = {
           "type": "choice",
           "q": "Si una persona reconocible no ha autorizado la exhibición, ¿qué ocurre según el aviso?",
           "options": [
-            "La imagen se destruye.",
-            "El donante debe pagar una tasa.",
+            "Solo se puede exponer los sábados.",
+            "Basta con que el vecino que la entrega autorice su exhibición.",
             "La imagen queda fuera de la exposición pública."
           ],
           "answer": 2,
@@ -625,76 +596,59 @@ window.ISP10_UNITS[5] = {
           "options": [
             "Puede ser mi tía.",
             "Se ve la estación.",
-            "La derribaron en 1980."
+            "La derribaron a finales de 1979."
           ],
           "answer": 0,
           "ex": "Alba no da por segura la identidad de la mujer."
         },
         {
-          "type": "choice",
-          "q": "«Πρέπει να φύγω. Θα χάσω το τρένο».",
-          "options": [
-            "Tengo que irme. Voy a perder el tren.",
-            "Puedo irme. Voy a perder el tren.",
-            "Hay que irse. Voy a perder el tren."
+          "type": "fill",
+          "q": "Πρέπει να φύγω. Θα χάσω το τρένο. → ___ irme. Voy a perder el tren. (tener, yo)",
+          "answers": [
+            "tengo que"
           ],
-          "answer": 0,
-          "ex": "Tengo que irme conserva la primera persona y expresa necesidad."
+          "ex": "La primera persona indica quién necesita irse."
         },
         {
-          "type": "choice",
-          "q": "«Πρέπει να βρεθεί μια λύση».",
-          "options": [
-            "Tenemos que encontrar una solución.",
-            "Hay que encontrar una solución.",
-            "Podemos encontrar una solución."
+          "type": "fill",
+          "q": "Πρέπει να βρεθεί μια λύση. → ___ encontrar una solución. (haber, impersonal)",
+          "answers": [
+            "hay que"
           ],
-          "answer": 1,
-          "ex": "Hay que expresa necesidad sin identificar a quien realiza la acción."
+          "ex": "La frase expresa una necesidad sin identificar a la persona que debe actuar."
         },
         {
-          "type": "choice",
-          "q": "«Το φως είναι αναμμένο. Πρέπει να είναι στο σπίτι».",
-          "options": [
-            "La luz está encendida. Tiene que limpiar la casa.",
-            "La luz está encendida. Debe de estar en casa.",
-            "La luz está encendida. Hay que estar en casa."
+          "type": "fill",
+          "q": "Το φως είναι αναμμένο. Πρέπει να είναι στο σπίτι. → La luz está encendida. ___ estar en casa. (deber, él)",
+          "answers": [
+            "debe de",
+            "debe"
           ],
-          "answer": 1,
-          "ex": "Πρέπει να puede expresar probabilidad; aquí se usa deber de."
+          "ex": "La luz permite hacer una suposición. En este uso practicamos debe de."
         },
         {
-          "type": "choice",
-          "q": "«Δεν χρειάζεται να κλείσεις ραντεβού».",
-          "options": [
-            "No puedes pedir cita.",
-            "No tienes que pedir cita.",
-            "No debes pedir cita."
+          "type": "fill",
+          "q": "Δεν χρειάζεται να κλείσεις ραντεβού. → No ___ pedir cita. (tener, tú)",
+          "answers": [
+            "tienes que"
           ],
-          "answer": 1,
-          "ex": "Δεν χρειάζεται indica que no es necesario. Las otras opciones añaden una restricción o un consejo."
+          "ex": "Δεν χρειάζεται expresa ausencia de obligación."
         },
         {
-          "type": "choice",
-          "q": "«Απαγορεύεται η φωτογράφιση».",
-          "options": [
-            "Aquí no hace falta hacer fotos.",
-            "Aquí hay que hacer fotos.",
-            "Aquí no se pueden hacer fotos."
+          "type": "fill",
+          "q": "Απαγορεύεται η φωτογράφιση των επισκεπτών. → Aquí no se ___ fotografiar a los visitantes. (poder)",
+          "answers": [
+            "puede"
           ],
-          "answer": 2,
-          "ex": "Απαγορεύεται expresa una prohibición explícita."
+          "ex": "La prohibición se expresa con no poder. En esta construcción impersonal con se, el auxiliar va en singular."
         },
         {
-          "type": "choice",
-          "q": "«Μπορεί να έφυγαν νωρίτερα».",
-          "options": [
-            "Puede que se hayan ido antes.",
-            "Pueden irse antes si quieren.",
-            "Se fueron antes, seguro."
+          "type": "fill",
+          "q": "Μπορεί να έφυγαν νωρίτερα. → ___ haber salido antes. (poder, ellos)",
+          "answers": [
+            "pueden"
           ],
-          "answer": 0,
-          "ex": "La salida ya pudo producirse. No se está dando permiso para marcharse."
+          "ex": "Pueden haber salido expresa una posibilidad anterior al momento en que se habla."
         },
         {
           "type": "choice",
@@ -727,18 +681,18 @@ window.ISP10_UNITS[5] = {
             "¿Hay que enviar el enlace?"
           ],
           "answer": 0,
-          "ex": "El sujeto implícito tú es quien debe realizar la acción solicitada. Puedo pediría permiso para hacerla yo."
+          "ex": "«¿Me puedes enviar…?» pide al interlocutor que haga algo. Con «¿Puedo enviar…?» quien habla pide permiso."
         },
         {
           "type": "choice",
-          "q": "«No hace falta ser socio». ¿Qué interpretación es fiel?",
+          "q": "El club permite inscribirse a quienes no son socios. ¿Qué frase conserva el sentido y emplea una perífrasis modal?",
           "options": [
-            "Solo participan los socios.",
-            "Los no socios también pueden participar.",
-            "Los socios no pueden participar."
+            "No hace falta ser socio para inscribirse.",
+            "No tienes que ser socio para inscribirte.",
+            "No puedes ser socio si quieres inscribirte."
           ],
           "answer": 1,
-          "ex": "Ser socio no es un requisito."
+          "ex": "«No tienes que ser socio» expresa ausencia de obligación con tener que + infinitivo. «No hace falta» transmite la misma idea, pero no es la perífrasis modal que se pide."
         },
         {
           "type": "choice",
@@ -764,7 +718,7 @@ window.ISP10_UNITS[5] = {
         },
         {
           "type": "choice",
-          "q": "¿Qué frase presenta la mudanza como una posibilidad ya realizada?",
+          "q": "¿Qué frase expresa una conjetura sobre una mudanza que quizá ya se haya producido?",
           "options": [
             "Pueden mudarse el mes que viene.",
             "Pueden haberse mudado.",
@@ -783,6 +737,85 @@ window.ISP10_UNITS[5] = {
           ],
           "answer": 0,
           "ex": "No se pueden compartir contraseñas expresa una prohibición en este contexto."
+        },
+        {
+          "type": "fill",
+          "q": "Antes habían que hacer dos colas.",
+          "segments": [
+            "Antes ",
+            "habían que",
+            " hacer dos colas."
+          ],
+          "answers": [
+            "había que"
+          ],
+          "ex": "Haber que es impersonal. Dos colas es el complemento de hacer."
+        },
+        {
+          "type": "fill",
+          "q": "Los vecinos tienen de solicitar una clave.",
+          "segments": [
+            "Los vecinos ",
+            "tienen de",
+            " solicitar una clave."
+          ],
+          "answers": [
+            "tienen que"
+          ],
+          "ex": "El enlace de tener que es que."
+        },
+        {
+          "type": "fill",
+          "q": "Mi hermano debe que renovar el permiso.",
+          "segments": [
+            "Mi hermano ",
+            "debe que",
+            " renovar el permiso."
+          ],
+          "answers": [
+            "debe",
+            "debe de"
+          ],
+          "ex": "Para expresar obligación se prefiere debe sin preposición. También se admite debe de."
+        },
+        {
+          "type": "fill",
+          "q": "Mis padres tenía que desplazarse cada semana.",
+          "segments": [
+            "Mis padres ",
+            "tenía que",
+            " desplazarse cada semana."
+          ],
+          "answers": [
+            "tenían que"
+          ],
+          "ex": "El auxiliar concuerda con mis padres."
+        },
+        {
+          "type": "fill",
+          "q": "Podemos de consultar el archivo desde casa.",
+          "segments": [
+            "",
+            "Podemos de",
+            " consultar el archivo desde casa."
+          ],
+          "answers": [
+            "podemos"
+          ],
+          "ex": "Poder se une directamente al infinitivo."
+        },
+        {
+          "type": "fill",
+          "q": "Para entrar en la sala habrán que mostrar las entradas.",
+          "segments": [
+            "Para entrar en la sala ",
+            "habrán que",
+            " mostrar las entradas."
+          ],
+          "answers": [
+            "habrá que"
+          ],
+          "ex": "El auxiliar impersonal va en singular también en futuro. Las entradas es el complemento de mostrar."
         }
       ]
     }
@@ -807,11 +840,11 @@ window.ISP10_UNITS[5] = {
       const title=add(box,'summary',(i+1)+'. '+g.title),mark=add(title,'span',d.marks[i]||'','mark');
       add(box,'p',g.instruction,'task');
       if(g.intro)box.insertAdjacentHTML('beforeend',g.intro);
-      if(open)add(box,'p','Escribe en las casillas. Para enviar tus respuestas a la tutora por correo electrónico, pulsa «Descargar texto» y adjunta el archivo.','note');
+      if(open)add(box,'p','Al comparar tu respuesta con el modelo, comprueba que has usado la perífrasis adecuada y que has conservado el significado. La redacción puede variar.','note');
       const f=add(box,'form'), fields=g.items.map((item,j)=>{
         const q=open?item:p.questions[item],k=i+'-'+j, field=add(f,'fieldset');
         const legend=add(field,'legend',(j+1)+'. ');
-        if(i===7)add(legend,'del',q.q);else legend.append(q.q);
+        if(q.segments){legend.append(q.segments[0]);add(legend,'del',q.segments[1]);legend.append(q.segments[2]);}else legend.append(q.q);
         const val=open?state.writings[key+k]:d.answers[k];
         if(q.options)q.options.forEach((opt,n)=>{
           const label=add(field,'label'),a=add(label,'input');a.type='radio';a.name=k;a.value=String(n);
@@ -828,18 +861,18 @@ window.ISP10_UNITS[5] = {
         return {q,k,out};
       });
       add(f,'button',open?'Ver respuestas modelo':'Corregir respuestas','go');
-      if(open){const dl=add(f,'button','Descargar texto','go save');dl.type='button';
-        dl.onclick=()=>downloadText('ISP10-5.1-'+(i+1)+'.txt',[g.title,...fields.map(({q,k})=>q.q+'\n'+(state.writings[key+k]||''))].join('\n\n'))}
-      const status=add(f,'p','','note');status.setAttribute('role','status');
+            const status=add(f,'p','','note');status.setAttribute('role','status');
       function review(restore){
         let count=0,score=0;
         fields.forEach(({q,k,out})=>{
           const v=f.elements.namedItem(k).value.trim();
           if(v)count++;
-          if(open){out.textContent='Modelo: '+q.model+' '+q.ex;return}
+          if(open){out.textContent='Una solución posible: '+q.model+' '+q.ex;return}
           if(!v){out.textContent='Sin responder.';return}
           const ok=checkAnswer(q,v);if(ok)score++;
-          out.textContent=(ok?'Correcto. ':'Solución: '+solution(q)+'. ')+q.ex;
+          const sol=q.segments?q.segments[0]+q.answers[0]+q.segments[2]:q.answers?q.q.split('→').pop().trim().replace('___',q.answers[0]).replace(/\s*\([^)]*\)$/,''):solution(q);
+          const corrected=sol.charAt(0).toUpperCase()+sol.slice(1);
+          out.textContent=(ok?'Correcto. ':'')+(!ok||q.segments?'Solución: '+corrected+(/[.!?]$/.test(corrected)?' ':'. '):'')+q.ex;
         });
         const total=fields.length;
         status.textContent=open?'Respuestas escritas: '+count+' de '+total+'. Modelos disponibles junto a cada respuesta.':'Aciertos: '+score+' de '+count+' respuestas. Sin responder: '+(total-count)+'.';
