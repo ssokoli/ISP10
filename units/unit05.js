@@ -24,6 +24,14 @@ window.ISP10_UNITS[5] = {
       "type": "Gramática",
       "index": "5.2",
       "short": "Inicio, repetición, duración, interrupción y resultado de una acción"
+    },
+    {
+      "id": "verbos-de-cambio",
+      "title": "Verbos de cambio",
+      "type": "Gramática",
+      "icon": "▤",
+      "index": "5.3",
+      "short": "Ponerse, quedarse, hacerse, volverse, convertirse en y llegar a ser"
     }
   ],
   "pages": {
@@ -1593,6 +1601,857 @@ window.ISP10_UNITS[5] = {
         }
       ],
       "blocks": "<style>#main .u52 .horas{display:flex;gap:8px;flex-wrap:wrap}\n#main .u52 .horas button{padding:7px 12px;color:#0a223a;background:white;border:1px solid #536e84;font:inherit;cursor:pointer}\n#main .u52 .horas [aria-pressed=true]{color:white;background:#9c0d69;font-weight:bold}\n.eje52{margin:28px 22px 10px;height:7px;background:#d3dce6}\n.eje52 div{background:#0a223a;height:100%;width:66.666%;position:relative}\n.eje52 div:after{content:\"\";position:absolute;right:-2px;top:-7px;background:#ac0e72;width:4px;height:21px}\n.marcas52{display:flex;justify-content:space-between;font-size:15px;font-variant-numeric:tabular-nums}\n.paginas52{display:grid;grid-template-columns:repeat(10,1fr);gap:3px}\n.paginas52 span{text-align:center;border:1px solid #9aafbf;font-size:15px}\n.paginas52 .leida{background:#0a223a;color:white;font-weight:bold;border-bottom:4px solid #b00f77}\n#main .u52 figure{break-inside:avoid}\n#main .u52 .gridwrap td{hyphens:auto}\n#main .u52 .greek-hint{font:inherit}\n#main .u52 .go:focus-visible,#main .u52 button:focus-visible{outline:3px solid #0a223a;outline-offset:3px}\n@media(max-width:720px){#main .u52 .gridwrap table{min-width:0}#main .u52 .gridwrap :is(th,td){padding:7px 4px;line-height:1.45;overflow-wrap:anywhere;hyphens:auto}#main .u52 .gridwrap button.greek-hint{white-space:normal;overflow-wrap:anywhere;max-width:100%}#main .u52 .horas button{padding:7px 9px}}</style><div class=\"u51 u52\"><section id=\"aspecto-1\"><h2>Modalidad y aspecto</h2><p>En la <a href=\"#perifrasis-modales\">sección 5.1</a> vimos cómo expresar una obligación o una posibilidad. Ahora vamos a observar en qué momento de una actividad se sitúa quien habla.</p><div class=\"def\"><b>Definición</b>Las <button type=\"button\" class=\"greek-hint\" aria-expanded=\"false\" data-greek=\"Εδώ οι περιφράσεις δείχνουν, μεταξύ άλλων, αν μια ενέργεια αρχίζει, συνεχίζεται, επαναλαμβάνεται ή σταματά.\">perífrasis aspectuales</button> permiten presentar una acción en distintas fases de su desarrollo. También pueden indicar que se repite o situarla en el tiempo con respecto a otra acción.</div><figure><b>Una misma actividad, tres perspectivas</b><p><b>Tengo que ordenar</b> las fotos. Es una tarea pendiente que considero necesaria.</p><p><b>He empezado a ordenar</b> las fotos. La tarea ya está en marcha.</p><p><b>He dejado de ordenar</b> las fotos. He interrumpido la tarea. Quizá queden fotos por ordenar.</p></figure><p>En los dos últimos ejemplos, el auxiliar aparece en un tiempo compuesto. El enlace <i>a</i> o <i>de</i> pertenece a la construcción y se mantiene al cambiar el tiempo verbal.</p></section><section id=\"aspecto-2\"><h2>Inminencia e inicio</h2><div class=\"gridwrap\" tabindex=\"0\"><table><thead><tr><th scope=\"col\">Construcción</th><th scope=\"col\">Ejemplo</th><th scope=\"col\">Interpretación</th></tr></thead><tbody><tr><td>ir a + infinitivo</td><td>Voy a digitalizar el archivo el año que viene.</td><td>Es un proyecto de futuro. Puede faltar mucho tiempo.</td></tr><tr><td>estar a punto de + infinitivo</td><td>Están a punto de cerrar la sala.</td><td>El cierre se presenta como <button type=\"button\" class=\"greek-hint\" aria-expanded=\"false\" data-greek=\"κάτι που πρόκειται να συμβεί από στιγμή σε στιγμή\">inminente</button>.</td></tr><tr><td>empezar a / comenzar a + infinitivo</td><td>En 1998 empezamos a guardar las fotos en CD.</td><td>Se indica cuándo empezó una práctica.</td></tr><tr><td>ponerse a + infinitivo</td><td>Al abrir la caja, mi padre se puso a contar anécdotas.</td><td>Se destaca el paso a una nueva actividad.</td></tr></tbody></table></div><figure><b>Una acción que no llegó a realizarse</b><p><i>Estuve a punto de borrar la única copia, pero vi el aviso a tiempo.</i></p><p>¿Borré la copia? No. En cambio, <i>empecé a borrar los archivos</i> indica que el proceso llegó a iniciarse.</p></figure><p>En <i>se puso a contar</i>, el pronombre cambia con la persona. <i>Me puse a contar, nos pusimos a contar</i>. También puede empezar un fenómeno sin que nadie lo decida, como en <i>se puso a llover</i>.</p></section><section id=\"aspecto-3\"><h2>Repetición y reanudación</h2><p>Con <b>volver a + infinitivo</b> indicamos que algo ya había ocurrido antes. El contexto permite distinguir dos interpretaciones.</p><figure><b>¿Qué se repite?</b><p><i>La imagen salió <button type=\"button\" class=\"greek-hint\" aria-expanded=\"false\" data-greek=\"θολή, όχι καθαρή\">borrosa</button> y <b>volví a escanearla</b>.</i> Hice una segunda copia de la misma imagen.</p><p><i>Después de diez años sin tocar el piano, <b>volvió a tocar</b> en público.</i> Retomó una actividad tras una pausa.</p></figure><p>El pronombre puede aparecer en dos posiciones. <i>La volví a escanear</i> y <i>volví a escanearla</i> expresan lo mismo.</p></section><section id=\"aspecto-4\"><h2>Desarrollo, continuidad y duración</h2><div class=\"gridwrap\" tabindex=\"0\"><table><thead><tr><th scope=\"col\">Construcción</th><th scope=\"col\">Ejemplo</th><th scope=\"col\">¿Qué destaca?</th></tr></thead><tbody><tr><td>estar + gerundio</td><td>Estoy buscando las fotos de la excursión.</td><td>La actividad está en curso.</td></tr><tr><td>seguir / continuar + gerundio</td><td>Sigo buscando las fotos.</td><td>La búsqueda había empezado antes y continúa.</td></tr><tr><td>llevar + duración + gerundio</td><td>Llevo dos horas buscando las fotos.</td><td>El tiempo transcurrido desde que empezó la búsqueda.</td></tr><tr><td>andar + gerundio</td><td>Estos días ando preguntando a mis antiguos compañeros.</td><td>La actividad se reparte en distintos momentos de un período.</td></tr></tbody></table></div><figure class=\"reloj\"><b>¿Cuánto tiempo lleva buscando?</b><p>Elena empezó a buscar a las cuatro. Elige la hora desde la que observas la búsqueda.</p><div class=\"horas\"><button type=\"button\" aria-pressed=\"false\">17:00</button><button type=\"button\" aria-pressed=\"true\">18:00</button><button type=\"button\" aria-pressed=\"false\">19:00</button></div><div class=\"eje52\" aria-hidden=\"true\"><div></div></div><div class=\"marcas52\" aria-hidden=\"true\"><span>16:00</span><span>17:00</span><span>18:00</span><span>19:00</span></div><p aria-live=\"polite\">Son las seis. Elena lleva dos horas buscando las fotos.</p></figure><figure><b>El <button type=\"button\" class=\"greek-hint\" aria-expanded=\"false\" data-greek=\"Το χρονικό σημείο με βάση το οποίο περιγράφουμε τι έχει προηγηθεί ή πόσο διαρκεί κάτι.\">punto de referencia</button> puede estar en el pasado</b><p><i>A las seis <b>llevaba</b> dos horas <b>buscando</b> las fotos.</i> Empecé a las cuatro. La frase no dice a qué hora terminé.</p><p><i>Busqué las fotos durante dos horas.</i> Presento la búsqueda como un período cerrado.</p></figure><p>Con <b>sin + infinitivo</b> también podemos hablar de algo que no ha ocurrido. <i>Sigo sin encontrar las fotos</i> indica que la búsqueda aún no ha dado resultado. <i>Llevo dos años sin ver a Ana</i> indica cuánto tiempo ha pasado desde la última vez que la vi.</p></section><section id=\"aspecto-5\"><h2>Interrupción y finalización</h2><figure><b>¿Quedó algo por hacer?</b><p><i>Dejé de leer el informe a las nueve.</i> Sé cuándo interrumpí la lectura. No sé si llegué a la última página.</p><p><i>Terminé de leer el informe a las nueve.</i> Llegué al final.</p></figure><p><b>Dejar de + infinitivo</b> puede expresar también el abandono de una costumbre. <i>Dejamos de imprimir las fotos cuando compramos el primer móvil con cámara.</i></p><figure><b>La lectura de un informe de diez páginas</b><p>Dejé de leer en la página cuatro.</p><div aria-hidden=\"true\" class=\"paginas52\"><span class=\"leida\">1</span><span class=\"leida\">2</span><span class=\"leida\">3</span><span class=\"leida\">4</span><span>5</span><span>6</span><span>7</span><span>8</span><span>9</span><span>10</span></div><p>Terminé de leer el informe.</p><div aria-hidden=\"true\" class=\"paginas52\"><span class=\"leida\">1</span><span class=\"leida\">2</span><span class=\"leida\">3</span><span class=\"leida\">4</span><span class=\"leida\">5</span><span class=\"leida\">6</span><span class=\"leida\">7</span><span class=\"leida\">8</span><span class=\"leida\">9</span><span class=\"leida\">10</span></div></figure><h3>El efecto de la negación</h3><i>No dejó de hacer preguntas</i> significa que siguió preguntando. En una recomendación como <i>No dejes de visitar el archivo</i>, quien habla te anima a visitarlo.</section><section id=\"aspecto-6\"><h2>Acciones recientes y otros usos de acabar</h2><div class=\"gridwrap\" tabindex=\"0\"><table><thead><tr><th scope=\"col\">Ejemplo</th><th scope=\"col\">Interpretación</th></tr></thead><tbody><tr><td>Acabo de enviar el archivo.</td><td>Lo he enviado hace muy poco.</td></tr><tr><td>Cuando llamaste, acababa de enviarlo.</td><td>Lo envié poco antes de tu llamada.</td></tr><tr><td>Acabé de clasificar las fotos a medianoche.</td><td>A esa hora terminé la tarea.</td></tr><tr><td>Después de mucho discutir, acabamos guardándolo todo.</td><td>Esa fue la decisión final, quizá inesperada.</td></tr></tbody></table></div><figure><b>Un contraste frecuente</b><p><i>No acabo de entender la pregunta.</i> La entiendo solo en parte o me sigue resultando confusa.</p><p><i>Acabo de entender la pregunta.</i> La he entendido hace un instante.</p></figure></section><section id=\"aspecto-7\"><h2>Resultado y acumulación</h2><p>Compara <i>llevo dos horas escribiendo</i> con <i>llevo dos páginas escritas</i>. En el primer caso medimos tiempo. En el segundo contamos lo que se ha hecho hasta ahora.</p><div class=\"gridwrap\" tabindex=\"0\"><table><thead><tr><th scope=\"col\">Construcción</th><th scope=\"col\">Ejemplo</th><th scope=\"col\">Qué expresa</th></tr></thead><tbody><tr><td>tener + participio</td><td>Ya tengo preparadas las entrevistas.</td><td>El resultado está disponible.</td></tr><tr><td>llevar + participio</td><td>Llevo grabadas tres entrevistas de las ocho previstas.</td><td>Es un <button type=\"button\" class=\"greek-hint\" aria-expanded=\"false\" data-greek=\"προσωρινός απολογισμός\">balance provisional</button>.</td></tr><tr><td>dejar + participio</td><td>Dejé guardadas las copias en el servidor.</td><td>Así quedaron las copias después de mi intervención.</td></tr><tr><td>acabar + participio</td><td>Al final del día, las dos acabamos <button type=\"button\" class=\"greek-hint\" aria-expanded=\"false\" data-greek=\"εξαντλημένες\">agotadas</button>.</td><td>Se describe el estado final de las personas.</td></tr></tbody></table></div><div class=\"def\"><b>Concordancia</b>En los tres primeros ejemplos el participio concuerda con el complemento directo. En <i>acabamos agotadas</i>, se refiere al sujeto. Con <i>haber</i> en un tiempo compuesto, el participio no cambia. Compara <i>he grabado dos entrevistas</i> y <i>tengo grabadas dos entrevistas</i>.</div><details><summary>¿Son siempre perífrasis las construcciones con participio?</summary><p>El análisis depende de la construcción. En <i>acabamos agotadas</i>, por ejemplo, <i>agotadas</i> describe cómo quedamos. Para usar estas expresiones, fíjate en qué resultado se presenta y con qué palabra concuerda el participio.</p></details></section><section id=\"aspecto-8\"><h2>Contrastes con el griego</h2><div class=\"gridwrap\" tabindex=\"0\"><table><thead><tr><th scope=\"col\">Griego</th><th scope=\"col\">Español</th><th scope=\"col\">Observa</th></tr></thead><tbody><tr><td>Μόλις έφτασα.</td><td>Acabo de llegar.</td><td>El presente de acabar sitúa la llegada justo antes del momento de hablar.</td></tr><tr><td>Μόλις είχα φτάσει όταν άρχισε να βρέχει.</td><td>Acababa de llegar cuando empezó a llover.</td><td>El punto de referencia está en el pasado.</td></tr><tr><td>Έχω τρία χρόνια να τη δω.</td><td>Llevo tres años sin verla.</td><td>Se mide el tiempo transcurrido sin que ocurra la acción.</td></tr><tr><td>Συνεχίζει να δουλεύει από το σπίτι.</td><td>Sigue trabajando desde casa.</td><td>Después de seguir se usa aquí el gerundio.</td></tr><tr><td>Άρχισε να γελάει.</td><td>Empezó a reírse.</td><td>Después de empezar se usa a + infinitivo.</td></tr></tbody></table></div><p>En griego, tanto <i>συνεχίζει να</i> como <i>άρχισε να</i> llevan <i>να</i>. En español, la elección entre gerundio e infinitivo depende del auxiliar y del sentido de la construcción.</p></section><section id=\"aspecto-9\"><h2>Errores frecuentes</h2><div class=\"gridwrap\" tabindex=\"0\"><table><thead><tr><th scope=\"col\">Forma incorrecta</th><th scope=\"col\">Corrección</th><th scope=\"col\">Explicación</th></tr></thead><tbody><tr><td><del>Empezó de llover.</del></td><td>Empezó a llover.</td><td>Empezar exige a ante el infinitivo.</td></tr><tr><td><del>Volví llamar a Inés.</del></td><td>Volví a llamar a Inés.</td><td>La repetición se expresa con volver a.</td></tr><tr><td><del>Sigue a trabajar aquí.</del></td><td>Sigue trabajando aquí.</td><td>Para expresar continuidad usamos seguir + gerundio.</td></tr><tr><td><del>Llevo seis meses sin viéndola.</del></td><td>Llevo seis meses sin verla.</td><td>Después de sin usamos infinitivo.</td></tr><tr><td><del>Ya tengo escrito dos cartas.</del></td><td>Ya tengo escritas dos cartas.</td><td>Escritas concuerda con cartas.</td></tr></tbody></table></div><p class=\"foot\">Consulta gramatical · <a href=\"https://www.rae.es/gtg/per%C3%ADfrasis-verbal-tempoaspectual\">Glosario de términos gramaticales, RAE y ASALE</a>.</p></section></div>"
+    },
+    "verbos-de-cambio": {
+      "groups": [
+        {
+          "title": "El sentido del cambio",
+          "instruction": "Elige la interpretación que mejor recoge el cambio descrito en cada situación.",
+          "items": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "title": "El verbo y su complemento",
+          "instruction": "Elige la continuación que encaje tanto con la construcción verbal como con la situación.",
+          "items": [
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ]
+        },
+        {
+          "title": "Las formas del pasado",
+          "instruction": "Completa las frases con el pretérito indefinido del verbo entre paréntesis. Incluye el pronombre cuando forme parte del verbo.",
+          "items": [
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19
+          ]
+        },
+        {
+          "title": "Una misma situación desde dos perspectivas",
+          "instruction": "Reformula cada oración cambiando el sujeto. Si el sujeto es la causa del cambio, pasa a serlo quien lo experimenta, y viceversa. Conserva toda la información.",
+          "items": [
+            {
+              "q": "El ruido de las motos me pone nervioso.",
+              "model": "Me pongo nervioso con el ruido de las motos.",
+              "ex": "Ahora el sujeto es yo. También vale «Me pongo nervioso cuando oigo el ruido de las motos»."
+            },
+            {
+              "q": "Las dos hermanas se ponen de mal humor con los cortes de luz.",
+              "model": "Los cortes de luz ponen de mal humor a las dos hermanas.",
+              "ex": "El nuevo sujeto es «los cortes de luz». También se puede decir «A las dos hermanas las ponen de mal humor los cortes de luz»."
+            },
+            {
+              "q": "Las obras convirtieron la calle en una zona peatonal.",
+              "model": "Con las obras, la calle se convirtió en una zona peatonal.",
+              "ex": "La calle pasa a ser el sujeto singular. También puedes empezar con «A raíz de las obras»."
+            },
+            {
+              "q": "El sótano se convirtió en un estudio gracias al trabajo de los vecinos.",
+              "model": "Los vecinos convirtieron el sótano en un estudio.",
+              "ex": "También vale «El trabajo de los vecinos convirtió el sótano en un estudio». El resultado conserva en."
+            },
+            {
+              "q": "La noticia puso muy contentas a las jugadoras.",
+              "model": "Las jugadoras se pusieron muy contentas al conocer la noticia.",
+              "ex": "El verbo pasa al plural. El adjetivo ya se refería a las jugadoras en la frase inicial."
+            },
+            {
+              "q": "Con la llegada del tren, el pueblo se convirtió en un destino turístico.",
+              "model": "La llegada del tren convirtió el pueblo en un destino turístico.",
+              "ex": "El nuevo sujeto es la llegada del tren. Se mantiene la transformación del pueblo."
+            }
+          ]
+        },
+        {
+          "title": "Cambios y fases de una acción",
+          "instruction": "Elige la frase que corresponda a la situación. Fíjate en lo que viene después del verbo.",
+          "items": [
+            20,
+            21,
+            22,
+            23,
+            24,
+            25
+          ]
+        },
+        {
+          "title": "El participio y el adjetivo",
+          "instruction": "Completa cada frase con la forma de la palabra entre paréntesis que corresponda en ese contexto.",
+          "items": [
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33
+          ]
+        },
+        {
+          "title": "Expresiones con colores",
+          "instruction": "Reescribe cada situación en una oración con una de las expresiones de color estudiadas. Conserva la persona y el tiempo verbal.",
+          "items": [
+            {
+              "q": "En cuanto todos me miraron, me ruboricé de vergüenza. Habla Inés.",
+              "model": "En cuanto todos me miraron, me puse roja de vergüenza.",
+              "ex": "También vale «me puse colorada». La hablante es Inés."
+            },
+            {
+              "q": "En mitad del discurso olvidé de repente lo que iba a decir.",
+              "model": "En mitad del discurso me quedé en blanco.",
+              "ex": "En blanco no cambia de forma según el género de quien habla."
+            },
+            {
+              "q": "Al enterarse del accidente, mis dos hermanas palidecieron.",
+              "model": "Al enterarse del accidente, mis dos hermanas se quedaron blancas.",
+              "ex": "También puedes decir «se pusieron blancas». El adjetivo concuerda con hermanas."
+            },
+            {
+              "q": "Me irrita muchísimo que me llamen cuando estoy comiendo. Habla Andrés.",
+              "model": "Me pone negro que me llamen cuando estoy comiendo.",
+              "ex": "La expresión es coloquial. Se mantiene el subjuntivo tras la reacción emotiva."
+            },
+            {
+              "q": "Después de la función, los críticos hablaron muy mal del director.",
+              "model": "Después de la función, los críticos pusieron verde al director.",
+              "ex": "Aquí poner verde a alguien significa criticarlo duramente."
+            },
+            {
+              "q": "Siempre que le preguntan por su primer concierto, Ana se sonroja.",
+              "model": "Siempre que le preguntan por su primer concierto, Ana se pone roja.",
+              "ex": "Se trata de una reacción habitual. También puedes usar «se pone colorada»."
+            }
+          ]
+        },
+        {
+          "title": "Revisión de mensajes",
+          "instruction": "Localiza el error y escribe la oración completa corregida. Conserva el verbo de cambio y el tiempo verbal.",
+          "items": [
+            {
+              "q": "Tras la reforma, los dos locales se convirtió en una escuela de música.",
+              "model": "Tras la reforma, los dos locales se convirtieron en una escuela de música.",
+              "ex": "El sujeto es los dos locales. Que el resultado sea una sola escuela no cambia la concordancia."
+            },
+            {
+              "q": "Mi hermana se ha hecha vegetariana.",
+              "model": "Mi hermana se ha hecho vegetariana.",
+              "ex": "Después de ha se utiliza hecho. El adjetivo vegetariana sí concuerda con hermana."
+            },
+            {
+              "q": "Cuando nos llamaron al escenario, nos pusimos muy nerviosa las tres.",
+              "model": "Cuando nos llamaron al escenario, nos pusimos muy nerviosas las tres.",
+              "ex": "Las tres exige el plural. También es natural «las tres nos pusimos muy nerviosas»."
+            },
+            {
+              "q": "La última entrevista se convirtió en el programa más escuchada del año.",
+              "model": "La última entrevista se convirtió en el programa más escuchado del año.",
+              "ex": "Escuchado modifica a programa, no a entrevista."
+            },
+            {
+              "q": "Con el tiempo, llegamos ser buenos amigos.",
+              "model": "Con el tiempo, llegamos a ser buenos amigos.",
+              "ex": "El enlace de llegar a ser es a."
+            },
+            {
+              "q": "La avería dejó a los vecinos sin luz y nosotros también se quedaron a oscuras.",
+              "model": "La avería dejó a los vecinos sin luz y nosotros también nos quedamos a oscuras.",
+              "ex": "Nosotros requiere nos y la primera persona del plural."
+            },
+            {
+              "q": "Después de la mudanza, las dos se han volvido más sociables.",
+              "model": "Después de la mudanza, las dos se han vuelto más sociables.",
+              "ex": "El participio de volver es irregular. Se conserva vuelto después de han."
+            },
+            {
+              "q": "Gracias al trabajo de los vecinos, el garaje se convirtió una sala de ensayo.",
+              "model": "Gracias al trabajo de los vecinos, el garaje se convirtió en una sala de ensayo.",
+              "ex": "El grupo que designa el resultado va introducido por en."
+            }
+          ]
+        },
+        {
+          "title": "La radio del mercado · Comprensión lectora",
+          "instruction": "Lee el testimonio de Marina y elige la respuesta que mejor se ajuste a lo que cuenta.",
+          "items": [
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            40,
+            41
+          ],
+          "intro": "<figure><b>La radio del mercado</b><p>Mi padre vendía fruta y yo le ayudaba a recoger el puesto al final de la mañana. Un sábado nos dijeron que en septiembre nos trasladarían al edificio nuevo. A mi amiga Elena se le ocurrió grabar las voces de los comerciantes antes de que se dispersaran. Ella tenía una grabadora. Yo, una libreta llena de preguntas.</p><p>Nos sentamos frente a Paco, el pescadero. En cuanto Elena me hizo una señal, me quedé en blanco. Elena tuvo el acierto de no apagar la grabadora. Durante unos segundos solo se oyeron las persianas de los últimos puestos que cerraban. «Eso también deberíais guardarlo», dijo Paco. Y empezó a hablar de cómo reconocía a cada vecino por el ruido que hacía al cerrar.</p><p>Después del traslado, los vecinos conseguimos que nos cedieran el antiguo puesto de flores. Lo convertimos en un estudio con dos micrófonos prestados. Lo que empezó como una colección de entrevistas llegó a ser un programa semanal. Cuando empezaron a llamarnos antiguos vecinos desde Alemania y Argentina, entendimos que nos escuchaban mucho más allá del barrio.</p><p>Antes me ponía nerviosa el silencio. Ahora, si alguien se toma su tiempo para responder, espero. A veces es entonces cuando empieza la conversación. Y cada sábado, al principio del programa, todavía se oyen aquellas persianas.</p><small>Marina · Relato original de ficción</small></figure>"
+        },
+        {
+          "title": "Del griego al español",
+          "instruction": "Traduce cada mensaje completo. Usa uno de los seis verbos de cambio estudiados y conserva el sentido que tiene en ese contexto.",
+          "items": [
+            {
+              "q": "Μόλις άκουσε το όνομά της, η Άννα κοκκίνισε.",
+              "model": "En cuanto oyó su nombre, Ana se puso roja.",
+              "ex": "También vale «se puso colorada». «Se sonrojó» expresa la misma reacción, pero no usa uno de los seis verbos pedidos."
+            },
+            {
+              "q": "Μετά το κλείσιμο του εργοστασίου, ο πατέρας μου έμεινε χωρίς δουλειά.",
+              "model": "Tras el cierre de la fábrica, mi padre se quedó sin trabajo.",
+              "ex": "También puedes decir «se quedó sin empleo». Interesa la situación resultante."
+            },
+            {
+              "q": "Με τα χρόνια ο Πέτρος έγινε πιο υπομονετικός.",
+              "model": "Con los años, Petros se volvió más paciente.",
+              "ex": "«Se hizo más paciente» también es posible. El cambio se presenta como una evolución gradual."
+            },
+            {
+              "q": "Το παλιό σχολείο μετατράπηκε σε μουσείο.",
+              "model": "El antiguo colegio se convirtió en un museo.",
+              "ex": "También vale «La antigua escuela se convirtió en museo». El nombre que expresa el resultado va precedido de en."
+            },
+            {
+              "q": "Ξεκίνησε ως βοηθός και έφτασε να γίνει διευθύντρια του ραδιοφωνικού σταθμού.",
+              "model": "Empezó como ayudante y llegó a ser directora de la emisora.",
+              "ex": "Se destaca el puesto que alcanzó."
+            },
+            {
+              "q": "Όταν ήρθε η σειρά μου να μιλήσω, ξέχασα ξαφνικά τι ήθελα να πω.",
+              "model": "Cuando me tocó hablar, me quedé en blanco.",
+              "ex": "No se indica un cambio de color. La expresión en blanco comunica el bloqueo momentáneo."
+            },
+            {
+              "q": "Οι δύο φίλες μου έγιναν μέλη της τοπικής λέσχης ανάγνωσης.",
+              "model": "Mis dos amigas se hicieron socias del club de lectura local.",
+              "ex": "También vale «Mis dos amigas se hicieron miembros del club de lectura local»."
+            },
+            {
+              "q": "Στην αρχή δεν γνωριζόμασταν καν. Τελικά γίναμε πολύ καλοί φίλοι.",
+              "model": "Al principio ni siquiera nos conocíamos. Al final nos hicimos muy buenos amigos.",
+              "ex": "«Llegamos a ser muy buenos amigos» destaca el resultado de la relación."
+            }
+          ]
+        },
+        {
+          "title": "Cambios en la vida cotidiana",
+          "instruction": "Responde a cada pregunta con una frase completa. Usa un verbo de cambio e integra los datos de la situación.",
+          "items": [
+            {
+              "q": "—¿Qué fue del antiguo aparcamiento? Ahora hay un parque en ese mismo espacio.",
+              "model": "El antiguo aparcamiento se convirtió en un parque.",
+              "ex": "El aparcamiento es el lugar que cambia de función. El resultado se introduce con en."
+            },
+            {
+              "q": "—¿Cómo reaccionaste al ver a tu mejor amiga en la puerta? No esperabas la visita y la alegría te impidió hablar.",
+              "model": "Me quedé sin palabras de la alegría porque no esperaba verla.",
+              "ex": "Se destaca el efecto de la sorpresa. «Me puse muy contenta» por sí solo no recoge la dificultad para hablar."
+            },
+            {
+              "q": "—¿Por qué no me llamaste desde el tren? El móvil se apagó porque se agotó la batería.",
+              "model": "No te llamé porque me quedé sin batería en el tren.",
+              "ex": "También puedes decir «mi móvil se quedó sin batería»."
+            },
+            {
+              "q": "—¿Qué tal se llevan ahora tus hijos? Antes discutían por todo y ahora escuchan más las opiniones del otro.",
+              "model": "Se han vuelto más tolerantes y ahora se escuchan más.",
+              "ex": "«Se han hecho más tolerantes» también es posible. El perfecto conecta el cambio con la situación actual."
+            },
+            {
+              "q": "—¿Qué pasó con aquel pequeño taller de bicicletas? Al cabo de veinte años era la empresa más grande del pueblo.",
+              "model": "En veinte años, el taller llegó a ser la empresa más grande del pueblo.",
+              "ex": "«Se convirtió en la empresa más grande del pueblo» también expresa el cambio. Llegar a ser destaca el alcance de la evolución."
+            },
+            {
+              "q": "—¿Cómo fue tu primer día en la radio? Al principio te temblaban las manos, pero al final disfrutaste de la experiencia.",
+              "model": "Al principio me puse tan nerviosa que me temblaban las manos, pero al final me lo pasé muy bien.",
+              "ex": "También vale «nervioso». La respuesta debe incluir tanto la reacción inicial como la valoración final."
+            }
+          ]
+        },
+        {
+          "title": "Autoevaluación",
+          "instruction": "Elige la opción que mejor encaje con el contexto y la construcción verbal.",
+          "items": [
+            42,
+            43,
+            44,
+            45,
+            46,
+            47,
+            48,
+            49,
+            50,
+            51
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "q": "Al escuchar su voz en la radio por primera vez, Leo se puso colorado.",
+          "options": [
+            "Desde entonces tiene la cara roja.",
+            "Se ruborizó en ese momento.",
+            "Se quedó sin saber qué decir."
+          ],
+          "answer": 1,
+          "ex": "El color describe una reacción visible. No sabemos cuánto duró ni si Leo pudo hablar."
+        },
+        {
+          "type": "choice",
+          "q": "La última tienda del barrio se convirtió en una cafetería.",
+          "options": [
+            "El local cambió de función.",
+            "La tienda empezó a vender café además de sus productos.",
+            "La tienda se trasladó al lado de una cafetería."
+          ],
+          "answer": 0,
+          "ex": "La cafetería sustituyó a la tienda en el mismo local."
+        },
+        {
+          "type": "choice",
+          "q": "Después de la operación, Julia se quedó sin voz durante dos días.",
+          "options": [
+            "Decidió guardar silencio durante dos días.",
+            "Empezó a hablar dos días antes de la operación.",
+            "Pasó dos días sin poder hablar."
+          ],
+          "answer": 2,
+          "ex": "Quedarse sin voz indica una pérdida. La duración aparece en el propio enunciado."
+        },
+        {
+          "type": "choice",
+          "q": "Con el tiempo, mi hermano se volvió más tolerante con las críticas.",
+          "options": [
+            "En una ocasión decidió no responder.",
+            "Volvió a criticar a los demás.",
+            "Cambió su forma habitual de reaccionar."
+          ],
+          "answer": 2,
+          "ex": "Se describe una evolución en su actitud ante las críticas que recibe."
+        },
+        {
+          "type": "choice",
+          "q": "En el segundo año de carrera, Pablo se hizo socio del cineclub.",
+          "options": [
+            "Fundó el cineclub.",
+            "Se incorporó al cineclub como miembro.",
+            "Fue elegido presidente del cineclub."
+          ],
+          "answer": 1,
+          "ex": "Hacerse socio significa adquirir la condición de miembro. No dice qué cargo ocupa."
+        },
+        {
+          "type": "choice",
+          "q": "El precio del alquiler llegó a ser el doble de mi sueldo.",
+          "options": [
+            "En algún momento alcanzó esa cantidad.",
+            "Siempre fue el doble de mi sueldo.",
+            "Se redujo a la mitad de mi sueldo."
+          ],
+          "answer": 0,
+          "ex": "Llegar a ser destaca el nivel alcanzado. No indica que el precio siga siendo el mismo."
+        },
+        {
+          "type": "choice",
+          "q": "Al oír el nombre de la ganadora, su madre se puso ___. No podía contener las lágrimas de alegría.",
+          "options": [
+            "sin palabras",
+            "en blanco",
+            "a llorar"
+          ],
+          "answer": 2,
+          "ex": "Ponerse a llorar expresa el inicio de una acción. Para expresar el estado usaríamos quedarse sin palabras."
+        },
+        {
+          "type": "choice",
+          "q": "En mitad de la entrevista, la invitada se quedó ___. Hubo que traerle papel y lápiz para que escribiera sus respuestas.",
+          "options": [
+            "sin papel",
+            "sin voz",
+            "en la sala de espera"
+          ],
+          "answer": 1,
+          "ex": "El hecho de que tuviera que responder por escrito apunta a la pérdida de la voz."
+        },
+        {
+          "type": "choice",
+          "q": "El antiguo cine se convirtió ___ después de las obras.",
+          "options": [
+            "una sala de conciertos",
+            "en una sala de conciertos",
+            "a una sala de conciertos"
+          ],
+          "answer": 1,
+          "ex": "Convertirse introduce el resultado con en."
+        },
+        {
+          "type": "choice",
+          "q": "A fuerza de practicar, las dos hermanas llegaron ___ de la orquesta.",
+          "options": [
+            "a ser las solistas",
+            "ser las solistas",
+            "en las solistas"
+          ],
+          "answer": 0,
+          "ex": "En llegar a ser se mantiene la preposición a."
+        },
+        {
+          "type": "choice",
+          "q": "Cuando nos dijeron que no había copia de la grabación, todos nos quedamos ___. Nadie sabía qué decir.",
+          "options": [
+            "sin palabras",
+            "de palabras",
+            "a palabras"
+          ],
+          "answer": 0,
+          "ex": "Quedarse sin palabras expresa que la impresión impide responder."
+        },
+        {
+          "type": "choice",
+          "q": "Los vecinos convirtieron el patio ___ para los niños.",
+          "options": [
+            "a un jardín",
+            "de un jardín",
+            "en un jardín"
+          ],
+          "answer": 2,
+          "ex": "El patio es lo que transformaron. En introduce el resultado."
+        },
+        {
+          "type": "fill",
+          "q": "Al ver la primera factura, yo ___ pálida. (ponerse)",
+          "answers": [
+            "me puse"
+          ],
+          "ex": "Poner tiene la raíz irregular pus- en el indefinido. La hablante es la persona afectada."
+        },
+        {
+          "type": "fill",
+          "q": "Tras unos meses en el barrio, mis padres ___ socios de la biblioteca. (hacerse)",
+          "answers": [
+            "se hicieron"
+          ],
+          "ex": "El plural del indefinido de hacer es hicieron. El pronombre se refiere a mis padres."
+        },
+        {
+          "type": "fill",
+          "q": "La vieja estación ___ en un mercado en 2018. (convertirse)",
+          "answers": [
+            "se convirtió"
+          ],
+          "ex": "En la tercera persona del indefinido se produce el cambio de e a i. La preposición en ya aparece en la frase."
+        },
+        {
+          "type": "fill",
+          "q": "¿Tú también ___ sin conexión durante la reunión de ayer? (quedarse)",
+          "answers": [
+            "te quedaste"
+          ],
+          "ex": "La segunda persona del singular lleva te. Quedaste termina en -ste."
+        },
+        {
+          "type": "fill",
+          "q": "Después del incidente, nosotras ___ más prudentes. (volverse)",
+          "answers": [
+            "nos volvimos"
+          ],
+          "ex": "En volvimos no hay diptongo. El pronombre es nos."
+        },
+        {
+          "type": "fill",
+          "q": "Con los años, aquellos talleres ___ en viviendas. (convertirse)",
+          "answers": [
+            "se convirtieron"
+          ],
+          "ex": "La tercera persona del plural también presenta la raíz convirt-."
+        },
+        {
+          "type": "fill",
+          "q": "Mi prima ___ enfermera a los treinta años. (hacerse)",
+          "answers": [
+            "se hizo"
+          ],
+          "ex": "La tercera persona del singular de hacer es hizo."
+        },
+        {
+          "type": "fill",
+          "q": "Yo ___ a ser responsable de todo el turno de noche. (llegar)",
+          "answers": [
+            "llegué"
+          ],
+          "ex": "Ante e se escribe gu para conservar el sonido de la g de llegar. No se añade pronombre."
+        },
+        {
+          "type": "choice",
+          "q": "De pequeño, Tomás era muy hablador. Ahora casi nunca cuenta nada de sí mismo.",
+          "options": [
+            "Ha vuelto a hablar de sí mismo.",
+            "Se ha vuelto reservado.",
+            "Se ha puesto a hablar de sí mismo."
+          ],
+          "answer": 1,
+          "ex": "Se ha vuelto describe una nueva manera de ser. Volver a hablar indicaría reanudación."
+        },
+        {
+          "type": "choice",
+          "q": "Después de varios meses de silencio, Tomás llamó otra vez a sus amigos.",
+          "options": [
+            "Se volvió amigo de sus vecinos.",
+            "Se quedó esperando una llamada.",
+            "Volvió a llamar a sus amigos."
+          ],
+          "answer": 2,
+          "ex": "Volver a indica que se repitió la llamada tras una pausa."
+        },
+        {
+          "type": "choice",
+          "q": "Cuando dieron la señal, Laura empezó a leer el guion en voz alta.",
+          "options": [
+            "Se puso a leer.",
+            "Se puso seria.",
+            "Se quedó sin guion."
+          ],
+          "answer": 0,
+          "ex": "Ponerse a con infinitivo señala el comienzo de la lectura."
+        },
+        {
+          "type": "choice",
+          "q": "El cierre de la empresa dejó a Inés sin empleo. No tenía otro trabajo.",
+          "options": [
+            "Inés volvió a trabajar.",
+            "Inés se quedó sin trabajo.",
+            "Inés se puso a trabajar."
+          ],
+          "answer": 1,
+          "ex": "Quedarse sin expresa la pérdida del empleo."
+        },
+        {
+          "type": "choice",
+          "q": "Hoy es la primera vez que Óscar presenta el programa. Le tiemblan las manos por los nervios.",
+          "options": [
+            "Ha vuelto a presentar el programa.",
+            "Se ha hecho presentador habitual.",
+            "Se ha puesto nervioso."
+          ],
+          "answer": 2,
+          "ex": "La reacción se produce ahora. Es su primera vez, así que no puede tratarse de una repetición."
+        },
+        {
+          "type": "choice",
+          "q": "El proyecto empezó con diez oyentes y en su mejor época fue el programa más escuchado de la isla.",
+          "options": [
+            "Llegó a ser el programa más escuchado de la isla.",
+            "Estuvo a punto de ser el más escuchado, pero no lo consiguió.",
+            "Siguió siendo el más escuchado desde el primer día."
+          ],
+          "answer": 0,
+          "ex": "Llegar a ser presenta una situación que efectivamente se alcanzó."
+        },
+        {
+          "type": "fill",
+          "q": "Las dos entrevistadas se han ___ muy nerviosas. (poner)",
+          "answers": [
+            "puesto"
+          ],
+          "ex": "El participio que sigue a han es invariable."
+        },
+        {
+          "type": "fill",
+          "q": "Los invitados se quedaron ___ al ver el estudio vacío. (sorprendido)",
+          "answers": [
+            "sorprendidos"
+          ],
+          "ex": "Sorprendidos describe a los invitados y concuerda en masculino plural."
+        },
+        {
+          "type": "fill",
+          "q": "Mis hijas se han ___ más independientes desde que viven fuera. (volver)",
+          "answers": [
+            "vuelto"
+          ],
+          "ex": "El participio irregular de volver es vuelto. Con haber no concuerda con hijas."
+        },
+        {
+          "type": "fill",
+          "q": "La locutora y su hermana se pusieron ___ al escuchar la noticia. (contento)",
+          "answers": [
+            "contentas"
+          ],
+          "ex": "El adjetivo se refiere a dos mujeres."
+        },
+        {
+          "type": "fill",
+          "q": "En pocos meses, las dos emisoras se han ___ en rivales. (convertir)",
+          "answers": [
+            "convertido"
+          ],
+          "ex": "Se han convertido es un tiempo compuesto. El participio se mantiene en singular masculino."
+        },
+        {
+          "type": "fill",
+          "q": "La espera llegó a ser ___ para todos. (insoportable)",
+          "answers": [
+            "insoportable"
+          ],
+          "ex": "El adjetivo se refiere a la espera, no a todos los que esperaban."
+        },
+        {
+          "type": "fill",
+          "q": "Las tres amigas se han ___ socias de la asociación cultural. (hacer)",
+          "answers": [
+            "hecho"
+          ],
+          "ex": "Se han hecho lleva participio invariable. Socias sí concuerda con las tres amigas."
+        },
+        {
+          "type": "fill",
+          "q": "Después de tantos años, los dos se habían vuelto más ___. (exigente)",
+          "answers": [
+            "exigentes"
+          ],
+          "ex": "El adjetivo concuerda en número con los dos. Vuelto permanece invariable."
+        },
+        {
+          "type": "choice",
+          "q": "¿Qué relación tenía Marina con el mercado antes de trabajar en la radio?",
+          "options": [
+            "Presentaba un programa desde casa.",
+            "Iba únicamente a comprar los sábados.",
+            "Ayudaba en el puesto de su familia."
+          ],
+          "answer": 2,
+          "ex": "Marina ayudaba a su padre a recoger el puesto al final de la mañana."
+        },
+        {
+          "type": "choice",
+          "q": "¿Qué motivó la primera grabación?",
+          "options": [
+            "Probar si el mercado nuevo tenía buena acústica.",
+            "Conservar las voces de los comerciantes antes del traslado.",
+            "Cubrir el puesto de una periodista que faltó."
+          ],
+          "answer": 1,
+          "ex": "La iniciativa surgió al saber que los comerciantes iban a cambiar de edificio."
+        },
+        {
+          "type": "choice",
+          "q": "¿Por qué se oyen las persianas en la primera entrevista?",
+          "options": [
+            "Elena dejó la grabadora encendida durante el silencio de Marina.",
+            "Marina añadió ese sonido después para ambientar el programa.",
+            "Los comerciantes estaban abriendo sus puestos por la mañana."
+          ],
+          "answer": 0,
+          "ex": "El silencio permitió registrar cómo cerraban los últimos puestos."
+        },
+        {
+          "type": "choice",
+          "q": "¿Qué le pasó a Marina al empezar la entrevista?",
+          "options": [
+            "Se quedó sin voz por una enfermedad.",
+            "No había preparado ninguna pregunta.",
+            "Olvidó la pregunta que quería hacer."
+          ],
+          "answer": 2,
+          "ex": "Había preparado preguntas, pero se quedó en blanco."
+        },
+        {
+          "type": "choice",
+          "q": "¿Qué cambio experimentó el antiguo puesto de flores?",
+          "options": [
+            "Se trasladó al nuevo mercado para seguir vendiendo flores.",
+            "Se cerró para siempre al terminar la primera entrevista.",
+            "Pasó a utilizarse como estudio de grabación."
+          ],
+          "answer": 2,
+          "ex": "Los vecinos convirtieron el puesto vacío en un estudio."
+        },
+        {
+          "type": "choice",
+          "q": "¿Qué consiguió el programa con el tiempo?",
+          "options": [
+            "Se convirtió en una emisora exclusivamente musical.",
+            "Se escuchaba también fuera del barrio.",
+            "Dejó de emitirse en el barrio."
+          ],
+          "answer": 1,
+          "ex": "Las llamadas de antiguos vecinos desde otros países muestran el alcance del programa."
+        },
+        {
+          "type": "choice",
+          "q": "¿Qué hace ahora Marina cuando alguien tarda en contestar?",
+          "options": [
+            "Espera antes de intervenir.",
+            "Pasa inmediatamente a la pregunta siguiente.",
+            "Detiene la grabación para evitar silencios."
+          ],
+          "answer": 0,
+          "ex": "Marina aprendió a dar tiempo a las personas entrevistadas."
+        },
+        {
+          "type": "choice",
+          "q": "¿Qué función cumple el ruido de las persianas al final del relato?",
+          "options": [
+            "Anuncia que el programa se ha quedado sin financiación.",
+            "Indica que el estudio sigue en el mercado nuevo.",
+            "Conecta las emisiones actuales con la primera entrevista."
+          ],
+          "answer": 2,
+          "ex": "El sonido grabado por casualidad se conserva en la cabecera del programa."
+        },
+        {
+          "type": "choice",
+          "q": "Mi abuela empezó en la fábrica como aprendiz y, veinte años después, ___ la primera mujer que dirigió la empresa.",
+          "options": [
+            "se convirtió",
+            "llegó a ser",
+            "se quedó sin"
+          ],
+          "answer": 1,
+          "ex": "Se destaca un logro al cabo de veinte años. Convertirse exigiría en."
+        },
+        {
+          "type": "choice",
+          "q": "«Me quedé en blanco». ¿Qué ocurrió durante la presentación?",
+          "options": [
+            "Perdí el color de la cara.",
+            "Por un momento no supe qué decir.",
+            "Me quedé sin batería."
+          ],
+          "answer": 1,
+          "ex": "En blanco expresa un bloqueo mental. El color de la cara se expresaría con blanco o blanca."
+        },
+        {
+          "type": "choice",
+          "q": "Las obras ___ el antiguo muelle en un paseo peatonal.",
+          "options": [
+            "convirtieron",
+            "se convirtieron en",
+            "se hicieron"
+          ],
+          "answer": 0,
+          "ex": "Las obras provocan el cambio. El antiguo muelle es el complemento directo."
+        },
+        {
+          "type": "choice",
+          "q": "Cuando oyeron el resultado, las finalistas se ___ a llorar.",
+          "options": [
+            "pusieron",
+            "quedaron sin",
+            "hicieron"
+          ],
+          "answer": 0,
+          "ex": "Ponerse a marca el inicio del llanto. Para indicar repetición diríamos «volvieron a llorar», sin se en esta construcción."
+        },
+        {
+          "type": "choice",
+          "q": "«A Luis le molestan muchísimo los retrasos». ¿Qué versión coloquial conserva ese sentido?",
+          "options": [
+            "Luis pone verdes los retrasos.",
+            "Luis se queda en blanco con los retrasos.",
+            "Los retrasos lo ponen negro."
+          ],
+          "answer": 2,
+          "ex": "Poner negro a alguien expresa irritación intensa. También se oye «le ponen negro» al referirse a Luis."
+        },
+        {
+          "type": "choice",
+          "q": "Al cancelar el último autobús, los viajeros ___ sin transporte.",
+          "options": [
+            "se hicieron",
+            "se quedaron",
+            "llegaron a ser"
+          ],
+          "answer": 1,
+          "ex": "Quedarse sin indica la pérdida de un recurso."
+        },
+        {
+          "type": "choice",
+          "q": "«La ciudad se ha vuelto más tranquila». ¿Qué frase presenta el cambio como algo que sigue desarrollándose?",
+          "options": [
+            "La ciudad volvió a ser tranquila.",
+            "La ciudad está a punto de volverse más tranquila.",
+            "La ciudad se está volviendo más tranquila."
+          ],
+          "answer": 2,
+          "ex": "Estar con gerundio presenta el proceso en curso. Volver a indica recuperación y estar a punto de anuncia un cambio inminente."
+        },
+        {
+          "type": "choice",
+          "q": "¿En qué frase se indica que la persona ha retomado una actividad?",
+          "options": [
+            "Ha vuelto a cantar en público.",
+            "Se ha vuelto más tímida en público.",
+            "Se ha puesto nerviosa al cantar en público."
+          ],
+          "answer": 0,
+          "ex": "Volver a con infinitivo indica repetición o reanudación. Volverse con adjetivo presenta un cambio de cualidad."
+        },
+        {
+          "type": "choice",
+          "q": "«Me pone nerviosa que ___ tarde a las entrevistas». ¿Qué forma completa esta reacción ante una costumbre de mi compañero?",
+          "options": [
+            "llega",
+            "llegue",
+            "llegar"
+          ],
+          "answer": 1,
+          "ex": "La reacción emotiva se construye aquí con que y subjuntivo. El sujeto de llegar es mi compañero."
+        },
+        {
+          "type": "choice",
+          "q": "¿En qué oración es el cine el sujeto que experimenta el cambio?",
+          "options": [
+            "El ayuntamiento convirtió el cine en una biblioteca.",
+            "Convirtieron el cine en una biblioteca.",
+            "El cine se convirtió en una biblioteca."
+          ],
+          "answer": 2,
+          "ex": "El cine concuerda con se convirtió. En las otras dos frases, el cine es el complemento directo."
+        }
+      ],
+      "blocks": "<style>#main .u53 .perspectivas{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}#main .u53 .perspectivas button{font:600 16px \"Segoe UI\",Arial,sans-serif;background:white;color:#0a223a;padding:10px;border:1px solid #536e84;cursor:pointer}#main .u53 .perspectivas [aria-pressed=true]{background:#990d68;color:white}#main .u53 .irene [aria-live]{border-left:3px solid #b00f77;padding-left:14px}#main .u53 .gridwrap table{min-width:0}#main .u53 .gridwrap :is(th,td){hyphens:auto;overflow-wrap:anywhere}#main .u53 button.greek-hint{white-space:normal;overflow-wrap:anywhere;font:inherit;max-width:100%}#main .u53 button:focus-visible{outline:2px solid #0a223a;outline-offset:3px}@media(max-width:720px){#main .u53 .gridwrap :is(th,td){font-size:15px;line-height:1.45;padding:7px 4px}}@media print{#main .u53 .perspectivas{display:none}}</style><div class=\"u51 u53\"><section id=\"cambio-1\"><h2>Cómo presentar un cambio</h2><p>A los dieciocho años, Irene era muy tímida. Hoy dirige una emisora de radio. ¿Qué ha pasado entre una cosa y otra?</p><div class=\"def\"><b>Verbos de cambio</b>Con estos verbos podemos expresar cómo reacciona alguien, en qué estado queda o cómo se transforma a lo largo del tiempo. La elección depende de lo que queremos destacar y de las palabras que suelen combinarse en español.</div><figure class=\"irene\"><b>La primera entrevista de Irene</b><p>Elige qué aspecto de la historia quieres contar.</p><div class=\"perspectivas\"><button type=\"button\" aria-pressed=\"true\">Reacción</button><button type=\"button\" aria-pressed=\"false\">Estado resultante</button><button type=\"button\" aria-pressed=\"false\">Evolución</button></div><div aria-live=\"polite\"><p><b>Al encenderse el micrófono, se puso nerviosa.</b></p><p>En ese momento empezó a sentir nervios.</p></div></figure><p>No basta con preguntar si el cambio dura mucho o poco. Alguien puede <i>quedarse afónico</i> una tarde o <i>quedarse ciego</i> para siempre. En ambos casos interesa el estado resultante.</p></section><section id=\"cambio-2\"><h2>Ponerse y quedarse</h2><div class=\"gridwrap\" tabindex=\"0\"><table><thead><tr><th scope=\"col\">Construcción</th><th scope=\"col\">Ejemplo</th><th scope=\"col\">Qué destaca</th></tr></thead><tbody><tr><td>ponerse + adjetivo</td><td>Al oír su nombre, Irene se puso nerviosa.</td><td>Se produjo una reacción.</td></tr><tr><td>quedarse + adjetivo</td><td>Cuando le hicieron la pregunta, se quedó callada.</td><td>El estado en que quedó.</td></tr><tr><td>quedarse + sin + sustantivo</td><td>A mitad de la entrevista se quedó sin voz.</td><td>Perdió algo de lo que disponía.</td></tr></tbody></table></div><figure><b>¿Qué le pasó al escuchar la noticia?</b><p><i>Se puso triste.</i> Presento el momento en que apareció la tristeza.</p><p><i>Se quedó triste.</i> Me fijo en cómo la dejó la noticia.</p></figure><p>Con <i>quedarse</i> también podemos indicar que un estado se mantiene. Si alguien dice <i>Quédate quieto</i>, puede estar pidiéndote que sigas como estás.</p><h3>¿Quién provoca la reacción?</h3><i>Las entrevistas en directo <b>me ponen</b> nerviosa.</i> El sujeto es <i>las entrevistas en directo</i>. En <i>Yo <b>me pongo</b> nerviosa en las entrevistas en directo</i>, el sujeto es <i>yo</i>. En las dos frases, <i>nerviosa</i> se refiere a la hablante.</section><section id=\"cambio-3\"><h2>Hacerse y volverse</h2><div class=\"gridwrap\" tabindex=\"0\"><table><thead><tr><th scope=\"col\">Construcción</th><th scope=\"col\">Ejemplo</th><th scope=\"col\">Interpretación</th></tr></thead><tbody><tr><td>hacerse + sustantivo</td><td>Irene se hizo periodista.</td><td>Adoptó una profesión.</td></tr><tr><td>hacerse + adjetivo</td><td>Con los años, sus padres se hicieron mayores.</td><td>Se presenta un proceso de evolución.</td></tr><tr><td>volverse + adjetivo</td><td>Desde que trabaja en la radio, se ha vuelto más paciente.</td><td>Se percibe un cambio en su manera de ser.</td></tr><tr><td>volverse + grupo nominal</td><td>Aquel aprendiz se volvió un experto en sonido.</td><td>Se caracteriza a la persona por el cambio observado.</td></tr></tbody></table></div><figure><b>Dos generalizaciones que conviene evitar</b><p><i>Hacerse mayor</i> no depende de una decisión. En cambio, <i>hacerse socio de una asociación</i> suele implicar una elección.</p><p><i>Volverse más generoso</i> expresa un cambio positivo. También podemos decir <i>volverse desconfiado</i>.</p></figure><p>Al hablar de una profesión, solemos decir <i>se hizo fotógrafa</i>. Si añadimos una valoración, es natural emplear el artículo en <i>se hizo una fotógrafa excelente</i>.</p></section><section id=\"cambio-4\"><h2>Convertirse en y llegar a ser</h2><p>Ya conoces <i>convertirse en</i> de las primeras unidades. Compara estas dos formas de contar la historia de la emisora.</p><figure><b>Una transformación y su alcance</b><p><i>El pequeño estudio <b>se convirtió en</b> una escuela de radio.</i> Cambió su función.</p><p><i>El pequeño estudio <b>llegó a ser</b> la escuela de radio más conocida de la región.</i> Destaco hasta dónde llegó su evolución.</p></figure><i>Llegar a ser</i> no implica necesariamente éxito ni esfuerzo. <i>El ruido llegó a ser insoportable</i> presenta el grado que alcanzó el problema.<h3>Convertir algo en otra cosa</h3><div class=\"gridwrap\" tabindex=\"0\"><table><thead><tr><th scope=\"col\">¿Qué cambia?</th><th scope=\"col\">¿Quién produce el cambio?</th></tr></thead><tbody><tr><td>La fábrica se convirtió en una biblioteca.</td><td>El ayuntamiento convirtió la fábrica en una biblioteca.</td></tr><tr><td>Las entrevistas se convirtieron en un libro.</td><td>La periodista convirtió las entrevistas en un libro.</td></tr></tbody></table></div><p>En la columna izquierda, el verbo concuerda con lo que cambia. En la derecha, concuerda con quien realiza la transformación. En las dos se mantiene <b>en</b> ante el resultado.</p></section><section id=\"cambio-5\"><h2>Cambios y fases de una acción</h2><p>En la <a href=\"#perifrasis-aspectuales\">sección 5.2</a> vimos que <i>ponerse a</i> indica el comienzo de una actividad. El complemento cambia la interpretación de varios de estos verbos.</p><div class=\"gridwrap\" tabindex=\"0\"><table><thead><tr><th scope=\"col\">Cambio de estado o de cualidad</th><th scope=\"col\">Fase de una acción</th></tr></thead><tbody><tr><td>Se puso nerviosa.</td><td>Se puso a hablar.</td></tr><tr><td>Se volvió más reservada.</td><td>Volvió a hablar con nosotros.</td></tr><tr><td>Se quedó sin trabajo.</td><td>Dejó de trabajar en la emisora.</td></tr></tbody></table></div><p>La última pareja muestra una diferencia importante. Si alguien deja de trabajar en una empresa, quizá haya encontrado otro empleo. Si se queda sin trabajo, en ese momento ya no tiene empleo.</p><h3>Formas que conviene recordar</h3><div class=\"gridwrap\" tabindex=\"0\"><table><thead><tr><th scope=\"col\">Infinitivo</th><th scope=\"col\">Indefinido</th><th scope=\"col\">Pretérito perfecto compuesto</th></tr></thead><tbody><tr><td>ponerse</td><td>me puse</td><td>me he puesto</td></tr><tr><td>quedarse</td><td>me quedé</td><td>me he quedado</td></tr><tr><td>hacerse</td><td>me hice</td><td>me he hecho</td></tr><tr><td>volverse</td><td>me volví</td><td>me he vuelto</td></tr><tr><td>convertirse en</td><td>me convertí en</td><td>me he convertido en</td></tr><tr><td>llegar a ser</td><td>llegué a ser</td><td>he llegado a ser</td></tr></tbody></table></div><p>En tercera persona del indefinido, fíjate en <i>se hizo</i>, <i>se convirtió</i> y <i>se convirtieron</i>. Con <i>haber</i>, el participio no cambia. El adjetivo sí concuerda con la persona o la cosa que cambia. <i>Mis hermanas se han vuelto más independientes.</i></p></section><section id=\"cambio-6\"><h2>Expresiones con colores</h2><div class=\"gridwrap\" tabindex=\"0\"><table><thead><tr><th scope=\"col\">Ejemplo</th><th scope=\"col\">Sentido en este contexto</th></tr></thead><tbody><tr><td>Al recibir tantos elogios, me puse rojo.</td><td>Me ruboricé.</td></tr><tr><td>Al ver que habían borrado la grabación, se quedó blanco.</td><td>Palideció por la impresión.</td></tr><tr><td>Cuando me tocó hablar, me quedé en blanco.</td><td>De repente no supe qué decir.</td></tr><tr><td>Me pone negra que interrumpan a los invitados.</td><td>Me irrita mucho. Es coloquial.</td></tr><tr><td>Al salir del estudio, pusieron verde al presentador.</td><td>Lo criticaron duramente. Es coloquial.</td></tr></tbody></table></div><figure><b>El papel de la preposición</b><p><i>Laura se quedó blanca</i> describe el color de su cara. <i>Laura se quedó en blanco</i> describe un bloqueo mental.</p><p>En <i>pusieron verde al presentador</i> se habla de una crítica. El presentador no experimenta un cambio de color.</p></figure></section><section id=\"cambio-7\"><h2>Contrastes con el griego</h2><p>El verbo griego <i>γίνομαι</i> tiene varias correspondencias en español. Conviene leer primero la situación completa.</p><div class=\"gridwrap\" tabindex=\"0\"><table><thead><tr><th scope=\"col\">Griego</th><th scope=\"col\">Español</th><th scope=\"col\">Qué se destaca</th></tr></thead><tbody><tr><td>Έγινε δημοσιογράφος.</td><td>Se hizo periodista.</td><td>Profesión</td></tr><tr><td>Με τα χρόνια έγινε πιο υπομονετική.</td><td>Con los años se volvió más paciente.</td><td>Cambio de carácter</td></tr><tr><td>Η αποθήκη έγινε θέατρο.</td><td>El almacén se convirtió en un teatro.</td><td>Nueva función</td></tr><tr><td>Έγινε κατακόκκινη από ντροπή.</td><td>Se puso colorada de vergüenza.</td><td>Reacción</td></tr></tbody></table></div><p>También hay casos en los que el español emplea un verbo de cambio y el griego recurre a otra construcción. <i>Έμεινα άφωνη</i> puede corresponder a <i>me quedé sin palabras</i> y <i>αγχώθηκα</i>, según el contexto, a <i>me puse nerviosa</i>.</p></section><section id=\"cambio-8\"><h2>Errores frecuentes</h2><div class=\"gridwrap\" tabindex=\"0\"><table><thead><tr><th scope=\"col\">Forma incorrecta</th><th scope=\"col\">Corrección</th><th scope=\"col\">Explicación</th></tr></thead><tbody><tr><td><del>La plaza se convirtió un aparcamiento.</del></td><td>La plaza se convirtió en un aparcamiento.</td><td>El resultado se introduce con en.</td></tr><tr><td><del>Mi tía se hizo en médica.</del></td><td>Mi tía se hizo médica.</td><td>Hacerse no lleva en ante la profesión.</td></tr><tr><td><del>Llegó ser directora.</del></td><td>Llegó a ser directora.</td><td>El enlace de llegar a ser es a.</td></tr><tr><td><del>Se han vueltos más serios.</del></td><td>Se han vuelto más serios.</td><td>El participio con haber es invariable.</td></tr><tr><td><del>Ellas se pusieron nervioso.</del></td><td>Ellas se pusieron nerviosas.</td><td>El adjetivo concuerda en género y número.</td></tr></tbody></table></div><details><summary>Para consultar</summary><p><a href=\"https://cvc.cervantes.es/ensenanza/biblioteca_ele/asele/pdf/02/02_0045.pdf\">Verbos de cambio o devenir en español</a>, Biblioteca del profesor de español, Centro Virtual Cervantes.</p></details></section></div>",
+      "glosses": {
+        "emisora": "ραδιοφωνικός σταθμός",
+        "afónico": "που έχει χάσει τη φωνή του",
+        "estado resultante": "η κατάσταση στην οποία βρίσκεται κάποιος ή κάτι μετά την αλλαγή",
+        "en directo": "σε ζωντανή μετάδοση",
+        "aprendiz": "μαθητευόμενος",
+        "desconfiado": "δύσπιστος",
+        "alcance": "εδώ, πόσο μακριά έφτασε μια εξέλιξη",
+        "elogios": "έπαινοι, καλά λόγια",
+        "grabación": "ηχογράφηση",
+        "alquiler": "ενοίκιο",
+        "persianas": "ρολά ή παντζούρια",
+        "cortes de luz": "διακοπές ρεύματος",
+        "guion": "κείμενο εκπομπής, σενάριο",
+        "locutora": "εκφωνήτρια",
+        "avería": "βλάβη",
+        "puesto de flores": "πάγκος με λουλούδια στην αγορά",
+        "grabadora": "συσκευή ηχογράφησης",
+        "cedieran": "εδώ, να μας παραχωρήσουν",
+        "muelle": "προβλήτα",
+        "peatonal": "για πεζούς",
+        "se dispersaran": "σκορπιστούν σε διαφορετικά μέρη",
+        "se agotó": "εδώ, άδειασε εντελώς",
+        "mudanza": "μετακόμιση"
+      }
     }
   },
   "vocabulary": []
@@ -1600,7 +2459,7 @@ window.ISP10_UNITS[5] = {
 
 const isp10Unit5Style = "<style>#main[data-unit=\"5\"] .chapter-meta{display:none}\n#main[data-unit=\"5\"]:has(.u51) .page-title{font:600 clamp(32px,4vw,49px)/1.14 \"Segoe UI\",Arial,sans-serif;color:#0a223a}\n#main[data-unit=\"5\"] .u51{font:18px/1.65 \"Segoe UI\",Arial,sans-serif;color:#0a223a;max-width:820px;margin:auto}\n#main .u51 section{padding:24px 0;border-bottom:1px solid #bdcad7}\n#main .u51 h2{font:600 29px/1.2 \"Segoe UI\",Arial,sans-serif;margin:0 0 16px}\n#main .u51 h3,#main .u51 legend{font:bold 19px/1.4 \"Segoe UI\",Arial,sans-serif;margin:18px 0 8px}\n#main .u51 p,#main .u51 label,#main .u51 td{font:inherit;color:inherit;margin:12px 0}\n#main .u51 .def,#main .u51 figure,#main .u51 .parts{background:white;border:1px solid #bdcad7;margin:20px 0;padding:18px}\n#main .u51 .def{background:#edf3f9;border:0;border-left:4px solid #0a223a}\n#main .u51 :is(.def>b,figure>b,.parts strong,summary,.go){display:block;font:bold 16px/1.4 \"Segoe UI\",Arial,sans-serif}\n#main .u51 :is(.foot,small,.phrase span,output,.mark,.note){font:15px/1.5 \"Segoe UI\",Arial,sans-serif;color:#364f65}\n#main .u51 :is(figure>b,.phrase strong,sup,.mark,a){color:#a20d6e}\n#main .u51 .phrase,#main .u51 .parts{display:flex;gap:12px}\n#main .u51 .phrase span{flex:1;text-align:center}\n#main .u51 .phrase strong{display:block;font:normal clamp(21px,3vw,30px) Georgia;border-bottom:1px solid;padding:7px 0}\n#main .u51 .parts>div{flex:1;min-width:0}\n#main .u51 .parts>div+div{border-left:1px solid #bdcad7;padding-left:14px}\n#main .u51 .parts p{font-style:italic}\n#main .u51 table{width:100%;font-size:17px;border-collapse:collapse;table-layout:fixed}\n#main .u51 :is(th,td){display:table-cell;text-align:left;overflow-wrap:anywhere;vertical-align:top;padding:10px;border-bottom:1px solid #bdcad7}\n#main .u51 th{font:bold 16px/1.4 \"Segoe UI\",Arial,sans-serif;background:#edf3f9}\n#main .u51 summary{display:list-item;cursor:pointer;padding:15px 0}\n#main .u51 details{border-top:1px solid #bdcad7}\n#main .u51 .mark{display:block;padding-left:19px}\n#main .u51 fieldset{margin:18px 0;padding:0;border:0;min-width:0}\n#main .u51 legend{padding:0;max-width:100%}\n#main .u51 label{display:block;cursor:pointer;margin:4px 0}\n#main .u51 input{accent-color:#b00f77}\n#main .u51 :is(input[type=text],textarea){width:100%;max-width:100%;font:inherit;border:1px solid #57728a;padding:7px;background:white}\n#main .u51 input[type=text]{max-width:360px}\n#main .u51 output{display:block;margin:6px 0;border-left:3px solid #b00f77;padding-left:10px}\n#main .u51 output:empty{display:none}\n#main .u51 .go{display:inline-block;background:#b00f77;color:white;border:0;padding:10px 15px;cursor:pointer;margin:0 10px 18px 0}\n#main .u51 .save{background:#0a223a}\n@media(max-width:720px){#main .u51 .parts{display:block}#main .u51 .parts>div+div{border:0;border-top:1px solid #bdcad7;padding:12px 0 0;margin-top:12px}#main .u51 :is(td,th){padding:6px;font-size:15px}#main .u51 .phrase span{font-size:13px}#main .u51 figure{padding:11px}}\n@media print{#main .u51 details::details-content{content-visibility:visible}#main .u51 .go{display:none}#main .u51 fieldset{break-inside:avoid}}\n#main .u51 .gridwrap{overflow-x:auto;max-width:100%}\n#main .u51 .gridwrap table{display:table;margin:0;width:100%;min-width:420px}\n#main .u51 .gridwrap tr{display:table-row}\n#main .u51 .gridwrap :is(td,th){display:table-cell}\n#main .u51 .gridwrap thead{display:table-header-group}\n#main .u51 .gridwrap tbody{display:table-row-group}\n#main .u51 p.task{background:#edf3f9;border-left:3px solid #0a223a;padding:12px 16px;margin:6px 0 20px}\n#main .u51 #practica legend{font-weight:normal}\n#main .u51 .gridwrap:focus-visible{outline:2px solid #b00f77;outline-offset:-2px}\n#main .u51 :is(input,textarea,button,summary,th,td,output,legend,label,small){font-family:\"Segoe UI\",Arial,sans-serif}#main .u51 legend del{color:#8e145c} </style>";
 // Secciones 5.1 y 5.2. Las respuestas abiertas se conservan aparte de las puntuaciones.
-for(const id of ['perifrasis-modales','perifrasis-aspectuales']){
+for(const id of ['perifrasis-modales','perifrasis-aspectuales','verbos-de-cambio']){
   const p=window.ISP10_UNITS[5].pages[id];
   p.blocks=isp10Unit5Style+p.blocks;
   p.mount=function({main,state,save,bank,checkAnswer,solution,downloadText,archive,updateProgress}){
@@ -1618,6 +2477,21 @@ for(const id of ['perifrasis-modales','perifrasis-aspectuales']){
         buttons.forEach((el,k)=>el.setAttribute('aria-pressed',String(j===k)));
         clock.querySelector('.eje52 div').style.width=((j+1)*100/3)+'%';
         clock.querySelector('[aria-live]').textContent=labels[j];
+      });
+    }
+    const irene=root.querySelector('.irene');
+    if(irene){
+      const views=[
+        ['Al encenderse el micrófono, se puso nerviosa.','En ese momento empezó a sentir nervios.'],
+        ['Al oír la pregunta, se quedó callada.','Describimos cómo quedó tras escuchar la pregunta.'],
+        ['Con la experiencia, se volvió más segura de sí misma.','Comparamos su manera de ser con la que tenía al principio.']
+      ];
+      const buttons=irene.querySelectorAll('button');
+      buttons.forEach((button,j)=>button.onclick=()=>{
+        buttons.forEach((el,k)=>el.setAttribute('aria-pressed',String(j===k)));
+        const result=irene.querySelector('[aria-live]');
+        result.querySelector('b').textContent=views[j][0];
+        result.lastElementChild.textContent=views[j][1];
       });
     }
     const quiz=add(root,'section'); quiz.id='practica';add(quiz,'h2','Ejercicios');
@@ -1693,9 +2567,9 @@ for(const id of ['perifrasis-modales','perifrasis-aspectuales']){
       f.onsubmit=e=>{e.preventDefault();review(false)};
       if(!open&&d.checked[i])review(true);
     });
-    if(id==='perifrasis-aspectuales'){
+    if(id==='perifrasis-aspectuales'||p.glosses){
       // Solo en el texto de estudio y los enunciados. No se modifican las respuestas ni la firma del banco.
-      const glosses={
+      const glosses=p.glosses||{
         "Inminencia": "Κάτι πρόκειται να συμβεί από στιγμή σε στιγμή.",
         "reanudación": "επανέναρξη μιας δραστηριότητας μετά από διακοπή",
         "Interrupción": "διακοπή",
@@ -1714,8 +2588,9 @@ for(const id of ['perifrasis-modales','perifrasis-aspectuales']){
         "transcribir": "μεταφέρω σε γραπτό κείμενο όσα ακούγονται στην ηχογράφηση",
         "ruido de fondo": "θόρυβος στο βάθος της ηχογράφησης"
 };
+      const seenIntro=new Set();
       const pattern=new RegExp('(?<![\\p{L}])('+Object.keys(glosses).join('|')+')(?![\\p{L}])','gu');
-      root.querySelectorAll('h2, section > p, figure p, legend').forEach(el=>{
+      root.querySelectorAll(p.glosses?'section > p, section > p i, figure p, legend, td, .def':'h2, section > p, figure p, legend').forEach(el=>{
         for(const node of [...el.childNodes]){
           if(node.nodeType!==Node.TEXT_NODE)continue;
           const parts=node.data.split(pattern);
@@ -1723,6 +2598,7 @@ for(const id of ['perifrasis-modales','perifrasis-aspectuales']){
           const fragment=document.createDocumentFragment();
           parts.forEach((word,n)=>{
             if(n%2===0){fragment.append(word);return}
+            if(p.glosses&&el.closest('figure')){if(seenIntro.has(word)){fragment.append(word);return}seenIntro.add(word)}
             const hint=add(fragment,'button',word,'greek-hint');
             hint.type='button';
             hint.dataset.greek=glosses[word];
