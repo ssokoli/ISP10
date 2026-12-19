@@ -105,7 +105,7 @@ por tanto|επομένως
 postura|στάση, θέση
 procedencia|προέλευση
 propósito|σκοπός
-pronombre átono|άτονη αντωνυμία
+pronombre átono|άτονος τύπος προσωπικής αντωνυμίας
 recabar|συλλέγω
 rechazo|απόρριψη
 referente|πρόσωπο ή πράγμα στο οποίο αναφερόμαστε
@@ -132,7 +132,7 @@ tararear|σιγοτραγουδώ
 tarareas|σιγοτραγουδάς
 terquedad|ξεροκεφαλιά
 tesón|επιμονή
-tilde|γραπτός τόνος
+tilde|τονικό σημάδι (οξεία στα ισπανικά)
 trayecto|διαδρομή
 trayectoria|πορεία
 trayectorias|πορείες
@@ -160,7 +160,7 @@ disciplina|πειθαρχία
 admiten pausa|επιτρέπουν παύση
 tiempos compuestos|σύνθετοι χρόνοι
 forma verbal|ρηματικός τύπος
-perífrasis verbal|περίφραση ρήματος
+perífrasis verbal|ρηματική περίφραση (στα ισπανικά: βοηθητικό ρήμα και μη προσωπικός ρηματικός τύπος που λειτουργούν ως ενιαίο σύνολο)
 hallar|βρίσκω
 ajustar|προσαρμόζω
 agrupación|ομάδα λέξεων
@@ -183,7 +183,7 @@ una tesis posible|μια πιθανή κεντρική θέση
 defender la tesis|υποστηρίζω την κεντρική θέση
 alcance del dato|όρια του συμπεράσματος που επιτρέπει το στοιχείο
 evaluar su alcance|αξιολογώ σε πόσο κόσμο φτάνει
-antecedente expreso|ρητά δηλωμένος όρος αναφοράς
+antecedente expreso|ρητά εκφρασμένος όρος αναφοράς της αναφορικής πρότασης
 antecedente|όρος αναφοράς της αναφορικής πρότασης
 tipo de enunciado|είδος εκφωνήματος
 enunciado afirmativamente|διατυπωμένο καταφατικά
@@ -215,6 +215,7 @@ fecha cerrada|συγκεκριμένη ημερομηνία στο παρελθ�
   const expression = new RegExp('(?<![\\p{L}\\p{M}])(?:' + terms.join('|') + ')(?![\\p{L}\\p{M}])', 'giu');
 
   function addHints(main) {
+    if (main.dataset.unit === '5') return; // Unit 5 uses curated contextual hints only.
     const sections = main.querySelectorAll('.lesson-block');
     if (!sections.length) return;
     const explicit = new Set(Array.from(main.querySelectorAll('.lesson-block .greek-hint'), button => button.textContent.toLowerCase()));
