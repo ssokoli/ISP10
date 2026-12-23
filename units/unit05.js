@@ -47,6 +47,70 @@ window.ISP10_UNITS[5] = {
       "icon": "▤",
       "index": "5.5",
       "short": "Infancia, independencia, vida laboral, jubilación y cambios físicos"
+    },
+    {
+      "id": "expresiones-con-colores",
+      "title": "Expresiones idiomáticas con colores",
+      "type": "Vocabulario",
+      "short": "Del significado literal al figurado en conversaciones y mensajes",
+      "index": "5.6",
+      "icon": "▤"
+    },
+    {
+      "id": "cambios-sociales",
+      "title": "Los cambios sociales",
+      "type": "Vocabulario",
+      "short": "Cómo describir tendencias, comparar datos y explicar un cambio",
+      "index": "5.7",
+      "icon": "▤"
+    },
+    {
+      "id": "fechas-y-horas",
+      "title": "Cómo escribir fechas y horas",
+      "type": "Ortografía",
+      "short": "Fechas en letras y cifras, horarios y revisión de avisos",
+      "index": "5.8",
+      "icon": "▤"
+    },
+    {
+      "id": "lectura-la-llave",
+      "title": "Comprensión lectora",
+      "type": "Lectura",
+      "short": "La última copia de la llave. Un reportaje sobre el comercio de barrio",
+      "index": "5.9",
+      "icon": "▤"
+    },
+    {
+      "id": "escucha-viaje",
+      "title": "Comprensión auditiva",
+      "type": "Escucha",
+      "short": "Una mudanza narrada en primera persona. Escucha global, detalles e inferencias",
+      "index": "5.10",
+      "icon": "▤"
+    },
+    {
+      "id": "produccion-escrita",
+      "title": "Producción escrita",
+      "type": "Escritura",
+      "short": "Un artículo de opinión para la revista del barrio",
+      "index": "5.11",
+      "icon": "▤"
+    },
+    {
+      "id": "produccion-oral",
+      "title": "Producción oral",
+      "type": "Expresión oral",
+      "short": "Un mensaje de voz sobre una experiencia de cambio",
+      "index": "5.12",
+      "icon": "▤"
+    },
+    {
+      "id": "repaso-todo-cambia",
+      "title": "Repaso y autoevaluación",
+      "type": "Repaso",
+      "short": "Gramática, vocabulario, ortografía y comprensión de la unidad",
+      "index": "5.13",
+      "icon": "▤"
     }
   ],
   "pages": {
@@ -3993,14 +4057,2289 @@ window.ISP10_UNITS[5] = {
           "ex": "Desde hace tres años indica cuánto tiempo lleva jubilado."
         }
       ]
+    },
+    "expresiones-con-colores": {
+      "blocks": "<div class=\"u51 u5extra u56\"><section><h2>¿El proyecto está verde o tiene luz verde?</h2><p>En el barrio de San Martín hay un antiguo mercado vacío. Dos vecinos, Eva y Karim, quieren abrir allí un taller donde la gente pueda aprender a reparar sus bicicletas. Para usar el local necesitan el permiso del ayuntamiento.</p>\n<figure><b>Dos mensajes de Eva a Karim</b><p><strong>En enero</strong> —El proyecto todavía <strong>está verde</strong>. Ya hemos elegido el local, pero no sabemos cuánto costará arreglarlo.</p><p><strong>En marzo</strong> —¡Ya tenemos el presupuesto y el ayuntamiento nos ha <strong>dado luz verde</strong>! Podemos empezar el lunes.</p></figure><p>En enero aún faltaba trabajo. En marzo recibieron permiso. En los dos mensajes aparece <i>verde</i>, pero fíjate en las palabras que lo acompañan.</p>\n<div class=\"def\"><b>Una pista para entender la expresión</b><p>Un plátano verde todavía no ha madurado. Un proyecto que <strong><button type=\"button\" class=\"greek-hint\" aria-expanded=\"false\" data-greek=\"είναι ακόμα ανώριμο, δεν είναι έτοιμο\">está verde</button></strong> tampoco está listo. En cambio, igual que un semáforo en verde permite pasar, <strong><button type=\"button\" class=\"greek-hint\" aria-expanded=\"false\" data-greek=\"δίνω το πράσινο φως\">dar luz verde</button></strong> significa autorizar algo.</p></div></section>\n<section><h2>El día de la inauguración</h2><p>La noche antes de abrir se rompe una tubería. Eva llama a Karim por la mañana.</p><figure><p><strong>Eva</strong> —He pasado la noche en blanco. A las tres todavía había agua en el suelo. En ese momento lo veía todo negro.</p><p><strong>Karim</strong> —Menos mal que vinieron a arreglarlo. Ya está todo seco. Además, la panadera nos ha traído dos bandejas de empanadas.</p><p><strong>Eva</strong> —¡Con el hambre que tengo, me voy a poner morada!</p></figure>\n<table><thead><tr><th>Expresión</th><th>Qué quiere decir Eva</th></tr></thead><tbody><tr><td><button type=\"button\" class=\"greek-hint\" aria-expanded=\"false\" data-greek=\"μένω ξάγρυπνος όλη νύχτα\">Pasar la noche en blanco</button></td><td>No he dormido en toda la noche.</td></tr><tr><td><button type=\"button\" class=\"greek-hint\" aria-expanded=\"false\" data-greek=\"τα βλέπω όλα μαύρα\">Verlo todo negro</button></td><td>Creía que todo iba a salir mal.</td></tr><tr><td><button type=\"button\" class=\"greek-hint\" aria-expanded=\"false\" data-greek=\"τρώω κάτι μέχρι σκασμού\">Ponerse morado de algo</button></td><td>Voy a comer muchísimas empanadas.</td></tr></tbody></table>\n<p>Eva dice <i>me voy a poner <b>morada</b></i>. Karim diría <i>me voy a poner <b>morado</b></i>. Si hablan los dos, <i>nos vamos a poner <b>morados</b> de empanadas</i>.</p>\n<p>En la <a href=\"#verbos-de-cambio\">sección 5.3</a>, <i>me quedé en blanco</i> significaba que no sabía qué decir. Aquí <i>pasé la noche en blanco</i> significa que no dormí. La palabra <b>noche</b> te da la pista.</p></section>\n<section><h2>Cómo elegir el tono</h2><p>Entre amigos es natural decir <i>nos pusimos morados de empanadas</i>. En una nota para la revista del barrio puedes escribir <i>comimos muchísimas empanadas</i>.</p><p><i>Dar luz verde</i> también se usa en las noticias. En un documento oficial, <i>el ayuntamiento autorizó la apertura</i> explica exactamente qué se aprobó.</p><p>Cuando una persona <b>está verde en algo</b>, le falta experiencia. Decirle a un compañero <i>estás muy verde</i> puede sonar brusco. Si quieres ayudarle, prueba con <i>todavía te falta práctica, ¿lo hacemos juntos?</i></p></section></div>",
+      "questions": [
+        {
+          "type": "choice",
+          "q": "Faltan los planos y todavía no hay presupuesto. El proyecto está verde.",
+          "options": [
+            "Ya lo han aprobado.",
+            "Aún hay que prepararlo mejor.",
+            "Está pintado de verde."
+          ],
+          "answer": 1,
+          "ex": "Faltan dos cosas necesarias para poder empezar."
+        },
+        {
+          "type": "choice",
+          "q": "Tras leer el informe, la directora dio luz verde al viaje.",
+          "options": [
+            "Autorizó el viaje.",
+            "Pidió que se cancelara.",
+            "Cambió las luces del autobús."
+          ],
+          "answer": 0,
+          "ex": "La directora dio su permiso."
+        },
+        {
+          "type": "choice",
+          "q": "Cada vez que oía al bebé, me levantaba. Pasé la noche en blanco.",
+          "options": [
+            "No recordaba el nombre del bebé.",
+            "Pinté el cuarto.",
+            "No dormí en toda la noche."
+          ],
+          "answer": 2,
+          "ex": "El contexto es el descanso nocturno."
+        },
+        {
+          "type": "choice",
+          "q": "Al perder a nuestro único cliente, lo veíamos todo negro.",
+          "options": [
+            "Trabajábamos sin luz.",
+            "Creíamos que nos iría muy mal.",
+            "Ya habíamos encontrado una solución."
+          ],
+          "answer": 1,
+          "ex": "Se habla de cómo imaginábamos el futuro."
+        },
+        {
+          "type": "choice",
+          "q": "En la fiesta nos pusimos morados de cerezas.",
+          "options": [
+            "Comimos muchísimas cerezas.",
+            "Compramos cerezas verdes.",
+            "No probamos la fruta."
+          ],
+          "answer": 0,
+          "ex": "De cerezas indica qué comimos en gran cantidad."
+        },
+        {
+          "type": "choice",
+          "q": "Acabo de empezar con la fotografía. Todavía estoy verde.",
+          "options": [
+            "He terminado el curso.",
+            "Ya puedo dar clases.",
+            "Me falta experiencia."
+          ],
+          "answer": 2,
+          "ex": "Estar verde en una actividad indica que aún se necesita práctica."
+        },
+        {
+          "type": "fill",
+          "q": "El consejo dio luz ___ a la reforma.",
+          "answers": [
+            "verde"
+          ],
+          "ex": "Dar luz verde significa autorizar."
+        },
+        {
+          "type": "fill",
+          "q": "Con tanto ruido pasamos la noche en ___.",
+          "answers": [
+            "blanco"
+          ],
+          "ex": "La expresión es pasar la noche en blanco."
+        },
+        {
+          "type": "fill",
+          "q": "Ayer lo veía todo ___, pero hoy tengo esperanza.",
+          "answers": [
+            "negro"
+          ],
+          "ex": "La expresión fija es verlo todo negro."
+        },
+        {
+          "type": "fill",
+          "q": "Mis hermanas se pusieron ___ de helado.",
+          "answers": [
+            "moradas"
+          ],
+          "ex": "Moradas concuerda con mis hermanas."
+        },
+        {
+          "type": "fill",
+          "q": "Los dos aprendices aún están ___ en mecánica.",
+          "answers": [
+            "verdes"
+          ],
+          "ex": "El adjetivo concuerda con los dos aprendices."
+        },
+        {
+          "type": "fill",
+          "q": "«Me puse ___ de chocolate», contó Eva.",
+          "answers": [
+            "morada"
+          ],
+          "ex": "Eva habla de sí misma y usa el femenino singular."
+        },
+        {
+          "type": "choice",
+          "q": "La ciclista llevaba una camiseta verde.",
+          "options": [
+            "Color literal",
+            "Sentido figurado"
+          ],
+          "answer": 0,
+          "ex": "Verde describe la camiseta."
+        },
+        {
+          "type": "choice",
+          "q": "El equipo está verde para competir.",
+          "options": [
+            "Color literal",
+            "Sentido figurado"
+          ],
+          "answer": 1,
+          "ex": "Al equipo le falta preparación."
+        },
+        {
+          "type": "choice",
+          "q": "Al entrar en el túnel se apagaron las luces. Lo vi todo negro hasta que volvieron a encenderse.",
+          "options": [
+            "Color literal",
+            "Sentido figurado"
+          ],
+          "answer": 0,
+          "ex": "Se describe la falta real de luz."
+        },
+        {
+          "type": "choice",
+          "q": "Desde que nos rechazaron la propuesta, lo veo todo negro.",
+          "options": [
+            "Color literal",
+            "Sentido figurado"
+          ],
+          "answer": 1,
+          "ex": "La persona ha perdido la esperanza."
+        },
+        {
+          "type": "choice",
+          "q": "En la puerta se encendió una luz verde.",
+          "options": [
+            "Color literal",
+            "Sentido figurado"
+          ],
+          "answer": 0,
+          "ex": "Se describe una luz que se puede ver."
+        },
+        {
+          "type": "choice",
+          "q": "La comisión dio luz verde a la propuesta.",
+          "options": [
+            "Color literal",
+            "Sentido figurado"
+          ],
+          "answer": 1,
+          "ex": "La comisión aprobó la propuesta."
+        },
+        {
+          "type": "choice",
+          "q": "¿Para qué se pedía permiso?",
+          "options": [
+            "Para vender bicicletas.",
+            "Para abrir el patio los domingos.",
+            "Para cerrar el taller."
+          ],
+          "answer": 1,
+          "ex": "La petición se refiere al uso del patio."
+        },
+        {
+          "type": "choice",
+          "q": "¿Qué autorizó la junta?",
+          "options": [
+            "Una prueba de cuatro domingos.",
+            "Todas las tardes del año.",
+            "El horario definitivo."
+          ],
+          "answer": 0,
+          "ex": "La autorización tiene una duración limitada."
+        },
+        {
+          "type": "choice",
+          "q": "¿Qué sigue pendiente?",
+          "options": [
+            "Comprar herramientas.",
+            "Cerrar el patio.",
+            "Decidir el horario definitivo."
+          ],
+          "answer": 2,
+          "ex": "El horario sigue verde porque faltan voluntarios."
+        },
+        {
+          "type": "choice",
+          "q": "¿Se contradicen las dos notas?",
+          "options": [
+            "Sí, porque el proyecto está cancelado.",
+            "No, se aprobó la prueba y falta el plan definitivo.",
+            "Sí, porque se habla de dos patios."
+          ],
+          "answer": 1,
+          "ex": "Cada expresión se refiere a una decisión distinta."
+        },
+        {
+          "type": "choice",
+          "q": "¿Cómo dirías a un amigo que anoche no dormiste?",
+          "options": [
+            "Me quedé en blanco.",
+            "Pasé la noche en blanco.",
+            "Lo veía todo negro."
+          ],
+          "answer": 1,
+          "ex": "La palabra noche distingue el insomnio del bloqueo de memoria."
+        },
+        {
+          "type": "choice",
+          "q": "La idea es buena, pero aún no sabemos cómo llevarla a cabo. Está ___.",
+          "options": [
+            "verde",
+            "morada",
+            "negra"
+          ],
+          "answer": 0,
+          "ex": "Todavía hay que desarrollar la idea."
+        },
+        {
+          "type": "choice",
+          "q": "¿En qué frase se ha concedido un permiso?",
+          "options": [
+            "Han pintado la puerta de verde.",
+            "Los candidatos están verdes.",
+            "Han dado luz verde a la obra."
+          ],
+          "answer": 2,
+          "ex": "Dar luz verde indica aprobación."
+        },
+        {
+          "type": "choice",
+          "q": "Elena y Julia ___ de fresas.",
+          "options": [
+            "se pusieron morado",
+            "se pusieron moradas",
+            "se puso morada"
+          ],
+          "answer": 1,
+          "ex": "Tanto el verbo como el adjetivo se refieren a dos mujeres."
+        },
+        {
+          "type": "choice",
+          "q": "Un amigo teme que todo vaya mal. ¿Cómo le animas a ser más optimista?",
+          "options": [
+            "No lo veas todo negro. Hay otras soluciones.",
+            "Tienes razón, yo también lo veo todo negro.",
+            "El plan sigue muy verde. No estamos preparados."
+          ],
+          "answer": 0,
+          "ex": "Le animas a mirar el problema con más esperanza."
+        }
+      ],
+      "groups": [
+        {
+          "title": "¿Qué quiere decir?",
+          "instruction": "Elige la interpretación que encaja con la situación.",
+          "items": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "title": "El color que falta",
+          "instruction": "Completa cada expresión con la forma adecuada de verde, negro, blanco o morado.",
+          "items": [
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ]
+        },
+        {
+          "title": "El color literal y el sentido figurado",
+          "instruction": "Indica si el color describe algo que se ve o si forma parte de una expresión figurada.",
+          "items": [
+            12,
+            13,
+            14,
+            15,
+            16,
+            17
+          ]
+        },
+        {
+          "title": "Del taller al ayuntamiento",
+          "instruction": "Reescribe los mensajes en un tono neutro para un informe. Mantén el sentido sin usar colores.",
+          "items": [
+            {
+              "q": "El plan de horarios aún está verde.",
+              "model": "El plan de horarios todavía necesita algunos ajustes.",
+              "ex": "Explica qué falta por hacer sin dar por hecho que se ha rechazado."
+            },
+            {
+              "q": "Nos dieron luz verde para usar la sala.",
+              "model": "Nos autorizaron a usar la sala.",
+              "ex": "Autorizar expresa la idea de dar permiso."
+            },
+            {
+              "q": "Después de la avería lo veíamos todo negro.",
+              "model": "Después de la avería pensábamos que todo iba a salir mal.",
+              "ex": "Mantén el punto de vista de quienes vivieron la avería."
+            },
+            {
+              "q": "Nos pusimos morados de empanadas.",
+              "model": "Comimos una gran cantidad de empanadas.",
+              "ex": "La nueva frase conserva la idea de cantidad."
+            }
+          ],
+          "intro": "<figure><b>Ejemplo</b><p>Pasé la noche en blanco. → No dormí en toda la noche.</p></figure>"
+        },
+        {
+          "title": "Dos noticias sobre el mismo proyecto",
+          "instruction": "Lee las dos notas. Elige la conclusión que permiten sacar.",
+          "items": [
+            18,
+            19,
+            20,
+            21
+          ],
+          "intro": "<figure><b>El patio del taller</b><p><strong>Lunes.</strong> Hemos pedido permiso a la junta del barrio para abrir el patio del taller los domingos. Así podremos enseñar a montar en bici.</p><p><strong>Viernes.</strong> La junta ha dado luz verde a una prueba de cuatro domingos. El horario definitivo sigue verde porque aún faltan voluntarios.</p></figure>"
+        },
+        {
+          "title": "Del griego al español",
+          "instruction": "Traduce los mensajes usando una expresión con un color.",
+          "items": [
+            {
+              "q": "Μας έδωσαν το πράσινο φως για να ξεκινήσουμε.",
+              "model": "Nos dieron luz verde para empezar.",
+              "ex": "También vale «Nos dieron luz verde para que empezáramos»."
+            },
+            {
+              "q": "Δεν έκλεισα μάτι όλη νύχτα.",
+              "model": "Pasé la noche en blanco.",
+              "ex": "La imagen cambia al pasar al español."
+            },
+            {
+              "q": "Μετά τα άσχημα νέα τα έβλεπα όλα μαύρα.",
+              "model": "Después de las malas noticias lo veía todo negro.",
+              "ex": "Usa lo veía para hablar de cómo te sentías entonces."
+            },
+            {
+              "q": "Η Μαρία έφαγε γλυκά μέχρι σκασμού.",
+              "model": "María se puso morada de dulces.",
+              "ex": "Morada concuerda con María."
+            }
+          ]
+        },
+        {
+          "title": "Autoevaluación",
+          "instruction": "Elige la opción más adecuada para cada mensaje.",
+          "items": [
+            22,
+            23,
+            24,
+            25,
+            26
+          ]
+        }
+      ]
+    },
+    "cambios-sociales": {
+      "blocks": "<div class=\"u51 u5extra u57\"><section><h2>¿Qué ha cambiado en San Martín?</h2><p>En el barrio ficticio de San Martín, un antiguo mercado se ha convertido en un taller de bicicletas. Eva y Karim, los vecinos que lo organizaron, quieren saber quién lo utiliza. Al hablar con tres vecinos descubren otros cambios.</p><figure><b>Voces del barrio</b><p><strong>Pilar, comerciante</strong> —Antes casi todos los clientes venían a la tienda. Ahora recibimos muchos pedidos por internet y los repartimos en bicicleta.</p><p><strong>Óscar, diseñador</strong> —Trabajo desde casa tres días a la semana. He dejado de coger el coche a diario.</p><p><strong>Nadia, estudiante</strong> —En mi calle viven varias personas solas. Hemos creado una red para acompañarnos a las citas médicas.</p></figure><p>Estos testimonios cuentan experiencias personales. Para saber si lo mismo ocurre en todo el barrio, necesitaríamos más información.</p></section>\n<section><h2>Palabras para hablar de la sociedad</h2><table class=\"social5\"><thead><tr><th>Ámbito</th><th>Expresiones en contexto</th></tr></thead><tbody><tr><td>Población</td><td>Si aumenta la proporción de personas mayores, hablamos de <b><button type=\"button\" class=\"greek-hint\" aria-expanded=\"false\" data-greek=\"γήρανση του πληθυσμού\">envejecimiento de la población</button></b>. Puede ocurrir aunque el número total de habitantes no cambie.</td></tr><tr><td>Hogares</td><td>Una persona que vive sola forma un <b><button type=\"button\" class=\"greek-hint\" aria-expanded=\"false\" data-greek=\"μονοπρόσωπο νοικοκυριό\">hogar unipersonal</button></b>. Vivir solo y sentirse solo son cosas distintas.</td></tr><tr><td>Trabajo</td><td>Óscar combina el <b><button type=\"button\" class=\"greek-hint\" aria-expanded=\"false\" data-greek=\"τηλεργασία\">teletrabajo</button></b> con el trabajo presencial. Un horario flexible puede ayudarle a <b><button type=\"button\" class=\"greek-hint\" aria-expanded=\"false\" data-greek=\"συνδυάζω την επαγγελματική με την προσωπική ζωή\">conciliar</button></b> la vida laboral y la personal.</td></tr><tr><td>Tecnología</td><td>Reservar por internet facilita algunas tareas. Si una parte de la población no tiene conexión o no sabe usar la aplicación, existe una <b><button type=\"button\" class=\"greek-hint\" aria-expanded=\"false\" data-greek=\"ψηφιακό χάσμα\">brecha digital</button></b>.</td></tr><tr><td>Participación</td><td>Nadia ha creado una <b>red de apoyo</b>. Los vecinos se organizan para ayudarse.</td></tr></tbody></table></section>\n<section><h2>Cómo describir una tendencia</h2><p>Eva y Karim cuentan las visitas al taller en dos meses de abril. Son <b>datos inventados para practicar</b>. Una misma persona puede visitar el taller varias veces.</p>\n<figure><b>Visitas al taller en abril</b><table><thead><tr><th>Año</th><th>Por la mañana</th><th>Por la tarde</th><th>Total</th></tr></thead><tbody><tr><td>2024</td><td>40</td><td>60</td><td>100</td></tr><tr><td>2025</td><td>30</td><td>70</td><td>100</td></tr></tbody></table></figure>\n<p>Por la mañana, las visitas <b>disminuyeron</b> de 40 a 30. Por la tarde, <b>aumentaron</b> de 60 a 70. En conjunto, el total <b>se mantuvo estable</b>.</p><div class=\"def\"><b>¿Hasta cuánto? ¿Cuánto más?</b><p>Las visitas de la tarde aumentaron <b>de 60 a 70</b>. Llegaron <b>a 70</b>. Hubo <b>10 visitas más</b>. El aumento fue <b>de 10 visitas</b>.</p></div><p>Los datos muestran que la distribución de las visitas cambió. No explica por qué ocurrió. Para proponer una causa puedes decir <i>quizá haya influido el horario de trabajo</i>.</p></section>\n<section><h2>Cambio, evolución y transformación</h2><p>Un <b>cambio</b> puede ser pequeño. El taller abre una hora antes. Para contar cómo varía algo a lo largo del tiempo hablamos de su <b>evolución</b>. Para destacar una diferencia profunda usamos <b>transformación</b>. El mercado pasó de ser un lugar de compra a un espacio de aprendizaje.</p><p>Estas palabras pueden coincidir. Elige la que mejor exprese lo que quieres destacar.</p><table><thead><tr><th>Con verbo</th><th>Con sustantivo</th></tr></thead><tbody><tr><td>Aumentaron las visitas.</td><td>Hubo un aumento de las visitas.</td></tr><tr><td>Disminuyó el tráfico.</td><td>Se registró una disminución del tráfico.</td></tr><tr><td>El barrio cambió.</td><td>El barrio experimentó un cambio.</td></tr><tr><td>El mercado se transformó en un taller.</td><td>La transformación del mercado en un taller llevó meses.</td></tr></tbody></table><p>En griego, <i lang=\"el\">αύξηση</i> es <i>aumento</i> y <i lang=\"el\">μείωση</i> es <i>disminución</i> o <i>reducción</i>. Para hablar de las cifras, fíjate en qué estás contando.</p></section></div>",
+      "questions": [
+        {
+          "type": "choice",
+          "q": "Las clases solo se reservan por internet. Algunos vecinos no pueden inscribirse porque no tienen conexión.",
+          "options": [
+            "Teletrabajo",
+            "Brecha digital",
+            "Cambio de horario"
+          ],
+          "answer": 1,
+          "ex": "La diferencia está en el acceso a internet."
+        },
+        {
+          "type": "choice",
+          "q": "Una empresa permite trabajar desde casa con el ordenador.",
+          "options": [
+            "Teletrabajo",
+            "Envejecimiento de la población",
+            "Red de apoyo"
+          ],
+          "answer": 0,
+          "ex": "Las tareas se hacen a distancia con medios digitales."
+        },
+        {
+          "type": "choice",
+          "q": "Marcos comparte las tareas de cuidado de su padre con varios vecinos.",
+          "options": [
+            "Hogar unipersonal",
+            "Trabajo presencial",
+            "Red de apoyo"
+          ],
+          "answer": 2,
+          "ex": "Varias personas se organizan para ayudarse."
+        },
+        {
+          "type": "choice",
+          "q": "En el edificio hay seis pisos donde vive una sola persona por vivienda.",
+          "options": [
+            "Seis empresas",
+            "Seis hogares unipersonales",
+            "Seis familias numerosas"
+          ],
+          "answer": 1,
+          "ex": "Cada hogar está formado por una persona."
+        },
+        {
+          "type": "choice",
+          "q": "Ha crecido la proporción de personas mayores entre los habitantes del municipio.",
+          "options": [
+            "Envejecimiento de la población",
+            "Brecha digital",
+            "Aumento del tráfico"
+          ],
+          "answer": 0,
+          "ex": "La frase compara grupos de edad, no el tamaño del municipio."
+        },
+        {
+          "type": "choice",
+          "q": "Puedo adaptar la hora de entrada al trabajo para recoger a mi hija a la salida del colegio.",
+          "options": [
+            "Aumento de población",
+            "Cambios de vivienda",
+            "Conciliación de la vida laboral y familiar"
+          ],
+          "answer": 2,
+          "ex": "El horario permite combinar trabajo y cuidado familiar."
+        },
+        {
+          "type": "choice",
+          "q": "¿Qué ocurrió con los viajes en bici?",
+          "options": [
+            "Bajaron de 120 a 90.",
+            "Subieron de 90 a 120.",
+            "Se mantuvieron en 90."
+          ],
+          "answer": 1,
+          "ex": "En junio se registraron 120 viajes frente a 90 en mayo."
+        },
+        {
+          "type": "choice",
+          "q": "¿Hasta qué cifra bajaron los viajes en coche?",
+          "options": [
+            "Hasta 50.",
+            "Hasta 20.",
+            "Hasta 70."
+          ],
+          "answer": 0,
+          "ex": "Hasta introduce la cifra final."
+        },
+        {
+          "type": "choice",
+          "q": "¿Qué medio mantuvo la misma cifra?",
+          "options": [
+            "El coche.",
+            "La bicicleta.",
+            "El autobús."
+          ],
+          "answer": 2,
+          "ex": "El autobús tuvo 80 viajes en ambos meses."
+        },
+        {
+          "type": "choice",
+          "q": "¿Qué sabemos de las personas que usaron la bici?",
+          "options": [
+            "Eran 120 personas distintas.",
+            "No sabemos cuántas personas distintas eran.",
+            "Todas dejaron el coche."
+          ],
+          "answer": 1,
+          "ex": "Se cuentan viajes. Una persona puede hacer varios."
+        },
+        {
+          "type": "choice",
+          "q": "¿Qué explicación es solo una hipótesis?",
+          "options": [
+            "En junio hubo más viajes en bici.",
+            "El autobús registró 80 viajes en mayo.",
+            "Quizá el buen tiempo animó a usar la bici."
+          ],
+          "answer": 2,
+          "ex": "No hay información sobre el tiempo que hizo."
+        },
+        {
+          "type": "fill",
+          "q": "Se registró un ___ de las ventas. (aumentar)",
+          "answers": [
+            "aumento"
+          ],
+          "ex": "El sustantivo de aumentar es aumento. Decimos «un aumento de las ventas»."
+        },
+        {
+          "type": "fill",
+          "q": "Hubo una ___ del tráfico. (disminuir)",
+          "answers": [
+            "disminución"
+          ],
+          "ex": "Disminución lleva tilde en la última sílaba."
+        },
+        {
+          "type": "fill",
+          "q": "Estudiamos la ___ del empleo en los últimos diez años. (evolucionar)",
+          "answers": [
+            "evolución"
+          ],
+          "ex": "La evolución muestra cómo ha variado el empleo con el tiempo."
+        },
+        {
+          "type": "fill",
+          "q": "La ___ del almacén en biblioteca duró un año. (transformar)",
+          "answers": [
+            "transformación"
+          ],
+          "ex": "Transformar algo en otra cosa da lugar a una transformación."
+        },
+        {
+          "type": "fill",
+          "q": "El barrio experimentó un ___ importante. (cambiar)",
+          "answers": [
+            "cambio"
+          ],
+          "ex": "Experimentar un cambio equivale aquí a cambiar."
+        },
+        {
+          "type": "fill",
+          "q": "La ___ de la jornada facilitó el cuidado de los niños. (reducir)",
+          "answers": [
+            "reducción"
+          ],
+          "ex": "Reducir da reducción, con dos ces."
+        },
+        {
+          "type": "fill",
+          "q": "El número de comercios pasó ___ 25 a 32.",
+          "answers": [
+            "de"
+          ],
+          "ex": "Pasar de una cifra a otra empieza por de."
+        },
+        {
+          "type": "fill",
+          "q": "Las visitas aumentaron de 80 ___ 95.",
+          "answers": [
+            "a"
+          ],
+          "ex": "A introduce la cifra final en de 80 a 95."
+        },
+        {
+          "type": "fill",
+          "q": "El antiguo cine se transformó ___ un centro cultural.",
+          "answers": [
+            "en"
+          ],
+          "ex": "Usamos transformarse en."
+        },
+        {
+          "type": "fill",
+          "q": "El aumento fue ___ diez visitas.",
+          "answers": [
+            "de"
+          ],
+          "ex": "Decimos un aumento de diez visitas."
+        },
+        {
+          "type": "fill",
+          "q": "Comparamos los datos de los años 2020 y 2024. ¿Qué ocurrió ___ esos dos años?",
+          "answers": [
+            "entre"
+          ],
+          "ex": "Entre permite comparar dos momentos."
+        },
+        {
+          "type": "fill",
+          "q": "El número de socios llegó ___ doscientos.",
+          "answers": [
+            "a"
+          ],
+          "ex": "Llegar a indica la cifra alcanzada."
+        },
+        {
+          "type": "choice",
+          "q": "¿Qué problema surgió al principio?",
+          "options": [
+            "Algunos vecinos dejaron de poder reservar solos.",
+            "Se duplicaron las plazas.",
+            "Cerró el centro cultural."
+          ],
+          "answer": 0,
+          "ex": "El problema afectaba a quienes necesitaban ayuda con el formulario."
+        },
+        {
+          "type": "choice",
+          "q": "¿En qué consistió la primera solución de la asociación?",
+          "options": [
+            "Eliminar los cursos.",
+            "Ayudar a hacer la reserva en el centro.",
+            "Pedir el doble de plazas."
+          ],
+          "answer": 1,
+          "ex": "Dos personas ayudaban a rellenar el formulario."
+        },
+        {
+          "type": "choice",
+          "q": "¿Qué pidió la asociación después?",
+          "options": [
+            "Poder reservar también por teléfono.",
+            "Cerrar la página web.",
+            "Cobrar la llamada."
+          ],
+          "answer": 0,
+          "ex": "Querían una segunda manera de apuntarse."
+        },
+        {
+          "type": "choice",
+          "q": "¿Qué cambió tras la propuesta?",
+          "options": [
+            "Se sustituyó la web por el teléfono.",
+            "Se dejó de atender por teléfono.",
+            "Se puede elegir entre dos formas de reservar."
+          ],
+          "answer": 2,
+          "ex": "Se mantiene la web y se añade el teléfono."
+        },
+        {
+          "type": "choice",
+          "q": "¿Qué título resume el cambio?",
+          "options": [
+            "El final de los cursos",
+            "Más de una forma de apuntarse",
+            "La asociación se queda sin socios"
+          ],
+          "answer": 1,
+          "ex": "La noticia trata de las distintas vías para reservar."
+        },
+        {
+          "type": "choice",
+          "q": "Una biblioteca recibe 110 visitas en mayo y 110 en junio. ¿Qué pasó?",
+          "options": [
+            "Disminuyeron.",
+            "Se mantuvieron estables.",
+            "Aumentaron."
+          ],
+          "answer": 1,
+          "ex": "Las dos cifras son iguales."
+        },
+        {
+          "type": "choice",
+          "q": "Las ventas pasaron de 20 a 30 unidades. ¿De cuánto fue el aumento?",
+          "options": [
+            "De 10 unidades.",
+            "De 30 unidades.",
+            "De 20 unidades."
+          ],
+          "answer": 0,
+          "ex": "30 es el resultado final. Hay 10 unidades más que al principio."
+        },
+        {
+          "type": "choice",
+          "q": "La plaza cambió por completo. ¿Qué palabra destaca la profundidad del cambio?",
+          "options": [
+            "Estabilidad",
+            "Evolución",
+            "Transformación"
+          ],
+          "answer": 2,
+          "ex": "Transformación destaca que el aspecto o el uso es muy diferente."
+        },
+        {
+          "type": "choice",
+          "q": "Una persona vive sola. ¿Qué puedes afirmar?",
+          "options": [
+            "Se siente sola.",
+            "Forma un hogar unipersonal.",
+            "No tiene familia."
+          ],
+          "answer": 1,
+          "ex": "Sabemos con quién vive, no cómo se siente."
+        },
+        {
+          "type": "choice",
+          "q": "¿Qué frase propone una posible causa?",
+          "options": [
+            "Puede que influyan los horarios.",
+            "El local abre a las diez.",
+            "En mayo hubo veinte visitas."
+          ],
+          "answer": 0,
+          "ex": "Puede que presenta una posibilidad."
+        },
+        {
+          "type": "choice",
+          "q": "¿En qué frase se usa bien el verbo?",
+          "options": [
+            "El barrio experimentó de un cambio.",
+            "El barrio experimentó en un cambio.",
+            "El barrio experimentó un cambio."
+          ],
+          "answer": 2,
+          "ex": "Experimentar un cambio se construye sin preposición."
+        }
+      ],
+      "groups": [
+        {
+          "title": "¿De qué cambio se trata?",
+          "instruction": "Relaciona cada situación con la expresión más precisa.",
+          "items": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "title": "Qué dicen las cifras",
+          "instruction": "Consulta los datos del recuadro. Elige la afirmación que sí puedes demostrar.",
+          "items": [
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "intro": "<figure><b>Viajes al centro cultural</b><p>Datos ficticios. Se cuentan viajes, no personas.</p><table><thead><tr><th>Medio</th><th>Mayo</th><th>Junio</th></tr></thead><tbody><tr><td>Bicicleta</td><td>90</td><td>120</td></tr><tr><td>Coche</td><td>70</td><td>50</td></tr><tr><td>Autobús</td><td>80</td><td>80</td></tr></tbody></table></figure>"
+        },
+        {
+          "title": "Del verbo al sustantivo",
+          "instruction": "Escribe el sustantivo de la misma familia que el verbo entre paréntesis.",
+          "items": [
+            11,
+            12,
+            13,
+            14,
+            15,
+            16
+          ],
+          "intro": "<figure><b>Ejemplo</b><p>La ___ de los vecinos fue esencial. (participar) → La <strong>participación</strong> de los vecinos fue esencial.</p></figure>"
+        },
+        {
+          "title": "Cifras iniciales y finales",
+          "instruction": "Completa con de, a, en o entre. Escribe una sola palabra.",
+          "items": [
+            17,
+            18,
+            19,
+            20,
+            21,
+            22
+          ]
+        },
+        {
+          "title": "Dos maneras de reservar plaza",
+          "instruction": "Lee la noticia ficticia y responde según el texto.",
+          "items": [
+            23,
+            24,
+            25,
+            26,
+            27
+          ],
+          "intro": "<figure><p>En abril, el centro cultural de San Martín empezó a aceptar las reservas para sus cursos solo por internet. Algunos vecinos que antes se apuntaban sin ayuda tuvieron que pedírsela a sus familias.</p><p>Dos miembros de la asociación vecinal empezaron a ayudar a rellenar el formulario en el centro. Al ver que cada semana se repetían las colas, la asociación propuso recuperar la reserva telefónica. Desde junio, cada persona elige si se apunta por internet o por teléfono.</p></figure>"
+        },
+        {
+          "title": "Un informe breve",
+          "instruction": "Escribe una frase para la revista del barrio con los datos de cada caso. Respeta las cifras y evita inventar causas.",
+          "items": [
+            {
+              "q": "Préstamos de libros en enero y febrero: 200 y 240.",
+              "model": "Los préstamos de libros aumentaron de 200 en enero a 240 en febrero.",
+              "ex": "Indica qué se cuenta y los dos meses."
+            },
+            {
+              "q": "Plazas de aparcamiento antes y después de las obras: 65 y 40.",
+              "model": "Tras las obras, el número de plazas de aparcamiento disminuyó de 65 a 40.",
+              "ex": "También puedes decir «pasó de 65 a 40»."
+            },
+            {
+              "q": "Socios en marzo y abril: 85 en ambos meses.",
+              "model": "El número de socios se mantuvo estable en marzo y abril, con 85 socios.",
+              "ex": "Usa una expresión de estabilidad."
+            },
+            {
+              "q": "Antes había una fábrica. Ahora el mismo edificio es una escuela.",
+              "model": "La antigua fábrica se transformó en una escuela.",
+              "ex": "Explica cuál era el uso anterior y cuál es el actual."
+            },
+            {
+              "q": "Hay más visitas por la tarde. Propón una posible explicación sin darla por segura.",
+              "model": "Tal vez el nuevo horario resulte más cómodo para las familias.",
+              "ex": "Tal vez señala que propones una explicación posible."
+            }
+          ]
+        },
+        {
+          "title": "Del griego al español",
+          "instruction": "Traduce cada mensaje con el vocabulario de la sección.",
+          "items": [
+            {
+              "q": "Η κίνηση στη γειτονιά μειώθηκε.",
+              "model": "El tráfico del barrio disminuyó.",
+              "ex": "También puedes decir «Se redujo el tráfico en el barrio»."
+            },
+            {
+              "q": "Το παλιό σχολείο μετατράπηκε σε βιβλιοθήκη.",
+              "model": "La antigua escuela se transformó en una biblioteca.",
+              "ex": "También vale «se convirtió en»."
+            },
+            {
+              "q": "Ο αριθμός των επισκεπτών παρέμεινε σταθερός.",
+              "model": "El número de visitantes se mantuvo estable.",
+              "ex": "El sujeto es el número, en singular."
+            },
+            {
+              "q": "Η τηλεργασία με βοηθά να συνδυάζω τη δουλειά με την οικογενειακή μου ζωή.",
+              "model": "El teletrabajo me ayuda a conciliar la vida laboral y la familiar.",
+              "ex": "También vale «Trabajar desde casa me ayuda a combinar el trabajo y la vida familiar»."
+            }
+          ]
+        },
+        {
+          "title": "Autoevaluación",
+          "instruction": "Elige la opción que mejor expresa la información de cada frase.",
+          "items": [
+            28,
+            29,
+            30,
+            31,
+            32,
+            33
+          ]
+        }
+      ]
+    },
+    "fechas-y-horas": {
+      "blocks": "<div class=\"u51 u5extra u58\"><section><h2>Una cita, dos maneras de anunciarla</h2><p>El taller de bicicletas de San Martín organiza una clase de mecánica. Karim prepara un cartel para la puerta y un mensaje para su amiga Eva. En los dos textos anuncia la misma clase.</p>\n<figure><b>Cartel del taller</b><p><strong>Mecánica para principiantes</strong><br>14 de mayo de 2027<br>17:30-19:00 h<br>Patio del mercado</p></figure><figure><b>Mensaje de Karim</b><p>Eva, ¿vienes al taller el catorce de mayo? Empezamos a las cinco y media de la tarde y terminamos a las siete. Te espero en el patio.</p></figure>\n<p>En el cartel interesa encontrar la hora de un vistazo. En una conversación es habitual decir <i>las cinco y media de la tarde</i>.</p></section>\n<section><h2>El día, el mes y el año</h2><p>En español lo habitual es escribir primero el día, después el mes y por último el año. En una fecha como <b>14 de mayo de 2027</b>, el mes va en minúscula y el año se escribe sin separar las cifras.</p>\n<table><thead><tr><th>Forma</th><th>Ejemplo</th></tr></thead><tbody><tr><td>Con el nombre del mes</td><td>8 de septiembre de 2027</td></tr><tr><td>Solo con cifras</td><td>8/9/2027 · 8-9-2027 · 8.9.2027</td></tr><tr><td>Con palabras</td><td>ocho de septiembre de dos mil veintisiete</td></tr></tbody></table>\n<p>En las fechas numéricas, escribe el separador sin espacios. Si un formulario pide dos cifras para el día y el mes, escribe <i>08/09/2027</i>. En una carta, separa con coma el lugar y la fecha: <i>Sevilla, 8 de septiembre de 2027</i>.</p>\n<p>En griego escribimos <i lang=\"el\">14 Μαΐου 2027</i>. En español fíjate en las dos preposiciones y en la inicial del mes: <b>14 de mayo de 2027</b>.</p></section>\n<section><h2>La hora en un mensaje y en un horario</h2><table><thead><tr><th>Con palabras</th><th>En 12 horas</th><th>En 24 horas</th></tr></thead><tbody><tr><td>Las nueve y cuarto de la mañana</td><td>9:15 a. m.</td><td>09:15</td></tr><tr><td>La una de la tarde</td><td>1:00 p. m.</td><td>13:00</td></tr><tr><td>Las seis y media de la tarde</td><td>6:30 p. m.</td><td>18:30</td></tr><tr><td>Las diez menos cuarto de la noche</td><td>9:45 p. m.</td><td>21:45</td></tr></tbody></table>\n<p>En el sistema de 12 horas, <i>a. m.</i> indica antes del mediodía y <i>p. m.</i>, después del mediodía. Deja un espacio entre las dos partes de la abreviatura. Para evitar dudas a las doce, puedes escribir <b>mediodía</b> o <b>medianoche</b>.</p>\n<p>En el sistema de 24 horas puedes escribir <b>17:30</b> o <b>17:30 h</b>. El símbolo <b>h</b> va en minúscula, separado de la cifra y sin punto propio. No se combina con <i>a. m.</i> ni <i>p. m.</i></p>\n<div class=\"def\"><b>Dos formas válidas</b><p>En un aviso corriente se admiten <i>17:30</i> y <i>17.30</i>. Para que el horario sea fácil de leer, elige una forma y mantenla. Aquí usaremos dos puntos.</p></div></section>\n<section><h2>Revisión de un aviso</h2><p><del>La clase será el 14 de Mayo de 2.027.</del><br>La clase será el <b>14 de mayo de 2027</b>.</p><p><del>Horario de 17,30 a 19,00.</del><br>Horario de <b>17:30 a 19:00</b>. La coma no separa las horas de los minutos.</p><p><del>Empezamos a las 5:30 p. m. h</del> → Empezamos a las <b>5:30 p. m.</b></p><p>Si escribes una oración completa, puedes decir <i>de las cinco a las siete</i> o <i>entre las cinco y las siete</i>.</p><p class=\"foot\">Consulta las entradas <a href=\"https://www.rae.es/dpd/fecha\" target=\"_blank\" rel=\"noopener\">fecha</a> y <a href=\"https://www.rae.es/dpd/hora\" target=\"_blank\" rel=\"noopener\">hora</a> del <i>Diccionario panhispánico de dudas</i> de la RAE y la ASALE.</p></section></div>",
+      "questions": [
+        {
+          "type": "choice",
+          "q": "Nos vemos el ___ en el taller.",
+          "options": [
+            "14 de Mayo de 2027",
+            "14 de mayo de 2027",
+            "14 de mayo de 2.027"
+          ],
+          "answer": 1,
+          "ex": "Mayo va en minúscula dentro de la fecha y 2027 no lleva punto."
+        },
+        {
+          "type": "choice",
+          "q": "¿Qué fecha está escrita sin espacios indebidos?",
+          "options": [
+            "3/4/2027",
+            "3 / 4 / 2027",
+            "3/ 4/ 2027"
+          ],
+          "answer": 0,
+          "ex": "La barra va junto a las cifras."
+        },
+        {
+          "type": "choice",
+          "q": "¿Qué encabezamiento separa bien la ciudad y la fecha?",
+          "options": [
+            "Málaga 2 de abril de 2028",
+            "Málaga. 2 de Abril de 2028",
+            "Málaga, 2 de abril de 2028"
+          ],
+          "answer": 2,
+          "ex": "En el encabezamiento de una carta se escribe una coma tras la ciudad."
+        },
+        {
+          "type": "choice",
+          "q": "El formulario pide dos cifras para el día y el mes, y cuatro para el año. ¿Cómo escribes el 7 de marzo de 2028?",
+          "options": [
+            "7/3/28",
+            "07/03/2028",
+            "03/07/2028"
+          ],
+          "answer": 1,
+          "ex": "El formulario pide los ceros iniciales y el día va primero."
+        },
+        {
+          "type": "choice",
+          "q": "¿Qué significa 9-11-2027 en el orden habitual en español?",
+          "options": [
+            "9 de noviembre de 2027",
+            "11 de septiembre de 2027",
+            "9 de diciembre de 2027"
+          ],
+          "answer": 0,
+          "ex": "El segundo número indica el mes. Noviembre es el mes 11."
+        },
+        {
+          "type": "fill",
+          "q": "Las ocho y cuarto de la mañana → ___",
+          "answers": [
+            "08:15"
+          ],
+          "ex": "Un cuarto de hora son quince minutos. El cartel pide dos cifras para la hora."
+        },
+        {
+          "type": "fill",
+          "q": "La una y media de la tarde → ___",
+          "answers": [
+            "13:30"
+          ],
+          "ex": "La una de la tarde corresponde a las 13 horas."
+        },
+        {
+          "type": "fill",
+          "q": "Las siete menos cuarto de la tarde → ___",
+          "answers": [
+            "18:45"
+          ],
+          "ex": "Faltan quince minutos para las 19:00."
+        },
+        {
+          "type": "fill",
+          "q": "Las diez de la noche → ___",
+          "answers": [
+            "22:00"
+          ],
+          "ex": "En el formato pedido se escriben los dos ceros de los minutos."
+        },
+        {
+          "type": "fill",
+          "q": "Las doce del mediodía → ___",
+          "answers": [
+            "12:00"
+          ],
+          "ex": "El mediodía corresponde a las 12:00."
+        },
+        {
+          "type": "fill",
+          "q": "La medianoche al empezar el día → ___",
+          "answers": [
+            "00:00"
+          ],
+          "ex": "Al comenzar el día el reloj marca las 00:00."
+        },
+        {
+          "type": "choice",
+          "q": "El cartel dice «Entrada a las 16.30».",
+          "options": [
+            "Falta obligatoriamente la h.",
+            "El punto es válido en un cartel corriente.",
+            "Debe escribirse 16,30."
+          ],
+          "answer": 1,
+          "ex": "Fuera de los textos técnicos también se acepta el punto."
+        },
+        {
+          "type": "choice",
+          "q": "Dos entradas indican «20:00» y «20:00 h».",
+          "options": [
+            "Las dos formas son válidas.",
+            "Solo vale la segunda.",
+            "Solo vale la primera."
+          ],
+          "answer": 0,
+          "ex": "Con horas y minutos el símbolo h es opcional."
+        },
+        {
+          "type": "choice",
+          "q": "En una agenda aparece «7:30 p. m. h».",
+          "options": [
+            "Es la única forma correcta.",
+            "Hay que añadir otro punto.",
+            "Sobra la h."
+          ],
+          "answer": 2,
+          "ex": "La abreviatura p. m. ya indica que se trata de una hora."
+        },
+        {
+          "type": "choice",
+          "q": "El horario indica «18:45h».",
+          "options": [
+            "Hay que escribir H.",
+            "Falta un espacio antes de h.",
+            "Hay que añadir una s."
+          ],
+          "answer": 1,
+          "ex": "Se escribe 18:45 h."
+        },
+        {
+          "type": "choice",
+          "q": "Una persona ha escrito «8-9-2027» y otra «8.9.2027».",
+          "options": [
+            "Ambas fechas son válidas.",
+            "Solo se admite el guion.",
+            "Solo se admite el punto."
+          ],
+          "answer": 0,
+          "ex": "Se pueden usar guiones, puntos o barras sin espacios."
+        },
+        {
+          "type": "choice",
+          "q": "¿Qué día se celebra la clase?",
+          "options": [
+            "El 9 de mayo.",
+            "El 5 de septiembre.",
+            "El 6 de septiembre."
+          ],
+          "answer": 1,
+          "ex": "El segundo mensaje mantiene la fecha 5/9."
+        },
+        {
+          "type": "choice",
+          "q": "¿A qué hora empieza ahora?",
+          "options": [
+            "A las cinco y media de la tarde.",
+            "A las seis y media de la tarde.",
+            "A las seis de la tarde."
+          ],
+          "answer": 2,
+          "ex": "La nueva hora es 18:00."
+        },
+        {
+          "type": "choice",
+          "q": "¿Dónde hay que esperar?",
+          "options": [
+            "En la puerta del mercado.",
+            "En el patio.",
+            "En la biblioteca."
+          ],
+          "answer": 0,
+          "ex": "El segundo aviso modifica el lugar de encuentro."
+        },
+        {
+          "type": "choice",
+          "q": "¿Qué texto sirve para el cartel actualizado?",
+          "options": [
+            "5/9/2027, 17:30, patio",
+            "5/9/2027, 18:00, puerta del mercado",
+            "9/5/2027, 18:00, puerta del mercado"
+          ],
+          "answer": 1,
+          "ex": "Solo la segunda opción conserva el día y recoge los dos cambios."
+        },
+        {
+          "type": "choice",
+          "q": "¿Qué fecha equivale al 3 de diciembre de 2028?",
+          "options": [
+            "12/3/2028",
+            "3/12/2028",
+            "3/2/2028"
+          ],
+          "answer": 1,
+          "ex": "En español solemos escribir el día antes del mes."
+        },
+        {
+          "type": "choice",
+          "q": "¿Qué hora equivale a las 16:45?",
+          "options": [
+            "Las cinco menos cuarto de la tarde.",
+            "Las cuatro menos cuarto de la tarde.",
+            "Las seis y cuarto de la tarde."
+          ],
+          "answer": 0,
+          "ex": "A las 16:45 faltan quince minutos para las cinco."
+        },
+        {
+          "type": "choice",
+          "q": "¿Cuál es la forma correcta con el símbolo de hora?",
+          "options": [
+            "08:30hs",
+            "08:30 H",
+            "08:30 h"
+          ],
+          "answer": 2,
+          "ex": "La h va en minúscula, sin plural y separada de la cifra."
+        },
+        {
+          "type": "choice",
+          "q": "¿Qué frase escribirías en una invitación?",
+          "options": [
+            "Te espero el 8 de Enero.",
+            "Te espero el 8 de enero.",
+            "Te espero el 8 De Enero."
+          ],
+          "answer": 1,
+          "ex": "En esta fecha, de y enero van en minúscula."
+        },
+        {
+          "type": "choice",
+          "q": "¿Cuál es la forma correcta en el sistema de 12 horas?",
+          "options": [
+            "6:15 p. m.",
+            "18:15 p. m.",
+            "6:15 p. m. h"
+          ],
+          "answer": 0,
+          "ex": "Se usa la hora de 1 a 12 y no se añade h a p. m."
+        }
+      ],
+      "groups": [
+        {
+          "title": "Fechas en una convocatoria",
+          "instruction": "Elige la opción que respeta la ortografía de la fecha en cada frase.",
+          "items": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        {
+          "title": "Del reloj al cartel",
+          "instruction": "Escribe solo la hora con dos cifras para la hora y dos para los minutos, separadas por dos puntos. Usa el sistema de 24 horas.",
+          "items": [
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "intro": "<figure><b>Ejemplo</b><p>Las cuatro y diez de la tarde → 16:10</p></figure>"
+        },
+        {
+          "title": "¿Variante o error?",
+          "instruction": "Elige la explicación correcta. Fíjate en lo que exige la norma y en lo que se puede elegir.",
+          "items": [
+            11,
+            12,
+            13,
+            14,
+            15
+          ]
+        },
+        {
+          "title": "Corrección de avisos",
+          "instruction": "Corrige la fecha o la hora y escribe el aviso completo. Conserva todos los datos.",
+          "items": [
+            {
+              "q": "El plazo termina el 6 de Junio de 2027.",
+              "model": "El plazo termina el 6 de junio de 2027.",
+              "ex": "El nombre del mes va en minúscula."
+            },
+            {
+              "q": "La exposición abrió en 2.025.",
+              "model": "La exposición abrió en 2025.",
+              "ex": "Los años no se separan con puntos."
+            },
+            {
+              "q": "Salida a las 17,05 h.",
+              "model": "Salida a las 17:05 h.",
+              "ex": "También vale «Salida a las 17.05 h». El punto final cierra la oración."
+            },
+            {
+              "q": "La sesión empieza a las 4:15 p.m.",
+              "model": "La sesión empieza a las 4:15 p. m.",
+              "ex": "Separa las dos partes de p. m. con un espacio."
+            },
+            {
+              "q": "Encuentro el 15 / 9 / 2027 a las 18:00h.",
+              "model": "Encuentro el 15/9/2027 a las 18:00 h.",
+              "ex": "Quita los espacios junto a las barras y añade uno antes de h."
+            }
+          ]
+        },
+        {
+          "title": "Un cambio de horario",
+          "instruction": "Lee los dos mensajes. Elige la información que sigue vigente tras el cambio.",
+          "items": [
+            16,
+            17,
+            18,
+            19
+          ],
+          "intro": "<figure><b>Clase de mecánica</b><p><strong>Primer aviso.</strong> Nos vemos el 5 de septiembre de 2027 a las cinco y media de la tarde en el patio del mercado.</p><p><strong>Actualización.</strong> Se mantiene el día. Empezaremos a las 18:00. Esperad en la puerta del mercado porque están pintando el patio.</p></figure>"
+        },
+        {
+          "title": "Autoevaluación",
+          "instruction": "Elige la opción que corresponde a la situación.",
+          "items": [
+            20,
+            21,
+            22,
+            23,
+            24
+          ]
+        }
+      ]
+    },
+    "lectura-la-llave": {
+      "blocks": "<div class=\"u51 u5extra u59\"><section><h2>La última copia de la llave</h2><p>Lee este reportaje ficticio para una revista local. En la primera lectura intenta explicar qué cambia en la vida de Teresa. En la segunda, busca las pistas que justifican tus respuestas.</p>\n<article><p class=\"foot\">Revista <i>Entre calles</i> · Reportaje de Paula Gil</p>\n<p>El día que Teresa anunció que cerraba la <button type=\"button\" class=\"greek-hint\" aria-expanded=\"false\" data-greek=\"κατάστημα σιδηρικών\">ferretería</button>, tres vecinos le llevaron copias de las llaves de sus casas. «Por si las pierdo», dijo el primero. Teresa se rio. Llevaba treinta y dos años guardando llaves ajenas en una caja de lata y, justo cuando quería devolverlas, le ofrecían más.</p>\n<p>La tienda estaba en una esquina del barrio de San Martín. A primera hora entraban los profesionales en busca de herramientas. A media mañana llegaban quienes traían en la mano una pieza rota y no sabían cómo se llamaba. «Busco una cosa como esta, pero un poco más larga» era una frase que Teresa oía a diario. A veces, después de mirar la pieza, les recomendaba que no compraran nada. Bastaba con darle la vuelta o apretar un tornillo.</p>\n<h3>Un cierre que no todos entendieron</h3>\n<p>Al enterarse del cierre, algunos clientes lo atribuyeron a las ventas por internet. Teresa reconoce que internet había cambiado la forma de comprar de sus clientes. Ella misma encargaba por internet las piezas que no tenía en la tienda. Sin embargo, las cuentas del último año le permitían continuar. Lo que ya no quería era seguir levantando la <button type=\"button\" class=\"greek-hint\" aria-expanded=\"false\" data-greek=\"το μεταλλικό ρολό του καταστήματος\">persiana</button> seis días a la semana. Quería jubilarse y poder pasar los lunes con su hermana, que vive en otra ciudad.</p>\n<p>La asociación de vecinos le propuso abrir un pequeño puesto en el taller de bicicletas del antiguo mercado. Teresa contestó que, si cambiaba un mostrador por otro, el lunes siguiente volverían a encontrarla detrás de él. Rechazó la oferta.</p>\n<h3>Una pregunta diferente</h3>\n<p>Un mes después, Eva, una de las responsables del taller, volvió a visitarla. Esta vez no le preguntó qué quería vender, sino qué le gustaría enseñar. Teresa sacó del bolsillo una <button type=\"button\" class=\"greek-hint\" aria-expanded=\"false\" data-greek=\"μεντεσές\">bisagra</button> y le dio la vuelta entre los dedos. «¿Sabes cuántas puertas he visto tirar por culpa de una pieza como esta?».</p>\n<p>Desde octubre, el primer jueves de cada mes, Teresa dedica una hora a enseñar a reparar objetos domésticos en el mercado. No hay productos a la venta. Cada participante trae algo que pensaba tirar y, antes de tocarlo, explica para qué sirve y qué ha dejado de funcionar. Teresa insiste en que sean los propios dueños quienes hagan la reparación, aunque a ella le cueste menos tiempo hacerla.</p>\n<p>El jueves pasado, un joven consiguió arreglar una puerta de armario que había llevado al taller. Al salir, le pidió a Teresa que le guardara una copia de la llave de su piso. Ella le devolvió la llave con una sonrisa y le presentó a la vecina del tercero, que acababa de aprender a cambiar un <button type=\"button\" class=\"greek-hint\" aria-expanded=\"false\" data-greek=\"πρίζα\">enchufe</button>. «Vivís en el mismo edificio. Ya era hora de que os conocierais».</p>\n<p>Al terminar la sesión, Teresa metió la bisagra en la vieja caja de lata. Ahora, cuando la abre, nadie tiene que decirle en qué piso vive.</p></article></section></div>",
+      "questions": [
+        {
+          "type": "choice",
+          "q": "¿Cuál es el cambio principal en la vida de Teresa?",
+          "options": [
+            "Cierra una tienda para dirigir otra.",
+            "Deja el comercio diario y comparte su experiencia de otra manera.",
+            "Abandona el barrio para vivir con su hermana."
+          ],
+          "answer": 1,
+          "ex": "Se jubila, pero dedica una hora al mes a enseñar a reparar objetos."
+        },
+        {
+          "type": "choice",
+          "q": "¿Qué otro título recogería mejor el sentido del texto?",
+          "options": [
+            "De vender herramientas a enseñar a usarlas",
+            "La desaparición de las tiendas por internet",
+            "Cómo hacer una copia de una llave"
+          ],
+          "answer": 0,
+          "ex": "El reportaje compara dos formas de ayudar a los vecinos."
+        },
+        {
+          "type": "choice",
+          "q": "¿Qué une el principio y el final?",
+          "options": [
+            "La visita de la hermana.",
+            "La apertura de un segundo negocio.",
+            "La costumbre de guardar llaves y el nuevo uso de la caja."
+          ],
+          "answer": 2,
+          "ex": "La caja aparece primero llena de llaves y al final guarda una pieza para enseñar."
+        },
+        {
+          "type": "choice",
+          "q": "¿Qué hacía Teresa a veces cuando le enseñaban una pieza rota?",
+          "options": [
+            "Explicaba cómo seguir usándola sin comprar otra.",
+            "Pedía siempre una nueva por internet.",
+            "Mandaba al cliente al mercado."
+          ],
+          "answer": 0,
+          "ex": "En el segundo párrafo basta a veces con girar la pieza o apretar un tornillo."
+        },
+        {
+          "type": "choice",
+          "q": "¿Para qué usaba internet la propia Teresa?",
+          "options": [
+            "Para anunciar las clases de los jueves.",
+            "Para pedir piezas que le faltaban.",
+            "Para localizar a los dueños de las llaves."
+          ],
+          "answer": 1,
+          "ex": "El texto dice que encargaba las piezas que no tenía."
+        },
+        {
+          "type": "choice",
+          "q": "¿Qué quería hacer los lunes?",
+          "options": [
+            "Abrir el mercado.",
+            "Revisar las cuentas.",
+            "Visitar a su hermana."
+          ],
+          "answer": 2,
+          "ex": "Su hermana vive en otra ciudad y Teresa quiere pasar ese día con ella."
+        },
+        {
+          "type": "choice",
+          "q": "¿En qué consistió la primera propuesta de la asociación?",
+          "options": [
+            "Abrir un puesto en el mercado.",
+            "Dar clases de reparación sin vender nada.",
+            "Guardar las llaves del edificio."
+          ],
+          "answer": 0,
+          "ex": "Primero le ofrecieron un lugar para vender. La idea de enseñar llegó después."
+        },
+        {
+          "type": "choice",
+          "q": "¿Con qué frecuencia imparte ahora el taller?",
+          "options": [
+            "Todos los jueves.",
+            "El primer jueves de cada mes.",
+            "El último lunes del mes."
+          ],
+          "answer": 1,
+          "ex": "La sesión dura una hora y se celebra una vez al mes."
+        },
+        {
+          "type": "choice",
+          "q": "¿Qué arregló el joven?",
+          "options": [
+            "El enchufe de su vecina.",
+            "La puerta de la tienda.",
+            "La puerta de su armario."
+          ],
+          "answer": 2,
+          "ex": "La vecina aprendió a cambiar un enchufe. El joven arregló el armario."
+        },
+        {
+          "type": "choice",
+          "q": "¿Por qué resulta curioso que le lleven más llaves al anunciar el cierre?",
+          "options": [
+            "Porque ya había vendido la caja.",
+            "Porque intentaba dejar de guardar las que tenía.",
+            "Porque nunca había aceptado llaves."
+          ],
+          "answer": 1,
+          "ex": "El primer párrafo contrapone lo que quería hacer con lo que esperaban los vecinos."
+        },
+        {
+          "type": "choice",
+          "q": "¿Por qué rechazó el puesto y aceptó después la propuesta de Eva?",
+          "options": [
+            "Quería enseñar sin volver a depender del horario de una tienda.",
+            "Le ofrecían más dinero por las clases.",
+            "La obligaron a dejar su casa."
+          ],
+          "answer": 0,
+          "ex": "La segunda propuesta requiere solo una hora al mes y no supone volver a vender."
+        },
+        {
+          "type": "choice",
+          "q": "¿Qué sugiere la pregunta sobre las puertas y la bisagra?",
+          "options": [
+            "Que Teresa prefiere las puertas nuevas.",
+            "Que todas las puertas tienen el mismo problema.",
+            "Que una reparación pequeña puede evitar tirar un objeto útil."
+          ],
+          "answer": 2,
+          "ex": "La pieza pequeña sirve de ejemplo de algo que se puede arreglar."
+        },
+        {
+          "type": "choice",
+          "q": "¿Por qué insiste en que cada persona haga la reparación?",
+          "options": [
+            "Porque ya no sabe usar las herramientas.",
+            "Porque quiere que aprendan a resolver problemas por su cuenta.",
+            "Porque así termina antes."
+          ],
+          "answer": 1,
+          "ex": "El texto aclara que Teresa tardaría menos si lo hiciera ella."
+        },
+        {
+          "type": "choice",
+          "q": "¿Por qué presenta al joven a la vecina?",
+          "options": [
+            "Para que puedan conocerse y quizá ayudarse directamente.",
+            "Para que la vecina arregle el armario.",
+            "Para asignarle oficialmente la tarea de guardar las llaves."
+          ],
+          "answer": 0,
+          "ex": "En lugar de quedarse con la llave, facilita el contacto entre vecinos."
+        },
+        {
+          "type": "choice",
+          "q": "En «algunos clientes lo atribuyeron a las ventas por internet», ¿a qué se refiere «lo»?",
+          "options": [
+            "Al taller.",
+            "Al cierre de la ferretería.",
+            "Al viaje del lunes."
+          ],
+          "answer": 1,
+          "ex": "La frase anterior presenta el cierre y después se busca su causa."
+        },
+        {
+          "type": "choice",
+          "q": "¿Qué significa «levantar la persiana» al hablar de seis días a la semana?",
+          "options": [
+            "Cambiar una pieza rota.",
+            "Mirar la calle desde casa.",
+            "Abrir la tienda para trabajar."
+          ],
+          "answer": 2,
+          "ex": "La persiana representa aquí el comienzo de la jornada comercial."
+        },
+        {
+          "type": "choice",
+          "q": "¿Qué quiere decir con «cambiaba un mostrador por otro»?",
+          "options": [
+            "Que seguiría haciendo casi el mismo trabajo en otro lugar.",
+            "Que quería muebles nuevos.",
+            "Que el taller necesitaba dos mostradores."
+          ],
+          "answer": 0,
+          "ex": "La frase explica por qué no quería volver a atender un puesto."
+        },
+        {
+          "type": "choice",
+          "q": "¿Qué indica «Ya era hora de que os conocierais»?",
+          "options": [
+            "Que la sesión empezó tarde.",
+            "Que le parece que deberían haberse conocido antes.",
+            "Que está preguntando la hora."
+          ],
+          "answer": 1,
+          "ex": "Viven en el mismo edificio y aún no se conocían."
+        }
+      ],
+      "groups": [
+        {
+          "title": "La idea principal",
+          "instruction": "Elige la respuesta que mejor resume el conjunto del reportaje.",
+          "items": [
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "title": "Los hechos del reportaje",
+          "instruction": "Busca la información en el texto y elige una respuesta.",
+          "items": [
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ]
+        },
+        {
+          "title": "Lo que se puede deducir",
+          "instruction": "Elige la interpretación mejor apoyada por las acciones y palabras de Teresa.",
+          "items": [
+            9,
+            10,
+            11,
+            12,
+            13
+          ]
+        },
+        {
+          "title": "Palabras y referencias",
+          "instruction": "Elige el significado que tiene cada expresión en este reportaje.",
+          "items": [
+            14,
+            15,
+            16,
+            17
+          ]
+        },
+        {
+          "title": "Justifica tu lectura",
+          "instruction": "Responde en dos o tres frases. Menciona un detalle del reportaje que apoye tu interpretación.",
+          "items": [
+            {
+              "q": "¿Qué dato contradice la idea de que Teresa cerró porque el negocio iba mal?",
+              "model": "Las cuentas del último año le permitían seguir. Cerró porque quería jubilarse y disponer de más tiempo.",
+              "ex": "Distingue lo que suponían los clientes de lo que explica Teresa."
+            },
+            {
+              "q": "¿En qué se parece la nueva tarea de Teresa a lo que hacía en la tienda?",
+              "model": "Antes ya enseñaba a aprovechar piezas sin vender otras nuevas. En el taller también ayuda a reparar cosas en vez de tirarlas.",
+              "ex": "Relaciona una acción anterior con otra actual."
+            },
+            {
+              "q": "¿Qué ha cambiado en la relación entre Teresa y sus vecinos?",
+              "model": "Antes confiaban en ella para guardar sus llaves. Ahora procura que se conozcan y puedan ayudarse entre ellos.",
+              "ex": "Puedes usar la escena final como prueba. El texto no dice que la vecina aceptara guardar la llave."
+            }
+          ]
+        }
+      ]
+    },
+    "escucha-viaje": {
+      "blocks": "<div class=\"u51 u5extra u510\"><section><h2>El día que dejé mi casa para irme a la ciudad</h2><p>Un viajero cuenta cómo salió de la aldea donde creció para ir a la ciudad. Escucharás su historia en primera persona, leída por Áurea Vericat. La persona que lee y el personaje que cuenta el viaje son distintos.</p>\n<p>En la primera escucha intenta descubrir qué deja atrás y qué busca en la ciudad. Después lee las preguntas y vuelve a escuchar las partes que necesites.</p>\n<figure><b>Relato completo · 3 min 23 s</b><audio id=\"viaje5\" controls preload=\"metadata\" aria-label=\"El día que dejé mi casa para irme a la ciudad\" aria-describedby=\"ayuda-audio5\" src=\"https://www.storybookscanada.ca/audio/es/0324/es-0324_city.mp3\"></audio><p id=\"ayuda-audio5\">Puedes escuchar desde el principio o elegir dónde empezar. Usa el reproductor para pausar o retroceder.</p><div class=\"cue5\"><button type=\"button\" data-time=\"0\">0:00 La estación</button><button type=\"button\" data-time=\"57\">0:57 Junto a la ventana</button><button type=\"button\" data-time=\"112\">1:52 La salida</button><button type=\"button\" data-time=\"154\">2:34 Los recuerdos</button><button type=\"button\" data-time=\"177\">2:57 La llegada</button></div><p role=\"status\" id=\"estado-audio5\"></p><p class=\"foot\"><a href=\"https://www.storybookscanada.ca/audio/es/0324/es-0324_city.mp3\" target=\"_blank\" rel=\"noopener\">Abrir el audio original</a> · <a href=\"https://www.storybookscanada.ca/stories/es/0324/\" target=\"_blank\" rel=\"noopener\">Escuchar por páginas</a></p></figure>\n<details><summary>Vocabulario para la segunda escucha</summary><p>Un <b><button type=\"button\" class=\"greek-hint\" aria-expanded=\"false\" data-greek=\"τελάλης, εδώ ο άνθρωπος που ανακοινώνει τους προορισμούς\">pregonero</button></b> anuncia los destinos en voz alta. Un <b>boleto</b> es un billete de viaje. Un <b><button type=\"button\" class=\"greek-hint\" aria-expanded=\"false\" data-greek=\"σακίδιο\">morral</button></b> es una bolsa que se lleva al hombro o a la espalda.</p></details>\n<details><summary>Transcripción original para revisar la escucha</summary><p><a href=\"https://www.storybookscanada.ca/stories/es/0324/#text02\" target=\"_blank\" rel=\"noopener\">Leer el texto y reproducir cada fragmento</a> o <a href=\"https://www.storybookscanada.ca/pdf/es/es-0324_city.pdf\" target=\"_blank\" rel=\"noopener\">abrir el texto completo en español (PDF)</a>.</p><p>En la escena de los vendedores, hacia el minuto 1:30, se oye <i>venderles</i>. En la versión escrita aparece <i>venderle</i>. En ambos casos se habla de vender productos a los pasajeros.</p></details>\n<p class=\"foot\">Texto de Lesley Koyi y Ursula Nafula. Traducción de Karina Vásquez. Lectura de Áurea Vericat. <a href=\"https://www.storybookscanada.ca/stories/es/0324/\" target=\"_blank\" rel=\"noopener\">Storybooks Canada</a>, <a href=\"https://creativecommons.org/licenses/by/4.0/\" target=\"_blank\" rel=\"noopener\">CC BY 4.0</a>. Grabación original sin modificar. Actividades propias de ISP10.</p></section></div>",
+      "questions": [
+        {
+          "type": "choice",
+          "q": "¿Cuál es el tema principal?",
+          "options": [
+            "La organización de un negocio en una estación.",
+            "La experiencia de dejar el lugar donde se ha crecido.",
+            "Una visita turística con toda la familia."
+          ],
+          "answer": 1,
+          "ex": "El narrador observa el viaje y piensa en lo que deja atrás y en su llegada."
+        },
+        {
+          "type": "choice",
+          "q": "¿Quién cuenta lo ocurrido?",
+          "options": [
+            "Una persona que viaja en el autobús.",
+            "Una vendedora que se queda en la parada.",
+            "Un familiar que lo espera en casa."
+          ],
+          "answer": 0,
+          "ex": "El personaje habla de lo que ve desde su asiento y de lo que le preocupa."
+        },
+        {
+          "type": "choice",
+          "q": "¿Cómo está organizado el relato?",
+          "options": [
+            "Primero conocemos la casa del tío y luego la aldea.",
+            "Se comparan dos viajes de vacaciones.",
+            "Seguimos la salida, el trayecto y la llegada."
+          ],
+          "answer": 2,
+          "ex": "El viaje empieza en la parada y termina cuando el narrador baja del autobús."
+        },
+        {
+          "type": "choice",
+          "q": "¿Qué anuncia el pregonero del autobús que necesita el narrador?",
+          "options": [
+            "Un viaje al este.",
+            "Un viaje al oeste.",
+            "Un viaje al norte."
+          ],
+          "answer": 1,
+          "ex": "Hacia 0:20 se anuncia la ciudad y la dirección oeste."
+        },
+        {
+          "type": "choice",
+          "q": "¿Dónde consigue sentarse el narrador?",
+          "options": [
+            "Al lado del conductor.",
+            "Junto a la puerta trasera.",
+            "Al lado de una ventana."
+          ],
+          "answer": 2,
+          "ex": "Hacia 0:57 cuenta cómo se hace sitio."
+        },
+        {
+          "type": "choice",
+          "q": "¿Quién lleva la bolsa verde?",
+          "options": [
+            "La persona que está a su lado.",
+            "El pregonero.",
+            "El conductor."
+          ],
+          "answer": 0,
+          "ex": "Hacia 1:00 describe a su compañero de asiento."
+        },
+        {
+          "type": "choice",
+          "q": "¿Por qué no compra nada de comer?",
+          "options": [
+            "Ya ha comido.",
+            "No tiene dinero.",
+            "Los vendedores no entran en el autobús."
+          ],
+          "answer": 1,
+          "ex": "Hacia 1:46 se incluye entre las personas que solo miran porque no tienen dinero."
+        },
+        {
+          "type": "choice",
+          "q": "¿Qué sonido anuncia que van a salir?",
+          "options": [
+            "Una campana.",
+            "Una llamada telefónica.",
+            "El claxon del autobús."
+          ],
+          "answer": 2,
+          "ex": "Hacia 1:52 el claxon interrumpe el movimiento de los vendedores."
+        },
+        {
+          "type": "choice",
+          "q": "¿Qué se pregunta al mirar por la ventana mientras sale el autobús?",
+          "options": [
+            "Si volverá alguna vez a la aldea.",
+            "Si le devolverán dinero.",
+            "Si ya se ve la casa de su tío."
+          ],
+          "answer": 0,
+          "ex": "Hacia 2:20 se pregunta por la posibilidad de regresar."
+        },
+        {
+          "type": "choice",
+          "q": "¿Qué tarea espera que recuerde su hermano?",
+          "options": [
+            "Comprar un billete.",
+            "Regar los árboles que plantó.",
+            "Ir a buscarlo a la estación."
+          ],
+          "answer": 1,
+          "ex": "Hacia 2:42 piensa en los árboles que dejó en casa."
+        },
+        {
+          "type": "choice",
+          "q": "¿Qué repite mientras viaja?",
+          "options": [
+            "El precio del billete.",
+            "El nombre del conductor.",
+            "El nombre del lugar donde vive su tío."
+          ],
+          "answer": 2,
+          "ex": "Hacia 2:48 lo repite incluso mientras duerme."
+        },
+        {
+          "type": "choice",
+          "q": "¿Cuánto tiempo después se despierta según el relato?",
+          "options": [
+            "Nueve horas después.",
+            "Dos horas después.",
+            "Al cabo de media hora."
+          ],
+          "answer": 0,
+          "ex": "Hacia 2:57 se menciona el tiempo transcurrido."
+        },
+        {
+          "type": "choice",
+          "q": "¿Qué quiere hacer al bajarse?",
+          "options": [
+            "Comprar un billete de vuelta.",
+            "Encontrar la casa de su tío.",
+            "Recoger una bolsa verde."
+          ],
+          "answer": 1,
+          "ex": "Es la última intención que expresa, justo antes de terminar el audio."
+        },
+        {
+          "type": "choice",
+          "q": "¿Qué sugieren las preguntas sobre su madre, sus conejos y los árboles?",
+          "options": [
+            "Que ya se ha olvidado de su familia.",
+            "Que tiene instrucciones para volver al día siguiente.",
+            "Que sigue preocupado por lo que ocurre en casa."
+          ],
+          "answer": 2,
+          "ex": "Sus pensamientos vuelven a la aldea aunque el autobús se aleje."
+        },
+        {
+          "type": "choice",
+          "q": "¿Por qué puede repetir tantas veces el nombre del lugar donde vive su tío?",
+          "options": [
+            "Para no olvidarlo cuando tenga que buscar la casa.",
+            "Para vender billetes a otros viajeros.",
+            "Para pedir al conductor que regrese."
+          ],
+          "answer": 0,
+          "ex": "La última frase confirma que necesita orientarse al llegar."
+        },
+        {
+          "type": "choice",
+          "q": "¿Por qué sería incorrecto decir que ya se ha reunido con su tío?",
+          "options": [
+            "Porque el tío viaja en el mismo autobús.",
+            "Porque la historia termina antes de que encuentre la casa.",
+            "Porque su tío ha vuelto a la aldea."
+          ],
+          "answer": 1,
+          "ex": "El narrador expresa un propósito. No cuenta el resultado."
+        },
+        {
+          "type": "choice",
+          "q": "¿Qué cambia al volver a oír los anuncios de los autobuses al final?",
+          "options": [
+            "Los vendedores anuncian comida.",
+            "El protagonista ha perdido el billete.",
+            "Ahora los anuncios ofrecen el viaje en la dirección contraria."
+          ],
+          "answer": 2,
+          "ex": "Al principio busca el autobús a la ciudad. Al llegar, oye anunciar el regreso a la aldea."
+        }
+      ],
+      "groups": [
+        {
+          "title": "Primera escucha",
+          "instruction": "Elige la respuesta que mejor resume lo que has oído.",
+          "items": [
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "title": "En la estación y dentro del autobús",
+          "instruction": "Vuelve a escuchar desde el principio hasta la salida. Elige el detalle que se menciona.",
+          "items": [
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "title": "En el camino y al llegar",
+          "instruction": "Escucha desde 2:15 hasta el final. Elige una respuesta por pregunta.",
+          "items": [
+            8,
+            9,
+            10,
+            11,
+            12
+          ]
+        },
+        {
+          "title": "Lo que sugieren los detalles",
+          "instruction": "Elige la interpretación más razonable según las pistas de la grabación.",
+          "items": [
+            13,
+            14,
+            15,
+            16
+          ]
+        },
+        {
+          "title": "Explica lo que has oído",
+          "instruction": "Responde en español con dos o tres frases. Usa detalles del audio y compara después tu respuesta con el modelo.",
+          "items": [
+            {
+              "q": "¿Qué observas en el compañero de asiento y qué preocupa al narrador? Da un detalle de cada uno.",
+              "model": "El compañero aprieta una bolsa verde y parece nervioso. El narrador mira por la ventana y piensa en la aldea que deja atrás.",
+              "ex": "El compañero no habla. Separa lo que el narrador observa de lo que él mismo piensa."
+            },
+            {
+              "q": "Cuenta la última escena sin inventar lo que pasa después.",
+              "model": "El viajero se despierta, recoge su morral y baja. Oye anunciar el viaje de vuelta, pero quiere buscar la casa de su tío.",
+              "ex": "No sabemos si encontró la casa ni cuándo regresará a su aldea."
+            }
+          ]
+        }
+      ]
+    },
+    "produccion-escrita": {
+      "blocks": "<div class=\"u51 u5extra u511\"><section><h2>Un lugar que ha cambiado</h2><p>La revista de San Martín invita a sus lectores a contar cómo ha cambiado un lugar que conocen. Puedes elegir una plaza, un comercio, una biblioteca o una calle de tu ciudad. También puedes inventar el lugar.</p><figure><b>Mensaje de la redacción</b><p>¿Quién usaba ese lugar antes? ¿Qué podemos hacer allí ahora? Nos interesan tanto las ventajas como lo que se ha perdido. Termina con una propuesta concreta para mejorar el lugar.</p></figure><p>Escribe un <strong>artículo de opinión de 180 a 220 palabras</strong> para los vecinos. Ponle un título. Describe un recuerdo, explica el cambio con un ejemplo, presenta dos puntos de vista y defiende tu propuesta. El número de palabras es orientativo.</p></section>\n<section><h2>1. Organiza las ideas</h2><p>Anota palabras o frases cortas. Solo se incluirá en el correo lo que escribas en el apartado 2.</p>\n<label>Lugar y recuerdo personal<textarea data-note=\"lugar\" rows=\"2\" placeholder=\"¿Dónde estabas y qué solías hacer allí?\"></textarea></label>\n<label>Qué cambió y cuándo<textarea data-note=\"cambio\" rows=\"2\" placeholder=\"¿Qué ocurrió? ¿Desde cuándo se nota?\"></textarea></label>\n<label>Dos puntos de vista<textarea data-note=\"voces\" rows=\"3\" placeholder=\"¿A quién beneficia el cambio? ¿Qué echa de menos otra persona?\"></textarea></label>\n<label>Propuesta y motivo<textarea data-note=\"propuesta\" rows=\"2\" placeholder=\"¿Qué propones y qué problema resolverías?\"></textarea></label>\n<details><summary>Recursos para enlazar las ideas</summary><p><b>Recordar</b> — De pequeña solía… / Me acuerdo de que…</p><p><b>Comparar</b> — Desde que se transformó en… / Mientras que antes…</p><p><b>Matizar</b> — Aunque ahora… / Entiendo que algunos vecinos…</p><p><b>Proponer</b> — Propongo que… / Sería conveniente que…</p></details></section>\n<section><h2>2. Redacta el artículo</h2><p>Escribe el título en la primera línea y deja una línea en blanco entre párrafos. Puedes volver a tus notas cuando quieras.</p><label>Título y texto del artículo<textarea rows=\"14\" data-note=\"articulo\" spellcheck=\"true\" lang=\"es\"></textarea></label><p class=\"foot\" data-count></p><p class=\"foot\" data-save></p></section>\n<section><h2>3. Revisa antes de entregar</h2><p>Marca las casillas después de leer tu artículo. Son una guía de revisión y no dan una nota.</p>\n<label><input type=\"checkbox\" data-note=\"c1\"> El título y el primer párrafo sitúan al lector.</label>\n<label><input type=\"checkbox\" data-note=\"c2\"> Se entiende cómo era el lugar antes y cómo es ahora.</label>\n<label><input type=\"checkbox\" data-note=\"c3\"> Incluyo un ejemplo concreto y explico dos puntos de vista.</label>\n<label><input type=\"checkbox\" data-note=\"c4\"> Justifico mi propuesta y enlazo los párrafos.</label>\n<label><input type=\"checkbox\" data-note=\"c5\"> He revisado los tiempos verbales, las tildes y la puntuación.</label></section>\n<section><h2>4. Guarda o envía tu trabajo</h2><p>Descarga el artículo en formato de texto para conservar una copia. Para enviarlo, introduce la dirección de tu tutora que figura en el curso. Tu aplicación de correo abrirá un borrador. Revisa el destinatario y pulsa Enviar allí.</p>\n<button type=\"button\" class=\"go save\" data-download>Descargar artículo (.txt)</button><button type=\"button\" class=\"go save\" data-copy>Copiar artículo</button>\n<label>Correo de la tutora<input type=\"email\" required autocomplete=\"off\" data-email></label>\n<button type=\"button\" class=\"go\" data-mail>Preparar correo</button><p role=\"status\" data-info></p><p class=\"foot\">La página no guarda la dirección. Si no se abre el correo o el texto aparece cortado, pega el artículo en tu correo web o adjunta el archivo descargado.</p></section></div>",
+      "questions": [],
+      "groups": [],
+      "production": "escrita"
+    },
+    "produccion-oral": {
+      "blocks": "<div class=\"u51 u5extra u512\"><section><h2>Un cambio que no esperaba</h2><p>Tu grupo de español prepara una colección de testimonios sobre cambios cotidianos. La tutora te invita a grabar un mensaje de voz de <b>dos a tres minutos</b> para personas que no conocen tu historia. Puedes contar una experiencia propia o inventarla.</p>\n<figure><b>Elige una experiencia</b><p>Un cambio de ciudad, un nuevo trabajo, una actividad que retomaste después de años o una costumbre que cambió en tu barrio.</p><p>Por ejemplo, Julia dejó de ir en coche al trabajo cuando abrieron un carril bici. Pensaba ahorrar tiempo. Lo que más le sorprendió fue empezar a conocer a sus vecinos.</p></figure></section>\n<section><h2>1. Prepara un guion breve</h2><p>Escribe solo palabras clave. Te ayudarán a hablar sin leer un texto completo.</p>\n<label>Sitúa a quien te escucha. ¿Quién eres y cómo era tu vida antes?<textarea data-note=\"antes\" rows=\"2\"></textarea></label>\n<label>Cuenta qué pasó. ¿Cuándo y por qué cambió la situación?<textarea data-note=\"suceso\" rows=\"2\"></textarea></label>\n<label>Añade una escena. ¿Qué te sorprendió o te costó al principio?<textarea data-note=\"escena\" rows=\"2\"></textarea></label>\n<label>Valora el cambio. ¿Qué has ganado y qué echas de menos?<textarea data-note=\"hoy\" rows=\"2\"></textarea></label>\n<p class=\"foot\" data-save></p><button class=\"go save\" type=\"button\" data-download>Descargar mis notas (.txt)</button><p role=\"status\" data-info></p></section>\n<section><h2>2. Ensaya en voz alta</h2><p>Imagina que tu compañero te pregunta «¿Y qué pasó después?». Haz una pausa al cambiar de idea. Para explicar una palabra que no recuerdas, describe para qué sirve o da un ejemplo.</p>\n<figure><b>Un posible comienzo</b><p>«Hasta hace poco tardaba una hora en llegar al trabajo. Un lunes se me estropeó el coche y una vecina me prestó su bicicleta. Al principio pensé que…»</p></figure>\n<p>Para continuar puedes usar <i>al cabo de unos días</i>, <i>lo que no esperaba era que…</i>, <i>desde entonces</i> y <i>si volviera a pasar…</i>. Elige solo los recursos que te ayuden a contar tu historia.</p></section>\n<section><h2>3. Escúchate y revisa</h2><p>Haz una grabación de prueba con la grabadora de tu teléfono. Escúchala una vez sin mirar las notas y marca lo que hayas conseguido.</p>\n<label><input type=\"checkbox\" data-note=\"c1\"> Una persona que no me conoce puede seguir la historia.</label>\n<label><input type=\"checkbox\" data-note=\"c2\"> Distingo lo que ocurría antes, lo que pasó y la situación actual.</label>\n<label><input type=\"checkbox\" data-note=\"c3\"> Incluyo una escena concreta y explico mi reacción.</label>\n<label><input type=\"checkbox\" data-note=\"c4\"> Se oye mi voz con claridad y dejo pausas naturales.</label>\n<label><input type=\"checkbox\" data-note=\"c5\"> Termino con una valoración personal.</label>\n<p>Si una parte no se entiende, prueba a contarla con una frase más breve. Esta guía no puntúa tu pronunciación ni la calidad del mensaje.</p></section>\n<section><h2>4. Entrega por Viber</h2><p>Puedes grabar un mensaje de audio en <strong>Viber</strong> y enviárselo a tu tutora. Comprueba que has abierto la conversación correcta antes de grabar. Esta página guarda tus notas en el navegador y no graba ni envía tu voz.</p></section></div>",
+      "questions": [],
+      "groups": [],
+      "production": "oral"
+    },
+    "repaso-todo-cambia": {
+      "blocks": "<div class=\"u51 u5extra u513\"><section><h2>Una jornada de puertas abiertas</h2><p>El antiguo mercado de San Martín es ahora un espacio vecinal. Eva y Karim, responsables del taller de bicicletas, preparan una jornada para presentar sus actividades. Teresa, una ferretera jubilada, enseñará a reparar objetos de casa.</p><p>Resuelve cada ejercicio y pulsa <b>Corregir respuestas</b>. Si tienes dudas, vuelve a la explicación indicada. Los ejercicios de lectura y escucha incluyen todo lo necesario para responder. En el último escucharás un fragmento del relato de la sección 5.10.</p>\n<details><summary>Qué repasar según tus dudas</summary><ul><li><a href=\"#perifrasis-modales\">5.1 Obligación y posibilidad</a></li><li><a href=\"#perifrasis-aspectuales\">5.2 Fases de una acción</a></li><li><a href=\"#verbos-de-cambio\">5.3 Verbos de cambio</a></li><li><a href=\"#recuerdos-y-expresiones-temporales\">5.4 Recuerdos y tiempo</a></li><li><a href=\"#etapas-de-la-vida\">5.5 Etapas de la vida</a></li><li><a href=\"#expresiones-con-colores\">5.6 Colores</a></li><li><a href=\"#cambios-sociales\">5.7 Cambios sociales</a></li><li><a href=\"#fechas-y-horas\">5.8 Fechas y horas</a></li><li><a href=\"#lectura-la-llave\">5.9 Lectura</a> y <a href=\"#escucha-viaje\">5.10 Escucha</a></li></ul></details>\n<p>El resultado se guarda al completar todos los grupos. La redacción y el mensaje oral se revisan aparte con las guías de <a href=\"#produccion-escrita\">5.11</a> y <a href=\"#produccion-oral\">5.12</a>.</p></section></div>",
+      "questions": [
+        {
+          "type": "choice",
+          "q": "«No tienes que traer herramientas. Te prestamos las nuestras».",
+          "options": [
+            "Está prohibido traerlas.",
+            "No es obligatorio traerlas.",
+            "No existen herramientas."
+          ],
+          "answer": 1,
+          "ex": "Puedes usar las del taller. No tienes que indica que no es necesario."
+        },
+        {
+          "type": "choice",
+          "q": "«Por seguridad, no podéis entrar sin casco».",
+          "options": [
+            "Es una prohibición.",
+            "Es una suposición.",
+            "Es una descripción del tiempo."
+          ],
+          "answer": 0,
+          "ex": "La norma impide entrar sin casco."
+        },
+        {
+          "type": "choice",
+          "q": "«Hay luz en el taller. Teresa debe de estar dentro».",
+          "options": [
+            "Tiene la obligación de estar allí.",
+            "Se sabe con certeza que está allí.",
+            "La luz hace pensar que está dentro."
+          ],
+          "answer": 2,
+          "ex": "La luz es una pista. El hablante hace una suposición."
+        },
+        {
+          "type": "choice",
+          "q": "«Ayer había que reservar plaza». ¿Qué significa?",
+          "options": [
+            "No se admitían reservas.",
+            "Era necesario reservar.",
+            "Era imposible reservar."
+          ],
+          "answer": 1,
+          "ex": "Había que expresa una necesidad en el pasado."
+        },
+        {
+          "type": "choice",
+          "q": "«Puedes usar mi bicicleta, te la presto».",
+          "options": [
+            "Se concede permiso.",
+            "Se impone una obligación.",
+            "Se niega la capacidad."
+          ],
+          "answer": 0,
+          "ex": "Te la presto aclara que quien habla da permiso."
+        },
+        {
+          "type": "fill",
+          "q": "La clase está a punto ___ empezar.",
+          "answers": [
+            "de"
+          ],
+          "ex": "Estar a punto de indica que falta muy poco."
+        },
+        {
+          "type": "fill",
+          "q": "Al entrar, todos se pusieron ___ buscar asiento.",
+          "answers": [
+            "a"
+          ],
+          "ex": "Ponerse a + infinitivo indica el comienzo."
+        },
+        {
+          "type": "fill",
+          "q": "Después de la pausa volvimos ___ practicar.",
+          "answers": [
+            "a"
+          ],
+          "ex": "Volver a indica que retomamos la actividad."
+        },
+        {
+          "type": "fill",
+          "q": "Dejé ___ usar la bici cuando se rompió el freno.",
+          "answers": [
+            "de"
+          ],
+          "ex": "Dejar de indica que se interrumpe una actividad."
+        },
+        {
+          "type": "fill",
+          "q": "La profesora acaba ___ llegar. Está dejando el abrigo.",
+          "answers": [
+            "de"
+          ],
+          "ex": "Acabar de indica aquí que ha llegado hace muy poco."
+        },
+        {
+          "type": "choice",
+          "q": "Eva conocía bien el discurso, pero olvidó todas las palabras al ver al público. ¿Cómo lo cuenta?",
+          "options": [
+            "Me puse morada.",
+            "Me quedé en blanco.",
+            "Pasé la noche en blanco."
+          ],
+          "answer": 1,
+          "ex": "Quedarse en blanco significa no saber qué decir en ese momento."
+        },
+        {
+          "type": "choice",
+          "q": "Con los años, aquel mercado se convirtió ___.",
+          "options": [
+            "en un espacio vecinal",
+            "un espacio vecinal",
+            "de un espacio vecinal"
+          ],
+          "answer": 0,
+          "ex": "Convertirse lleva en antes del sustantivo."
+        },
+        {
+          "type": "choice",
+          "q": "Karim decidió participar en la asociación y se hizo ___.",
+          "options": [
+            "a socio",
+            "en socio",
+            "socio"
+          ],
+          "answer": 2,
+          "ex": "Usamos hacerse socio sin preposición."
+        },
+        {
+          "type": "choice",
+          "q": "Después de años de esfuerzo, Teresa llegó ___ la responsable del taller.",
+          "options": [
+            "de ser",
+            "a ser",
+            "en ser"
+          ],
+          "answer": 1,
+          "ex": "Llegar a ser destaca el resultado de un proceso."
+        },
+        {
+          "type": "choice",
+          "q": "Al ver que faltaban cinco minutos para abrir, Eva se puso ___ ordenar las herramientas.",
+          "options": [
+            "a",
+            "en",
+            "de"
+          ],
+          "answer": 0,
+          "ex": "Ponerse a + infinitivo indica que empezó a ordenar."
+        },
+        {
+          "type": "fill",
+          "q": "Eva trabaja en este barrio ___ 2022.",
+          "answers": [
+            "desde"
+          ],
+          "ex": "El año da la fecha de inicio."
+        },
+        {
+          "type": "fill",
+          "q": "Karim abrió la tienda ___ tres años.",
+          "answers": [
+            "hace"
+          ],
+          "ex": "La apertura ocurrió tres años antes de hoy."
+        },
+        {
+          "type": "fill",
+          "q": "Ahora somos socios ___ seis meses.",
+          "answers": [
+            "desde hace"
+          ],
+          "ex": "La relación continúa y seis meses indica su duración."
+        },
+        {
+          "type": "fill",
+          "q": "El día de la inauguración ya vivíamos allí ___ dos años.",
+          "answers": [
+            "desde hacía"
+          ],
+          "ex": "El punto de referencia es la inauguración y dos años expresa duración."
+        },
+        {
+          "type": "fill",
+          "q": "Cuando volvió Teresa, ___ meses que no la veíamos.",
+          "answers": [
+            "hacía"
+          ],
+          "ex": "Contamos hasta el día en que volvió Teresa."
+        },
+        {
+          "type": "choice",
+          "q": "Al dejar su empleo por jubilación, Teresa empezó a viajar. ¿Cómo está ahora?",
+          "options": [
+            "De adolescente.",
+            "Jubilada.",
+            "En su primer empleo."
+          ],
+          "answer": 1,
+          "ex": "Se jubiló cuenta el cambio y está jubilada describe su situación."
+        },
+        {
+          "type": "choice",
+          "q": "«Me crié al lado del mercado». ¿A qué se refiere?",
+          "options": [
+            "Al lugar donde pasó su infancia.",
+            "Al lugar donde vive actualmente.",
+            "Al lugar donde trabaja ahora."
+          ],
+          "answer": 0,
+          "ex": "Criarse indica dónde o con quién creció una persona."
+        },
+        {
+          "type": "choice",
+          "q": "«Mis sobrinas se pusieron ___ de pasteles».",
+          "options": [
+            "morados",
+            "morado",
+            "moradas"
+          ],
+          "answer": 2,
+          "ex": "Moradas concuerda con sobrinas."
+        },
+        {
+          "type": "choice",
+          "q": "«El plan sigue verde». ¿Qué necesita?",
+          "options": [
+            "Una autorización que ya se ha concedido.",
+            "Más preparación.",
+            "Un cambio de local obligatorio."
+          ],
+          "answer": 1,
+          "ex": "Todavía no está listo. No significa que sea imposible."
+        },
+        {
+          "type": "choice",
+          "q": "«La junta ha dado luz verde al taller».",
+          "options": [
+            "Lo ha autorizado.",
+            "Lo ha aplazado.",
+            "Ha rechazado la propuesta."
+          ],
+          "answer": 0,
+          "ex": "Dar luz verde significa dar permiso."
+        },
+        {
+          "type": "choice",
+          "q": "¿Qué ocurrió con las reservas por teléfono?",
+          "options": [
+            "Disminuyeron.",
+            "Aumentaron.",
+            "No variaron."
+          ],
+          "answer": 0,
+          "ex": "Pasaron de 60 a 40."
+        },
+        {
+          "type": "choice",
+          "q": "¿A qué cifra llegaron las reservas por internet?",
+          "options": [
+            "A 20.",
+            "A 40.",
+            "A 60."
+          ],
+          "answer": 2,
+          "ex": "La pregunta pide el resultado de junio."
+        },
+        {
+          "type": "choice",
+          "q": "¿Qué ocurrió con el total?",
+          "options": [
+            "Subió.",
+            "Se mantuvo estable.",
+            "Bajó."
+          ],
+          "answer": 1,
+          "ex": "Los dos meses suman 100 reservas."
+        },
+        {
+          "type": "choice",
+          "q": "¿Podemos afirmar que todo el barrio tiene internet?",
+          "options": [
+            "Sí, porque suben las reservas digitales.",
+            "No, porque nadie reserva por teléfono.",
+            "No sabemos quién tiene conexión en casa."
+          ],
+          "answer": 2,
+          "ex": "Los datos hablan de reservas, no de la conexión de todos los vecinos."
+        },
+        {
+          "type": "choice",
+          "q": "La jornada se celebra el ___.",
+          "options": [
+            "16 de Abril de 2028",
+            "16 de abril de 2028",
+            "16 de abril de 2.028"
+          ],
+          "answer": 1,
+          "ex": "Escribimos el mes en minúscula y el año sin punto."
+        },
+        {
+          "type": "choice",
+          "q": "La clase empieza a las cinco y cuarto de la tarde. ¿Qué ponemos en el horario de 24 horas?",
+          "options": [
+            "17:15 h",
+            "17,15 h",
+            "5:15 p. m. h"
+          ],
+          "answer": 0,
+          "ex": "Separamos la hora de los minutos con dos puntos y dejamos espacio antes de h."
+        },
+        {
+          "type": "choice",
+          "q": "¿Qué fecha equivale al 2 de agosto de 2028?",
+          "options": [
+            "8/2/2028",
+            "2/ 8/ 2028",
+            "2/8/2028"
+          ],
+          "answer": 2,
+          "ex": "Primero el día y luego el mes, sin espacios."
+        },
+        {
+          "type": "choice",
+          "q": "¿A qué hora termina una clase que acaba a las 19:45?",
+          "options": [
+            "A las siete menos cuarto de la tarde.",
+            "A las ocho menos cuarto de la tarde.",
+            "A las nueve menos cuarto de la noche."
+          ],
+          "answer": 1,
+          "ex": "A las 19:45 faltan quince minutos para las ocho."
+        },
+        {
+          "type": "choice",
+          "q": "¿Qué actividad ha cambiado de lugar?",
+          "options": [
+            "La de bicicletas.",
+            "La de Teresa.",
+            "Las dos."
+          ],
+          "answer": 0,
+          "ex": "Solo la clase que iba a celebrarse en el patio se traslada."
+        },
+        {
+          "type": "choice",
+          "q": "¿Qué se mantiene para ambas actividades?",
+          "options": [
+            "El número de asistentes sin reserva.",
+            "La hora de comienzo.",
+            "El lugar."
+          ],
+          "answer": 1,
+          "ex": "El aviso indica que se mantienen las horas."
+        },
+        {
+          "type": "choice",
+          "q": "¿Puede participar alguien que no ha reservado?",
+          "options": [
+            "Siempre, basta con llegar temprano.",
+            "Nunca, aunque falte alguien.",
+            "Sí, si queda alguna plaza libre."
+          ],
+          "answer": 2,
+          "ex": "La entrada sin reserva depende de las plazas disponibles."
+        },
+        {
+          "type": "choice",
+          "q": "¿Por qué conviene llegar antes de la hora?",
+          "options": [
+            "Para identificar la sala y confirmar la asistencia.",
+            "Para cambiar el horario de la jornada.",
+            "Para poder cambiar de actividad."
+          ],
+          "answer": 0,
+          "ex": "El aviso pide confirmar la asistencia y consultar el plano antes de empezar."
+        },
+        {
+          "type": "choice",
+          "q": "¿Qué le preocupa al pensar en su madre?",
+          "options": [
+            "Si está a salvo.",
+            "Si compró el billete.",
+            "Si encontró asiento."
+          ],
+          "answer": 0,
+          "ex": "Hacia 2:37 se pregunta si su madre está bien."
+        },
+        {
+          "type": "choice",
+          "q": "¿Qué hace con el nombre del lugar donde vive su tío?",
+          "options": [
+            "Lo escribe en la ventana.",
+            "Lo repite en voz baja.",
+            "Lo pregunta al conductor."
+          ],
+          "answer": 1,
+          "ex": "Hacia 2:48 cuenta que lo va repitiendo."
+        },
+        {
+          "type": "choice",
+          "q": "¿Qué oye al despertar?",
+          "options": [
+            "Un aviso sobre el precio de los billetes.",
+            "La voz de su hermano.",
+            "Gritos que llaman a quienes regresan a la aldea."
+          ],
+          "answer": 2,
+          "ex": "El autobús que se anuncia hace el trayecto de vuelta."
+        },
+        {
+          "type": "choice",
+          "q": "¿En qué momento se interrumpe la historia?",
+          "options": [
+            "Cuando quiere empezar a buscar la casa de su tío.",
+            "Cuando ya está cenando con su tío.",
+            "Cuando vuelve a su aldea."
+          ],
+          "answer": 0,
+          "ex": "La historia termina con una intención y no cuenta el resultado."
+        }
+      ],
+      "groups": [
+        {
+          "title": "Normas y suposiciones",
+          "instruction": "Elige la interpretación que mejor encaja con el contexto.",
+          "items": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        {
+          "title": "Fases de una acción",
+          "instruction": "Completa con a o de. Escribe solo la preposición.",
+          "items": [
+            5,
+            6,
+            7,
+            8,
+            9
+          ]
+        },
+        {
+          "title": "Qué tipo de cambio se produce",
+          "instruction": "Elige la continuación que encaja con el significado y la forma de la frase.",
+          "items": [
+            10,
+            11,
+            12,
+            13,
+            14
+          ]
+        },
+        {
+          "title": "Fechas, recuerdos y duración",
+          "instruction": "Completa con desde, hace, hacía, desde hace o desde hacía. Usa cada opción una vez.",
+          "items": [
+            15,
+            16,
+            17,
+            18,
+            19
+          ]
+        },
+        {
+          "title": "Personas y expresiones con colores",
+          "instruction": "Elige la opción que mejor expresa el mensaje.",
+          "items": [
+            20,
+            21,
+            22,
+            23,
+            24
+          ]
+        },
+        {
+          "title": "Cómo contar un cambio social",
+          "instruction": "Lee las cifras ficticias y elige qué se puede afirmar.",
+          "items": [
+            25,
+            26,
+            27,
+            28
+          ],
+          "intro": "<figure><b>Reservas de plaza</b><p>Mayo: 60 por teléfono y 40 por internet. Total: 100.</p><p>Junio: 40 por teléfono y 60 por internet. Total: 100.</p></figure>"
+        },
+        {
+          "title": "Ortografía de la convocatoria",
+          "instruction": "Elige la forma correcta para el anuncio de la jornada.",
+          "items": [
+            29,
+            30,
+            31,
+            32
+          ]
+        },
+        {
+          "title": "Comprensión de un aviso",
+          "instruction": "Lee la última comunicación del taller. Decide qué deben hacer los asistentes.",
+          "items": [
+            33,
+            34,
+            35,
+            36
+          ],
+          "intro": "<figure><b>Último aviso de la organización</b><p>Por la lluvia, la clase de bicicletas pasa del patio a la sala 2. Teresa dará su taller de reparaciones en la sala 1, como estaba previsto. Las dos clases conservan su hora de inicio.</p><p>Llegad diez minutos antes para confirmar la asistencia y consultar el plano. Al empezar cada sesión, las plazas que sigan libres se ofrecerán a quienes no hayan reservado.</p></figure>"
+        },
+        {
+          "title": "Comprensión de un fragmento oral",
+          "instruction": "Escucha el final del relato de la sección 5.10, desde 2:34. El narrador viaja de su aldea a la ciudad. Responde según lo que oyes.",
+          "items": [
+            37,
+            38,
+            39,
+            40
+          ],
+          "intro": "<figure><b>El final del viaje</b><audio controls preload=\"none\" aria-label=\"Última parte del viaje desde el minuto dos y treinta y cuatro\" src=\"https://www.storybookscanada.ca/audio/es/0324/es-0324_city.mp3#t=154\"></audio><p class=\"foot\">Si el reproductor empieza desde el principio, avanza a 2:34. <a href=\"#escucha-viaje\">Audio completo, texto y créditos en 5.10</a>.</p><p class=\"foot\">Lesley Koyi y Ursula Nafula. Traducción de Karina Vásquez. Voz de Áurea Vericat. <a href=\"https://www.storybookscanada.ca/stories/es/0324/\">Storybooks Canada</a> · <a href=\"https://creativecommons.org/licenses/by/4.0/\">CC BY 4.0</a>.</p></figure>"
+        }
+      ]
     }
   },
   "vocabulary": []
 };
 
-const isp10Unit5Style = "<style>#main .u51 button.greek-hint{cursor:pointer;font:inherit;white-space:normal;max-width:100%;overflow-wrap:anywhere;text-align:inherit;text-decoration:underline dotted #990d68;text-underline-offset:.18em}#main[data-unit=\"5\"] .chapter-meta{display:none}\n#main[data-unit=\"5\"]:has(.u51) .page-title{font:600 clamp(32px,4vw,49px)/1.14 \"Segoe UI\",Arial,sans-serif;color:#0a223a}\n#main[data-unit=\"5\"] .u51{font:18px/1.65 \"Segoe UI\",Arial,sans-serif;color:#0a223a;max-width:820px;margin:auto}\n#main .u51 section{padding:24px 0;border-bottom:1px solid #bdcad7}\n#main .u51 h2{font:600 29px/1.2 \"Segoe UI\",Arial,sans-serif;margin:0 0 16px}\n#main .u51 h3,#main .u51 legend{font:bold 19px/1.4 \"Segoe UI\",Arial,sans-serif;margin:18px 0 8px}\n#main .u51 p,#main .u51 label,#main .u51 td{font:inherit;color:inherit;margin:12px 0}\n#main .u51 .def,#main .u51 figure,#main .u51 .parts{background:white;border:1px solid #bdcad7;margin:20px 0;padding:18px}\n#main .u51 .def{background:#edf3f9;border:0;border-left:4px solid #0a223a}\n#main .u51 :is(.def>b,figure>b,.parts strong,summary,.go){display:block;font:bold 16px/1.4 \"Segoe UI\",Arial,sans-serif}\n#main .u51 :is(.foot,small,.phrase span,output,.mark,.note){font:15px/1.5 \"Segoe UI\",Arial,sans-serif;color:#364f65}\n#main .u51 :is(figure>b,.phrase strong,sup,.mark,a){color:#a20d6e}\n#main .u51 .phrase,#main .u51 .parts{display:flex;gap:12px}\n#main .u51 .phrase span{flex:1;text-align:center}\n#main .u51 .phrase strong{display:block;font:normal clamp(21px,3vw,30px) Georgia;border-bottom:1px solid;padding:7px 0}\n#main .u51 .parts>div{flex:1;min-width:0}\n#main .u51 .parts>div+div{border-left:1px solid #bdcad7;padding-left:14px}\n#main .u51 .parts p{font-style:italic}\n#main .u51 table{width:100%;font-size:17px;border-collapse:collapse;table-layout:fixed}\n#main .u51 :is(th,td){display:table-cell;text-align:left;overflow-wrap:anywhere;vertical-align:top;padding:10px;border-bottom:1px solid #bdcad7}\n#main .u51 th{font:bold 16px/1.4 \"Segoe UI\",Arial,sans-serif;background:#edf3f9}\n#main .u51 summary{display:list-item;cursor:pointer;padding:15px 0}\n#main .u51 details{border-top:1px solid #bdcad7}\n#main .u51 .mark{display:block;padding-left:19px}\n#main .u51 fieldset{margin:18px 0;padding:0;border:0;min-width:0}\n#main .u51 legend{padding:0;max-width:100%}\n#main .u51 label{display:block;cursor:pointer;margin:4px 0}\n#main .u51 input{accent-color:#b00f77}\n#main .u51 :is(input[type=text],textarea){width:100%;max-width:100%;font:inherit;border:1px solid #57728a;padding:7px;background:white}\n#main .u51 input[type=text]{max-width:360px}\n#main .u51 output{display:block;margin:6px 0;border-left:3px solid #b00f77;padding-left:10px}\n#main .u51 output:empty{display:none}\n#main .u51 .go{display:inline-block;background:#b00f77;color:white;border:0;padding:10px 15px;cursor:pointer;margin:0 10px 18px 0}\n#main .u51 .save{background:#0a223a}\n@media(max-width:720px){#main .u51 .parts{display:block}#main .u51 .parts>div+div{border:0;border-top:1px solid #bdcad7;padding:12px 0 0;margin-top:12px}#main .u51 :is(td,th){padding:6px;font-size:15px}#main .u51 .phrase span{font-size:13px}#main .u51 figure{padding:11px}}\n@media print{#main .u51 details::details-content{content-visibility:visible}#main .u51 .go{display:none}#main .u51 fieldset{break-inside:avoid}}\n#main .u51 .gridwrap{overflow-x:auto;max-width:100%}\n#main .u51 .gridwrap table{display:table;margin:0;width:100%;min-width:420px}\n#main .u51 .gridwrap tr{display:table-row}\n#main .u51 .gridwrap :is(td,th){display:table-cell}\n#main .u51 .gridwrap thead{display:table-header-group}\n#main .u51 .gridwrap tbody{display:table-row-group}\n#main .u51 p.task{background:#edf3f9;border-left:3px solid #0a223a;padding:12px 16px;margin:6px 0 20px}\n#main .u51 #practica legend{font-weight:normal}\n#main .u51 .gridwrap:focus-visible{outline:2px solid #b00f77;outline-offset:-2px}\n#main .u51 :is(input,textarea,button,summary,th,td,output,legend,label,small){font-family:\"Segoe UI\",Arial,sans-serif}#main .u51 legend del{color:#8e145c} </style>";
+const isp10Unit5Style = "<style>#main .u5extra audio{display:block;width:100%;margin:16px 0}#main .u5extra .cue5{display:flex;flex-wrap:wrap;gap:8px}#main .u5extra .cue5 button{font:inherit;color:#0a223a;background:white;border:1px solid #536e84;cursor:pointer;padding:7px 10px}#main .u5extra :is(button,input,textarea,summary):focus-visible{outline:3px solid #980d69;outline-offset:3px}#main .u5extra textarea,#main .u5extra input[type=email]{box-sizing:border-box;display:block;width:100%;border:1px solid #57728a;color:#0a223a;background:#fff;margin:6px 0 18px;font:inherit;padding:9px}#main .u5extra textarea{resize:vertical;line-height:1.45}#main .u5extra input[type=checkbox]{width:18px;height:18px;vertical-align:middle}#main .u5extra table{min-width:0}#main .u5extra :is(legend,td,th,summary,button,a){overflow-wrap:anywhere}#main .u5extra figure table{margin:12px 0}#main .u5extra [data-info]:empty,#main .u5extra [role=status]:empty{display:none}#main .u5extra :is(summary,button){scroll-margin-top:90px}#main .u5extra article{max-width:70ch}#main .u5extra .go{white-space:normal}@media(max-width:600px){#main .u5extra :is(td,th){padding:8px 4px;font-size:16px;line-height:1.45}#main .u5extra .cue5 button{font-size:16px}#main .u5extra .go{max-width:100%}}#main .u57 .social5 th:first-child{width:26%}@media(max-width:600px){#main .u57 .social5 :is(tbody,tr,td){display:block;width:auto}#main .u57 .social5 thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}#main .u57 .social5 td:first-child{background:#edf3f9;font-weight:700;border:0;padding:7px 10px;margin:0}#main .u57 .social5 td+td{margin:0;padding:9px 10px 14px}}#main .u51 button.greek-hint{cursor:pointer;font:inherit;white-space:normal;max-width:100%;overflow-wrap:anywhere;text-align:inherit;text-decoration:underline dotted #990d68;text-underline-offset:.18em}#main[data-unit=\"5\"] .chapter-meta{display:none}\n#main[data-unit=\"5\"]:has(.u51) .page-title{font:600 clamp(32px,4vw,49px)/1.14 \"Segoe UI\",Arial,sans-serif;color:#0a223a}\n#main[data-unit=\"5\"] .u51{font:18px/1.65 \"Segoe UI\",Arial,sans-serif;color:#0a223a;max-width:820px;margin:auto}\n#main .u51 section{padding:24px 0;border-bottom:1px solid #bdcad7}\n#main .u51 h2{font:600 29px/1.2 \"Segoe UI\",Arial,sans-serif;margin:0 0 16px}\n#main .u51 h3,#main .u51 legend{font:bold 19px/1.4 \"Segoe UI\",Arial,sans-serif;margin:18px 0 8px}\n#main .u51 p,#main .u51 label,#main .u51 td{font:inherit;color:inherit;margin:12px 0}\n#main .u51 .def,#main .u51 figure,#main .u51 .parts{background:white;border:1px solid #bdcad7;margin:20px 0;padding:18px}\n#main .u51 .def{background:#edf3f9;border:0;border-left:4px solid #0a223a}\n#main .u51 :is(.def>b,figure>b,.parts strong,summary,.go){display:block;font:bold 16px/1.4 \"Segoe UI\",Arial,sans-serif}\n#main .u51 :is(.foot,small,.phrase span,output,.mark,.note){font:15px/1.5 \"Segoe UI\",Arial,sans-serif;color:#364f65}\n#main .u51 :is(figure>b,.phrase strong,sup,.mark,a){color:#a20d6e}\n#main .u51 .phrase,#main .u51 .parts{display:flex;gap:12px}\n#main .u51 .phrase span{flex:1;text-align:center}\n#main .u51 .phrase strong{display:block;font:normal clamp(21px,3vw,30px) Georgia;border-bottom:1px solid;padding:7px 0}\n#main .u51 .parts>div{flex:1;min-width:0}\n#main .u51 .parts>div+div{border-left:1px solid #bdcad7;padding-left:14px}\n#main .u51 .parts p{font-style:italic}\n#main .u51 table{width:100%;font-size:17px;border-collapse:collapse;table-layout:fixed}\n#main .u51 :is(th,td){display:table-cell;text-align:left;overflow-wrap:anywhere;vertical-align:top;padding:10px;border-bottom:1px solid #bdcad7}\n#main .u51 th{font:bold 16px/1.4 \"Segoe UI\",Arial,sans-serif;background:#edf3f9}\n#main .u51 summary{display:list-item;cursor:pointer;padding:15px 0}\n#main .u51 details{border-top:1px solid #bdcad7}\n#main .u51 .mark{display:block;padding-left:19px}\n#main .u51 fieldset{margin:18px 0;padding:0;border:0;min-width:0}\n#main .u51 legend{padding:0;max-width:100%}\n#main .u51 label{display:block;cursor:pointer;margin:4px 0}\n#main .u51 input{accent-color:#b00f77}\n#main .u51 :is(input[type=text],textarea){width:100%;max-width:100%;font:inherit;border:1px solid #57728a;padding:7px;background:white}\n#main .u51 input[type=text]{max-width:360px}\n#main .u51 output{display:block;margin:6px 0;border-left:3px solid #b00f77;padding-left:10px}\n#main .u51 output:empty{display:none}\n#main .u51 .go{display:inline-block;background:#b00f77;color:white;border:0;padding:10px 15px;cursor:pointer;margin:0 10px 18px 0}\n#main .u51 .save{background:#0a223a}\n@media(max-width:720px){#main .u51 .parts{display:block}#main .u51 .parts>div+div{border:0;border-top:1px solid #bdcad7;padding:12px 0 0;margin-top:12px}#main .u51 :is(td,th){padding:6px;font-size:15px}#main .u51 .phrase span{font-size:13px}#main .u51 figure{padding:11px}}\n@media print{#main .u51 details::details-content{content-visibility:visible}#main .u51 .go{display:none}#main .u51 fieldset{break-inside:avoid}}\n#main .u51 .gridwrap{overflow-x:auto;max-width:100%}\n#main .u51 .gridwrap table{display:table;margin:0;width:100%;min-width:420px}\n#main .u51 .gridwrap tr{display:table-row}\n#main .u51 .gridwrap :is(td,th){display:table-cell}\n#main .u51 .gridwrap thead{display:table-header-group}\n#main .u51 .gridwrap tbody{display:table-row-group}\n#main .u51 p.task{background:#edf3f9;border-left:3px solid #0a223a;padding:12px 16px;margin:6px 0 20px}\n#main .u51 #practica legend{font-weight:normal}\n#main .u51 .gridwrap:focus-visible{outline:2px solid #b00f77;outline-offset:-2px}\n#main .u51 :is(input,textarea,button,summary,th,td,output,legend,label,small){font-family:\"Segoe UI\",Arial,sans-serif}#main .u51 legend del{color:#8e145c} </style>";
 // Secciones 5.1 y 5.2. Las respuestas abiertas se conservan aparte de las puntuaciones.
-for(const id of ['perifrasis-modales','perifrasis-aspectuales','verbos-de-cambio','recuerdos-y-expresiones-temporales','etapas-de-la-vida']){
+for(const {id} of window.ISP10_UNITS[5].lessons){
   const p=window.ISP10_UNITS[5].pages[id];
   p.blocks=isp10Unit5Style+p.blocks;
   p.mount=function({main,state,save,bank,checkAnswer,solution,downloadText,archive,updateProgress}){
@@ -4010,6 +6349,70 @@ for(const id of ['perifrasis-modales','perifrasis-aspectuales','verbos-de-cambio
     const add=(parent,tag,text='',cls='')=>{
       const el=document.createElement(tag);el.className=cls;el.textContent=text;parent.append(el);return el;
     };
+    if(p.production){
+      const fields=[...root.querySelectorAll('[data-note]')];
+      const info=root.querySelector('[data-info]');
+      const article=root.querySelector('[data-note="articulo"]');
+      const status=root.querySelector('[data-save]');
+      const count=root.querySelector('[data-count]');
+      const value=()=>article?article.value.trim():fields.filter(el=>el.type!=='checkbox'&&el.value.trim()).map(el=>el.parentElement.firstChild.textContent.trim()+'\n'+el.value.trim()).join('\n\n');
+      function refresh(){
+        if(count)count.textContent='Palabras (incluido el título): '+(value().match(/\S+/g)||[]).length;
+        status.textContent='Las notas y respuestas se guardan en este navegador. Descarga una copia si usas otro dispositivo.';
+        try{
+          const stored=JSON.parse(localStorage.getItem('isp10-b2-unidad5-v1')||'{}');
+          if(fields.some(el=>(el.type==='checkbox'?el.checked:el.value)!==(stored.writings?.[id+'-'+el.dataset.note]??(el.type==='checkbox'?false:''))))throw Error();
+        }catch(e){status.textContent='No se ha podido confirmar el guardado local. Descarga una copia antes de salir.'}
+      }
+      fields.forEach(el=>{
+        const fieldKey=id+'-'+el.dataset.note, check=el.type==='checkbox';
+        if(check)el.checked=!!state.writings[fieldKey];else el.value=state.writings[fieldKey]||'';
+        el.addEventListener('input',()=>{
+          state.writings[fieldKey]=check?el.checked:el.value;save();refresh();info.textContent='';
+        });
+      });
+      refresh();
+      function ready(){
+        if(value())return true;
+        info.textContent=article?'Escribe el artículo antes de continuar.':'Escribe alguna nota antes de descargar el guion.';
+        (article||fields[0]).focus();return false;
+      }
+      root.querySelector('[data-download]').onclick=()=>{
+        if(!ready())return;
+        downloadText(article?'ISP10-5.11-articulo.txt':'ISP10-5.12-guion.txt',value());
+        info.textContent='Archivo preparado para descargar.';
+      };
+      if(article){
+        root.querySelector('[data-copy]').onclick=async()=>{
+          if(!ready())return;
+          try{await navigator.clipboard.writeText(value());info.textContent='Artículo copiado.'}
+          catch(e){article.focus();article.select();info.textContent='Texto seleccionado. Usa la opción Copiar de tu dispositivo.'}
+        };
+        root.querySelector('[data-mail]').onclick=()=>{
+          if(!ready())return;
+          const address=root.querySelector('[data-email]');
+          if(!address.reportValidity())return;
+          const recipient=encodeURIComponent(address.value.trim()).replace('%40','@');
+          const body=encodeURIComponent(value().replace(/\r?\n/g,'\r\n'));
+          const url='mailto:'+recipient+'?subject='+encodeURIComponent('ISP10 · 5.11 · Un lugar que ha cambiado')+'&body='+body;
+          info.textContent='Revisa el borrador en tu aplicación de correo. Si no se abre, copia el texto o adjunta el archivo. No se ha enviado nada desde esta página.';
+          window.location.href=url;
+        };
+      }
+      return;
+    }
+    const audio=root.querySelector('#viaje5');
+    if(audio){
+      const msg=root.querySelector('#estado-audio5');
+      const failed=()=>msg.textContent='Si el audio no carga, abre el audio original o escucha por páginas en los enlaces de abajo.';
+      audio.addEventListener('error',failed);
+      if(audio.error)failed();
+      root.querySelectorAll('[data-time]').forEach(btn=>btn.onclick=async()=>{
+        try{audio.currentTime=Number(btn.dataset.time);await audio.play();msg.textContent='Reproduciendo desde '+btn.textContent+'.';}
+        catch(e){failed()}
+      });
+      audio.onpause=()=>{if(!audio.error)msg.textContent=''};
+    }
     const clock=root.querySelector('.reloj');
     if(clock){
       const buttons=clock.querySelectorAll('button');
