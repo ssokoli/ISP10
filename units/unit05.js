@@ -31,6 +31,14 @@ window.ISP10_UNITS[5] = {
       "icon": "▤",
       "index": "5.3",
       "short": "Ponerse, quedarse, hacerse, volverse, convertirse en y llegar a ser"
+    },
+    {
+      "id": "recuerdos-y-expresiones-temporales",
+      "title": "Recuerdos y expresiones temporales",
+      "type": "Gramática",
+      "icon": "▤",
+      "index": "5.4",
+      "short": "Fechas, duración y puntos de referencia al contar una experiencia"
     }
   ],
   "pages": {
@@ -2451,6 +2459,806 @@ window.ISP10_UNITS[5] = {
         "se agotó": "εδώ, άδειασε εντελώς",
         "mudanza": "μετακόμιση"
       }
+    },
+    "recuerdos-y-expresiones-temporales": {
+      "blocks": "<style>#main .u54 .fecha54{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}#main .u54 .fecha54 button{background:white;color:#0a223a;padding:7px 12px;border:1px solid #536e84;font:inherit;cursor:pointer}#main .u54 .fecha54 [aria-pressed=true]{background:#0a223a;color:white}#main .u54 .eje54{display:flex;justify-content:space-between;border-top:4px solid #9c0d69;margin-top:24px;gap:10px;font-size:.92em}#main .u54 .eje54 span{position:relative;padding-top:10px}#main .u54 .eje54 span+span{text-align:right}#main .u54 .eje54 span:before{content:\"\";position:absolute;top:-9px;left:0;background:#9c0d69;border-radius:50%;width:14px;height:14px}#main .u54 .eje54 span+span:before{left:auto;right:0}#main .u54 .fecha54 button:focus-visible{outline:3px solid #9c0d69;outline-offset:3px}</style><div class=\"u51 u54\">\n<section><h2>Una foto sin fecha</h2><p>Al vaciar un cajón, Nora encuentra una foto de su primera actuación con el coro. En el reverso hay una frase de su hermano.</p><figure><i>«Ya llevabas dos años cantando con ellos cuando por fin te oí cantar».</i><p>Nora entró en el coro en mayo de 2018. ¿Cuándo fue su hermano a escucharla?</p><details><summary>Comprobar la fecha</summary><p>En mayo de 2020. Los dos años se cuentan hasta el día de la actuación, aunque Nora encuentre la foto mucho después.</p></details></figure><div class=\"def\">Para interpretar una duración, localiza primero el <b>punto de referencia</b> <button type=\"button\" class=\"greek-hint grammar-hint\" aria-label=\"Punto de referencia en griego\" aria-expanded=\"false\" data-greek=\"Σημείο αναφοράς είναι η στιγμή μέχρι την οποία μετράμε το χρονικό διάστημα.\">ΕΛ</button>. Puede ser el momento de hablar o un momento del relato.</div></section>\n<section><h2>El mismo comienzo, dos puntos de referencia</h2><p>Nora sigue en el coro en mayo de 2024. Elige desde qué momento cuenta su historia y observa qué cambia.</p><figure class=\"coro54\"><div class=\"fecha54\"><button type=\"button\" aria-pressed=\"true\">Hoy, mayo de 2024</button><button type=\"button\" aria-pressed=\"false\">Entonces, mayo de 2020</button></div><div aria-live=\"polite\"><div class=\"eje54\"><span>Mayo de 2018<br>Ingreso</span><span>Mayo de 2024<br>Hoy</span></div><p>Entré en el coro <b>hace seis años</b>. <b>Llevo seis años cantando</b> con ellos.</p><p>Cuento desde mi ingreso hasta hoy.</p></div></figure><p>En los dos relatos, el ingreso ocurrió en 2018. Lo que cambia es el momento hasta el que contamos. La frase <i>llevaba dos años cantando</i> por sí sola no dice si Nora siguió después.</p></section>\n<section><h2>Cuándo empezó y cuánto tiempo lleva</h2><div class=\"gridwrap\" tabindex=\"0\"><table><thead><tr><th>Pregunta</th><th>Respuesta de Nora en mayo de 2024</th></tr></thead><tbody><tr><td>¿Cuándo entraste?</td><td>Entré <b>hace seis años</b>. Sitúo un hecho anterior a hoy.</td></tr><tr><td>¿Desde cuándo cantas aquí?</td><td>Canto aquí <b>desde mayo de 2018</b>. Doy la fecha inicial.</td></tr><tr><td>¿Cuánto tiempo hace que cantas aquí?</td><td>Canto aquí <b>desde hace seis años</b>. Doy la duración.</td></tr><tr><td>¿Cuánto tiempo llevas en el coro?</td><td><b>Llevo seis años</b> en el coro. También puedo decir <i>llevo seis años cantando aquí</i>.</td></tr></tbody></table></div><p><b>Hace seis años que canto aquí</b> expresa continuidad. En cambio, <b>hace seis años que entré</b> localiza el ingreso. Fíjate en el verbo que sigue a <i>que</i>.</p><p>Para un periodo cerrado, Nora dice <i>canté en otro coro durante tres años</i>. Para repasar <i>llevar + gerundio</i>, vuelve a la <a href=\"#perifrasis-aspectuales\">sección 5.2</a>.</p></section>\n<section><h2>Antes y después de un recuerdo</h2><p><i>En 2020 cantamos en el teatro. Dos años <b>antes</b> habíamos fundado el coro. Un año <b>después de la actuación</b> grabamos un disco.</i></p><figure><b>2018 → 2020 → 2021</b><p>Fundación → actuación → grabación</p><p>El relato empieza en 2020. Para poner los hechos en orden, busca a qué acontecimiento se refieren <i>antes</i> y <i>después</i>.</p></figure><p><i>Cuando actuamos, <b>hacía dos años que</b> ensayábamos juntos.</i> También se puede decir <i>ensayábamos juntos <b>desde hacía dos años</b></i>. En ambos casos contamos hasta la actuación.</p><p><i>Hacía meses que <b>no</b> veía a mi hermano.</i> Aquí medimos el tiempo transcurrido sin verlo. En presente, <i>llevo meses sin verlo</i>.</p></section>\n<section><h2>Lo que recuerdo y lo que se me escapa</h2><p><i>Recuerdo el olor del teatro, pero no me acuerdo de la primera canción. Si no recuerdo mal, abrimos con una canción popular. Lo que más echo de menos son los ensayos de los viernes.</i></p><ul><li><b>Recordar algo</b> o <b>recordar que…</b> — Recuerdo que se apagaron las luces.</li><li><b>Acordarse de algo</b> o <b>acordarse de que…</b> — Me acuerdo de que alguien tosió.</li><li><b>Echar de menos</b> — Echo de menos a mis compañeros. Me gustaría volver a estar con ellos.</li></ul><p>Para expresar duda, puedes decir <i>no recuerdo si…</i> o <i>no estoy segura de cuándo…</i>. Para corregirte, <i>ahora que lo pienso…</i>.</p></section>\n<section><h2>Contrastes con el griego</h2><p><i lang=\"el\">Μπήκα στη χορωδία πριν από έξι χρόνια.</i> → Entré en el coro <b>hace seis años</b>.</p><p><i lang=\"el\">Τραγουδάω στη χορωδία εδώ και έξι χρόνια.</i> → Canto en el coro <b>desde hace seis años</b>.</p><p><i lang=\"el\">Θυμάμαι την πρώτη συναυλία.</i> → Recuerdo el primer concierto. También puedes decir <i>me acuerdo del primer concierto</i>. Para <i lang=\"el\">Μου λείπουν οι πρόβες</i>, dirías <i>echo de menos los ensayos</i>.</p></section>\n<section><h2>Errores frecuentes</h2><p><del>Desde hace 2018</del> → <b>Desde 2018</b>. Es una fecha.</p><p><del>Hacen dos años que canto</del> → <b>Hace dos años que canto</b>. El verbo impersonal va en singular.</p><p><del>Me acuerdo a la primera canción</del> → <b>Me acuerdo de la primera canción</b>. Acordarse se construye con de.</p><p><del>Llevo un año sin cantando</del> → <b>Llevo un año sin cantar</b>. Después de <i>sin</i> usamos el infinitivo.</p></section></div>",
+      "groups": [
+        {
+          "title": "El punto de referencia",
+          "instruction": "Elige la interpretación que se deduce de cada frase.",
+          "items": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "title": "Fechas y duraciones",
+          "instruction": "Completa con desde, hace o desde hace. Usa cada expresión donde corresponda.",
+          "items": [
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13
+          ]
+        },
+        {
+          "title": "Del presente al pasado",
+          "instruction": "Completa con hace, hacía, llevo o llevaba. Respeta el momento desde el que se cuenta la historia.",
+          "items": [
+            14,
+            15,
+            16,
+            17,
+            18,
+            19
+          ]
+        },
+        {
+          "title": "El orden de los hechos",
+          "instruction": "Elige la secuencia cronológica, del hecho más antiguo al más reciente. Fíjate en el punto de referencia de cada expresión.",
+          "items": [
+            20,
+            21,
+            22,
+            23,
+            24,
+            25
+          ]
+        },
+        {
+          "title": "Reconstrucción de fechas",
+          "instruction": "Escribe solo el año en cifras. Todos los acontecimientos de cada frase ocurren en el mismo mes del año.",
+          "items": [
+            26,
+            27,
+            28,
+            29,
+            30,
+            31
+          ]
+        },
+        {
+          "title": "Un recuerdo contado años después",
+          "instruction": "Cuenta cada situación desde la fecha entre paréntesis. Usa hacía o llevaba y conserva la duración indicada.",
+          "items": [
+            {
+              "q": "Empecé a tocar el violín en mayo de 2010 y seguí sin interrupción. (mayo de 2015)",
+              "model": "En mayo de 2015 llevaba cinco años tocando el violín.",
+              "ex": "La actividad estaba en curso en 2015."
+            },
+            {
+              "q": "Abrimos la librería en abril de 2000. (abril de 2012)",
+              "model": "En abril de 2012 hacía doce años que habíamos abierto la librería.",
+              "ex": "La apertura es un hecho anterior al momento del relato."
+            },
+            {
+              "q": "Vi a Eva por última vez en marzo de 2017. (marzo de 2020)",
+              "model": "En marzo de 2020 llevaba tres años sin ver a Eva.",
+              "ex": "También vale «hacía tres años que no veía a Eva»."
+            },
+            {
+              "q": "Nos conocimos en enero de 2005 y seguimos siendo amigos. (enero de 2015)",
+              "model": "En enero de 2015 hacía diez años que nos conocíamos.",
+              "ex": "Conocerse puede expresar una relación que continúa."
+            },
+            {
+              "q": "El tren salió a las ocho. Llegué a la estación a las ocho y cuarto. (mi llegada)",
+              "model": "Cuando llegué, hacía un cuarto de hora que había salido el tren.",
+              "ex": "También puedes decir «quince minutos»."
+            },
+            {
+              "q": "Dejé de fumar en junio de 2018 y no volví a fumar. (junio de 2019)",
+              "model": "En junio de 2019 llevaba un año sin fumar.",
+              "ex": "Sin + infinitivo expresa la ausencia de la actividad."
+            }
+          ]
+        },
+        {
+          "title": "Memoria y nostalgia",
+          "instruction": "Elige la continuación que encaje con el sentido y la construcción de la frase.",
+          "items": [
+            32,
+            33,
+            34,
+            35,
+            36,
+            37
+          ]
+        },
+        {
+          "title": "Revisión de mensajes",
+          "instruction": "Corrige el error de cada mensaje y escribe la frase completa sin cambiar su sentido.",
+          "items": [
+            {
+              "q": "Vivo en Atenas desde hace 2016.",
+              "model": "Vivo en Atenas desde 2016.",
+              "ex": "Una fecha se introduce con desde."
+            },
+            {
+              "q": "Hacen tres días que no duermo bien.",
+              "model": "Hace tres días que no duermo bien.",
+              "ex": "Hacer es impersonal en esta expresión."
+            },
+            {
+              "q": "Me acuerdo muy bien a mi primera profesora.",
+              "model": "Me acuerdo muy bien de mi primera profesora.",
+              "ex": "Acordarse exige de."
+            },
+            {
+              "q": "Cuando llegó el médico, llevábamos una hora esperar.",
+              "model": "Cuando llegó el médico, llevábamos una hora esperando.",
+              "ex": "Después de llevar y la duración, la actividad en curso se expresa en gerundio."
+            },
+            {
+              "q": "Llevo dos semanas sin saliendo de casa.",
+              "model": "Llevo dos semanas sin salir de casa.",
+              "ex": "Sin va seguido de infinitivo."
+            },
+            {
+              "q": "En 2010 ya vivíamos allí desde hacían cinco años.",
+              "model": "En 2010 ya vivíamos allí desde hacía cinco años.",
+              "ex": "El punto de referencia es pasado y hacía permanece en singular."
+            }
+          ]
+        },
+        {
+          "title": "Las cintas de mi abuela · Comprensión lectora",
+          "instruction": "Lee el testimonio de Inés. Elige la respuesta que puedas justificar con el texto.",
+          "items": [
+            38,
+            39,
+            40,
+            41,
+            42,
+            43,
+            44
+          ],
+          "intro": "<figure><b>La etiqueta equivocada</b><p>En 2018, unas semanas antes del cumpleaños de mi padre, decidí darle una sorpresa. Quería que volviera a oír la voz de su madre. Hacía veinte años que mi abuela y yo habíamos grabado nuestra primera cinta, pero no me acordaba de dónde la habíamos guardado.</p><p>Encontré una caja en el altillo. Reconocí la letra de mi padre en las etiquetas. En una ponía «Navidad» y di por hecho que la habíamos grabado en diciembre. Sin embargo, al final de la primera canción se oye a mi abuela decir al fondo «¡Felices ocho años, Inés!». Cumplo años el 12 de agosto. Era la cinta de aquella primera tarde.</p><p>Al pasarla al ordenador, estuve a punto de borrar el ruido de los platos. Lo dejé. En cuanto lo oí, volví a estar en la cocina, con los codos sobre el mantel de cuadros. La voz de mi abuela la recuerdo perfectamente. Lo que echo de menos es que nos sentáramos todos juntos a comer los domingos.</p></figure>"
+        },
+        {
+          "title": "Del griego al español",
+          "instruction": "Traduce los mensajes completos. Conserva el punto de referencia y distingue entre memoria y nostalgia.",
+          "items": [
+            {
+              "q": "Μετακόμισα εδώ πριν από τρία χρόνια.",
+              "model": "Me mudé aquí hace tres años.",
+              "ex": "La mudanza es un hecho puntual."
+            },
+            {
+              "q": "Μένω εδώ από το 2019.",
+              "model": "Vivo aquí desde 2019.",
+              "ex": "El año señala el inicio."
+            },
+            {
+              "q": "Περιμένω το λεωφορείο εδώ και μισή ώρα.",
+              "model": "Llevo media hora esperando el autobús.",
+              "ex": "También vale «Espero el autobús desde hace media hora»."
+            },
+            {
+              "q": "Όταν συναντηθήκαμε, είχα να τον δω δύο χρόνια.",
+              "model": "Cuando nos encontramos, hacía dos años que no lo veía.",
+              "ex": "El encuentro es la referencia pasada."
+            },
+            {
+              "q": "Δεν θυμάμαι πού άφησα τα κλειδιά.",
+              "model": "No me acuerdo de dónde dejé las llaves.",
+              "ex": "También vale «No recuerdo dónde dejé las llaves»."
+            },
+            {
+              "q": "Μου λείπουν οι βόλτες μας δίπλα στη θάλασσα.",
+              "model": "Echo de menos nuestros paseos junto al mar.",
+              "ex": "Se expresa añoranza."
+            }
+          ]
+        },
+        {
+          "title": "Conversaciones sobre recuerdos",
+          "instruction": "Contesta a cada intervención con una o dos frases. Puedes inventar los detalles. Compara después tu respuesta con el modelo.",
+          "items": [
+            {
+              "q": "—¿Desde cuándo conoces a tu mejor amiga? ¿Dónde os conocisteis?",
+              "model": "La conozco desde 2012. Nos conocimos en un curso de fotografía.",
+              "ex": "Da una fecha y sitúa el primer encuentro."
+            },
+            {
+              "q": "—¿Cuánto tiempo llevabas en el barrio cuando conociste a tus vecinos?",
+              "model": "Apenas llevaba dos días allí cuando llamaron a mi puerta.",
+              "ex": "La visita sirve de referencia."
+            },
+            {
+              "q": "—¿Te acuerdas de tu primer día de clase? ¿Hay algo que no recuerdes bien?",
+              "model": "Recuerdo el patio, pero no me acuerdo de cómo se llamaba la maestra.",
+              "ex": "Combina un recuerdo claro con una laguna."
+            },
+            {
+              "q": "—¿Qué echas de menos de tu antigua casa? ¿Por qué?",
+              "model": "Echo de menos el balcón porque allí desayunábamos al sol.",
+              "ex": "Explica qué extrañas y por qué."
+            },
+            {
+              "q": "—¿Fue en septiembre cuando empezaste a estudiar español?",
+              "model": "Si no recuerdo mal, fue en octubre, justo después de mi cumpleaños.",
+              "ex": "Puedes matizar el grado de seguridad."
+            },
+            {
+              "q": "—¿Hace mucho que no vuelves a tu pueblo?",
+              "model": "Llevo dos años sin ir. La última vez fui para la boda de mi prima.",
+              "ex": "Indica la duración y añade un recuerdo concreto."
+            }
+          ]
+        },
+        {
+          "title": "Autoevaluación",
+          "instruction": "Elige una respuesta por pregunta. Antes de corregir, comprueba desde qué momento se cuenta el tiempo.",
+          "items": [
+            45,
+            46,
+            47,
+            48,
+            49,
+            50,
+            51,
+            52,
+            53,
+            54
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "q": "Hace dos meses que nos mudamos.",
+          "options": [
+            "La mudanza fue hace dos meses.",
+            "La mudanza duró dos meses.",
+            "La mudanza será dentro de dos meses."
+          ],
+          "answer": 0,
+          "ex": "La mudanza se sitúa dos meses antes del momento de hablar."
+        },
+        {
+          "type": "choice",
+          "q": "Cuando fui a verla, llevaba una semana en casa.",
+          "options": [
+            "Llegó después de mi visita.",
+            "Había llegado una semana antes de mi visita.",
+            "Se quedó solo una semana en total."
+          ],
+          "answer": 1,
+          "ex": "La visita sirve de referencia. Se desconoce cuándo se marchó."
+        },
+        {
+          "type": "choice",
+          "q": "Trabajé en la tienda durante cuatro años.",
+          "options": [
+            "Todavía trabajo allí.",
+            "Empecé hace exactamente cuatro años.",
+            "Presento esa etapa como terminada."
+          ],
+          "answer": 2,
+          "ex": "El indefinido presenta aquí un periodo cerrado."
+        },
+        {
+          "type": "choice",
+          "q": "Llevo tres meses sin escribirle.",
+          "options": [
+            "En estos tres meses no le he escrito.",
+            "Le escribo desde hace tres meses.",
+            "Nunca le he escrito."
+          ],
+          "answer": 0,
+          "ex": "Sin escribirle indica ausencia de contacto por escrito durante ese intervalo."
+        },
+        {
+          "type": "choice",
+          "q": "Cuando cerró el cine, hacía años que no íbamos.",
+          "options": [
+            "Empezamos a ir al cerrar.",
+            "Habíamos dejado de ir mucho antes del cierre.",
+            "Seguimos yendo hasta el último día."
+          ],
+          "answer": 1,
+          "ex": "La negación afecta a las visitas, y el cierre marca el final del intervalo."
+        },
+        {
+          "type": "choice",
+          "q": "Conocí a Julia en junio. Dos meses después nos fuimos de viaje.",
+          "options": [
+            "En abril.",
+            "En junio.",
+            "En agosto."
+          ],
+          "answer": 2,
+          "ex": "Los dos meses se cuentan desde junio."
+        },
+        {
+          "type": "fill",
+          "q": "El taller está abierto ___ el lunes pasado.",
+          "answers": [
+            "desde"
+          ],
+          "ex": "El lunes marca el inicio."
+        },
+        {
+          "type": "fill",
+          "q": "Inauguraron la biblioteca ___ dos semanas.",
+          "answers": [
+            "hace"
+          ],
+          "ex": "Se localiza una inauguración ya realizada."
+        },
+        {
+          "type": "fill",
+          "q": "Somos vecinos ___ casi una década.",
+          "answers": [
+            "desde hace"
+          ],
+          "ex": "La relación continúa y se expresa su duración."
+        },
+        {
+          "type": "fill",
+          "q": "No he vuelto al puerto ___ aquel viaje.",
+          "answers": [
+            "desde"
+          ],
+          "ex": "El viaje funciona como punto de partida."
+        },
+        {
+          "type": "fill",
+          "q": "___ seis meses que no recibo noticias.",
+          "answers": [
+            "hace"
+          ],
+          "ex": "La estructura es hace + periodo + que."
+        },
+        {
+          "type": "fill",
+          "q": "El ascensor está averiado ___ tres días.",
+          "answers": [
+            "desde hace"
+          ],
+          "ex": "La avería persiste en el presente."
+        },
+        {
+          "type": "fill",
+          "q": "¿___ cuándo conoces a Alba?",
+          "answers": [
+            "desde"
+          ],
+          "ex": "Se pregunta por el comienzo de la relación."
+        },
+        {
+          "type": "fill",
+          "q": "El tren salió ___ diez minutos.",
+          "answers": [
+            "hace"
+          ],
+          "ex": "La salida ocurrió diez minutos antes de ahora."
+        },
+        {
+          "type": "fill",
+          "q": "Ahora mismo ___ dos horas esperando el autobús. (yo)",
+          "answers": [
+            "llevo"
+          ],
+          "ex": "Esperar continúa en el momento de hablar."
+        },
+        {
+          "type": "fill",
+          "q": "Cuando por fin llegó el autobús, yo ya ___ dos horas esperando.",
+          "answers": [
+            "llevaba"
+          ],
+          "ex": "El intervalo termina en la llegada del autobús."
+        },
+        {
+          "type": "fill",
+          "q": "Hoy ___ justo un año que abrimos la tienda.",
+          "answers": [
+            "hace"
+          ],
+          "ex": "Hoy fija la referencia presente."
+        },
+        {
+          "type": "fill",
+          "q": "El día del incendio ___ justo un año que habíamos abierto la tienda.",
+          "answers": [
+            "hacía"
+          ],
+          "ex": "El aniversario coincide con un hecho pasado."
+        },
+        {
+          "type": "fill",
+          "q": "Ahora vivo aquí desde ___ poco.",
+          "answers": [
+            "hace"
+          ],
+          "ex": "Desde hace poco relaciona la situación actual con su inicio."
+        },
+        {
+          "type": "fill",
+          "q": "Cuando nos conocimos, vivía allí desde ___ poco.",
+          "answers": [
+            "hacía"
+          ],
+          "ex": "El encuentro fija la referencia pasada."
+        },
+        {
+          "type": "choice",
+          "q": "Cuando llegó el permiso, ya habíamos alquilado el local. Abrimos al mes siguiente.",
+          "options": [
+            "Permiso → alquiler → apertura",
+            "Alquiler → permiso → apertura",
+            "Apertura → alquiler → permiso"
+          ],
+          "answer": 1,
+          "ex": "El alquiler es anterior al permiso y la apertura es posterior."
+        },
+        {
+          "type": "choice",
+          "q": "En julio expusimos las fotos. En mayo las habíamos seleccionado y en junio las enmarcamos.",
+          "options": [
+            "Selección → enmarcado → exposición",
+            "Enmarcado → selección → exposición",
+            "Exposición → selección → enmarcado"
+          ],
+          "answer": 0,
+          "ex": "Mayo, junio y julio dan el orden real."
+        },
+        {
+          "type": "choice",
+          "q": "Elena volvió a casa una semana antes de mi boda. Dos días después de volver, encontró trabajo.",
+          "options": [
+            "Regreso → boda → empleo",
+            "Empleo → regreso → boda",
+            "Regreso → empleo → boda"
+          ],
+          "answer": 2,
+          "ex": "Consiguió trabajo cinco días antes de la boda."
+        },
+        {
+          "type": "choice",
+          "q": "Dos meses después de la mudanza nació Leo. Firmamos el contrato un mes antes de mudarnos.",
+          "options": [
+            "Nacimiento → contrato → mudanza",
+            "Contrato → mudanza → nacimiento",
+            "Mudanza → contrato → nacimiento"
+          ],
+          "answer": 1,
+          "ex": "Ambas expresiones se refieren a la mudanza."
+        },
+        {
+          "type": "choice",
+          "q": "Al graduarme ya tenía una oferta. La acepté al día siguiente de la ceremonia.",
+          "options": [
+            "Oferta → graduación → aceptación",
+            "Graduación → oferta → aceptación",
+            "Oferta → aceptación → graduación"
+          ],
+          "answer": 0,
+          "ex": "Ya tenía señala que la oferta existía antes de la ceremonia."
+        },
+        {
+          "type": "choice",
+          "q": "El jueves recogí la bici. La había encargado el lunes y pagado dos días después del encargo.",
+          "options": [
+            "Encargo → recogida → pago",
+            "Pago → encargo → recogida",
+            "Encargo → pago → recogida"
+          ],
+          "answer": 2,
+          "ex": "Dos días después del lunes es miércoles."
+        },
+        {
+          "type": "fill",
+          "q": "En 2019 llevaba cuatro años en el equipo. Entré en ___.",
+          "answers": [
+            "2015"
+          ],
+          "ex": "Se restan cuatro años a 2019."
+        },
+        {
+          "type": "fill",
+          "q": "El festival nació en 2008. Tres años después se trasladó al puerto. El traslado fue en ___.",
+          "answers": [
+            "2011"
+          ],
+          "ex": "El traslado es posterior a la fundación."
+        },
+        {
+          "type": "fill",
+          "q": "En 2022 hacía seis años que no nos veíamos. El último encuentro había sido en ___.",
+          "answers": [
+            "2016"
+          ],
+          "ex": "Los seis años sin vernos se cuentan hacia atrás desde 2022."
+        },
+        {
+          "type": "fill",
+          "q": "El teatro cerró en 2017 y reabrió cinco años después. Dos años tras la reapertura, actué allí. Fue en ___.",
+          "answers": [
+            "2024"
+          ],
+          "ex": "Reabrió en 2022 y la actuación fue dos años más tarde."
+        },
+        {
+          "type": "fill",
+          "q": "Cuando llegué en 2020, Ana llevaba tres años en el barrio. Yo me había marchado dos años antes de que ella llegara. Me fui en ___.",
+          "answers": [
+            "2015"
+          ],
+          "ex": "Ana llegó en 2017. La marcha ocurrió dos años antes."
+        },
+        {
+          "type": "fill",
+          "q": "En 2023 celebramos diez años de la revista. El primer número salió un año después de fundar la asociación. La fundamos en ___.",
+          "answers": [
+            "2012"
+          ],
+          "ex": "El primer número apareció en 2013, un año después de la fundación."
+        },
+        {
+          "type": "choice",
+          "q": "Me acuerdo perfectamente ___",
+          "options": [
+            "que olía a pan.",
+            "de que olía a pan.",
+            "a que olía a pan."
+          ],
+          "answer": 1,
+          "ex": "Acordarse se construye con de."
+        },
+        {
+          "type": "choice",
+          "q": "Recuerdo muy bien ___",
+          "options": [
+            "la voz de mi maestra.",
+            "a la voz de mi maestra.",
+            "que la voz de mi maestra."
+          ],
+          "answer": 0,
+          "ex": "La voz es el complemento directo de recordar."
+        },
+        {
+          "type": "choice",
+          "q": "Sé exactamente cómo eran aquellas cenas. Me encantaría volver a disfrutarlas. ___",
+          "options": [
+            "No me acuerdo de ellas.",
+            "Se me han olvidado.",
+            "Las echo de menos."
+          ],
+          "answer": 2,
+          "ex": "La frase expresa nostalgia y no una dificultad para recordar."
+        },
+        {
+          "type": "choice",
+          "q": "No estoy segura del año. ___",
+          "options": [
+            "Lo sé con toda certeza.",
+            "Si no recuerdo mal, fue en 2011.",
+            "No cabe duda de que fue en 2011."
+          ],
+          "answer": 1,
+          "ex": "Si no recuerdo mal atenúa la seguridad de la afirmación."
+        },
+        {
+          "type": "choice",
+          "q": "¿Te acuerdas ___",
+          "options": [
+            "del nombre de aquella calle?",
+            "el nombre de aquella calle?",
+            "al nombre de aquella calle?"
+          ],
+          "answer": 0,
+          "ex": "De y el forman del."
+        },
+        {
+          "type": "choice",
+          "q": "Tengo la fecha apuntada, pero ahora mismo ___",
+          "options": [
+            "la echo de menos.",
+            "la recuerdo perfectamente.",
+            "no me acuerdo de ella."
+          ],
+          "answer": 2,
+          "ex": "El contraste con tenerla apuntada sugiere un olvido momentáneo."
+        },
+        {
+          "type": "choice",
+          "q": "¿Por qué buscó Inés las cintas?",
+          "options": [
+            "Para venderlas.",
+            "Para preparar una sorpresa familiar.",
+            "Para participar en un concurso."
+          ],
+          "answer": 1,
+          "ex": "Quería regalarle a su padre la voz de su madre por su cumpleaños."
+        },
+        {
+          "type": "choice",
+          "q": "¿En qué año se hizo la primera grabación?",
+          "options": [
+            "1998",
+            "2008",
+            "2018"
+          ],
+          "answer": 0,
+          "ex": "En 2018 habían pasado veinte años desde aquella tarde."
+        },
+        {
+          "type": "choice",
+          "q": "¿Qué había hecho el padre antes de que Inés encontrara la caja?",
+          "options": [
+            "Había digitalizado las cintas.",
+            "Había prestado la caja.",
+            "Había escrito las etiquetas."
+          ],
+          "answer": 2,
+          "ex": "Inés identifica la letra de su padre en los rótulos."
+        },
+        {
+          "type": "choice",
+          "q": "¿Qué significa «di por hecho» en este contexto?",
+          "options": [
+            "Lo comprobé escuchando la cinta.",
+            "Lo supuse sin comprobarlo.",
+            "Me negué a creerlo."
+          ],
+          "answer": 1,
+          "ex": "Inés se basó en la etiqueta y luego tuvo que rectificar."
+        },
+        {
+          "type": "choice",
+          "q": "¿Qué permitió identificar el día de la grabación?",
+          "options": [
+            "Una felicitación que se oye al fondo.",
+            "La fecha de una factura.",
+            "La portada de un periódico."
+          ],
+          "answer": 0,
+          "ex": "La abuela felicita a Inés por sus ocho años."
+        },
+        {
+          "type": "choice",
+          "q": "¿Por qué conservó Inés el ruido de la cocina?",
+          "options": [
+            "No sabía quitarlo.",
+            "Su padre se lo exigió.",
+            "Le devolvía la sensación de estar allí."
+          ],
+          "answer": 2,
+          "ex": "El sonido de los platos evoca las comidas familiares."
+        },
+        {
+          "type": "choice",
+          "q": "¿Qué distingue Inés al final del relato?",
+          "options": [
+            "Dos versiones de la canción.",
+            "Recordar una voz y añorar una costumbre.",
+            "La cocina de su padre y la de su abuela."
+          ],
+          "answer": 1,
+          "ex": "Recuerda la voz con claridad y echa de menos las comidas compartidas."
+        },
+        {
+          "type": "choice",
+          "q": "El museo abrió en 2010. En 2015, ¿cuánto tiempo llevaba abierto?",
+          "options": [
+            "Quince años.",
+            "Cinco años.",
+            "Diez años."
+          ],
+          "answer": 1,
+          "ex": "Contamos desde 2010 hasta 2015."
+        },
+        {
+          "type": "choice",
+          "q": "¿Qué frase expresa una duda sobre la fecha?",
+          "options": [
+            "Si no recuerdo mal, fue en abril.",
+            "Recuerdo perfectamente que fue en abril.",
+            "Estoy convencida de que fue en abril."
+          ],
+          "answer": 0,
+          "ex": "Si no recuerdo mal deja abierta la posibilidad de equivocarse."
+        },
+        {
+          "type": "choice",
+          "q": "Trabajo en esta empresa ___ el verano pasado.",
+          "options": [
+            "hace",
+            "desde hace",
+            "desde"
+          ],
+          "answer": 2,
+          "ex": "El verano pasado identifica el punto inicial."
+        },
+        {
+          "type": "choice",
+          "q": "Cuando me llamaste, ___ media hora que había salido.",
+          "options": [
+            "hacían",
+            "hacía",
+            "hacen"
+          ],
+          "answer": 1,
+          "ex": "La llamada es pasada y hacer es impersonal."
+        },
+        {
+          "type": "choice",
+          "q": "¿Cuál expresa que aún estudio italiano?",
+          "options": [
+            "Estudié italiano dos años y lo dejé.",
+            "Llevo dos años estudiando italiano.",
+            "Acabé el curso hace dos años."
+          ],
+          "answer": 1,
+          "ex": "Llevo + gerundio presenta una actividad en curso."
+        },
+        {
+          "type": "choice",
+          "q": "Llegó en marzo, un mes después de recibir la beca. ¿Cuándo recibió la beca?",
+          "options": [
+            "En febrero.",
+            "En abril.",
+            "En mayo."
+          ],
+          "answer": 0,
+          "ex": "Hay que retroceder un mes desde marzo."
+        },
+        {
+          "type": "choice",
+          "q": "Me gustaría volver a oír las historias de mi tío. ¿Cómo expreso nostalgia?",
+          "options": [
+            "No me acuerdo de sus historias.",
+            "Recuerdo todas sus historias.",
+            "Echo de menos sus historias."
+          ],
+          "answer": 2,
+          "ex": "Echar de menos expresa el deseo de recuperar algo ausente."
+        },
+        {
+          "type": "choice",
+          "q": "Llevo un año ___ a mis primos. La última visita fue el verano pasado.",
+          "options": [
+            "sin viendo",
+            "sin ver",
+            "sin visto"
+          ],
+          "answer": 1,
+          "ex": "Sin exige infinitivo."
+        },
+        {
+          "type": "choice",
+          "q": "¿Te acuerdas de la excursión? —Sí, ___ perfectamente.",
+          "options": [
+            "me acuerdo de ella",
+            "me acuerdo ella",
+            "recuerdo de ella"
+          ],
+          "answer": 0,
+          "ex": "El pronombre ella mantiene la preposición de con acordarse."
+        },
+        {
+          "type": "choice",
+          "q": "Hoy es viernes. El miércoles pasado me dijo que había llegado dos días antes. ¿Cuándo llegó?",
+          "options": [
+            "El viernes de esta semana.",
+            "El martes de esta semana.",
+            "El lunes de esta semana."
+          ],
+          "answer": 2,
+          "ex": "Dos días antes se cuenta desde el miércoles, no desde hoy."
+        }
+      ]
     }
   },
   "vocabulary": []
@@ -2458,7 +3266,7 @@ window.ISP10_UNITS[5] = {
 
 const isp10Unit5Style = "<style>#main[data-unit=\"5\"] .chapter-meta{display:none}\n#main[data-unit=\"5\"]:has(.u51) .page-title{font:600 clamp(32px,4vw,49px)/1.14 \"Segoe UI\",Arial,sans-serif;color:#0a223a}\n#main[data-unit=\"5\"] .u51{font:18px/1.65 \"Segoe UI\",Arial,sans-serif;color:#0a223a;max-width:820px;margin:auto}\n#main .u51 section{padding:24px 0;border-bottom:1px solid #bdcad7}\n#main .u51 h2{font:600 29px/1.2 \"Segoe UI\",Arial,sans-serif;margin:0 0 16px}\n#main .u51 h3,#main .u51 legend{font:bold 19px/1.4 \"Segoe UI\",Arial,sans-serif;margin:18px 0 8px}\n#main .u51 p,#main .u51 label,#main .u51 td{font:inherit;color:inherit;margin:12px 0}\n#main .u51 .def,#main .u51 figure,#main .u51 .parts{background:white;border:1px solid #bdcad7;margin:20px 0;padding:18px}\n#main .u51 .def{background:#edf3f9;border:0;border-left:4px solid #0a223a}\n#main .u51 :is(.def>b,figure>b,.parts strong,summary,.go){display:block;font:bold 16px/1.4 \"Segoe UI\",Arial,sans-serif}\n#main .u51 :is(.foot,small,.phrase span,output,.mark,.note){font:15px/1.5 \"Segoe UI\",Arial,sans-serif;color:#364f65}\n#main .u51 :is(figure>b,.phrase strong,sup,.mark,a){color:#a20d6e}\n#main .u51 .phrase,#main .u51 .parts{display:flex;gap:12px}\n#main .u51 .phrase span{flex:1;text-align:center}\n#main .u51 .phrase strong{display:block;font:normal clamp(21px,3vw,30px) Georgia;border-bottom:1px solid;padding:7px 0}\n#main .u51 .parts>div{flex:1;min-width:0}\n#main .u51 .parts>div+div{border-left:1px solid #bdcad7;padding-left:14px}\n#main .u51 .parts p{font-style:italic}\n#main .u51 table{width:100%;font-size:17px;border-collapse:collapse;table-layout:fixed}\n#main .u51 :is(th,td){display:table-cell;text-align:left;overflow-wrap:anywhere;vertical-align:top;padding:10px;border-bottom:1px solid #bdcad7}\n#main .u51 th{font:bold 16px/1.4 \"Segoe UI\",Arial,sans-serif;background:#edf3f9}\n#main .u51 summary{display:list-item;cursor:pointer;padding:15px 0}\n#main .u51 details{border-top:1px solid #bdcad7}\n#main .u51 .mark{display:block;padding-left:19px}\n#main .u51 fieldset{margin:18px 0;padding:0;border:0;min-width:0}\n#main .u51 legend{padding:0;max-width:100%}\n#main .u51 label{display:block;cursor:pointer;margin:4px 0}\n#main .u51 input{accent-color:#b00f77}\n#main .u51 :is(input[type=text],textarea){width:100%;max-width:100%;font:inherit;border:1px solid #57728a;padding:7px;background:white}\n#main .u51 input[type=text]{max-width:360px}\n#main .u51 output{display:block;margin:6px 0;border-left:3px solid #b00f77;padding-left:10px}\n#main .u51 output:empty{display:none}\n#main .u51 .go{display:inline-block;background:#b00f77;color:white;border:0;padding:10px 15px;cursor:pointer;margin:0 10px 18px 0}\n#main .u51 .save{background:#0a223a}\n@media(max-width:720px){#main .u51 .parts{display:block}#main .u51 .parts>div+div{border:0;border-top:1px solid #bdcad7;padding:12px 0 0;margin-top:12px}#main .u51 :is(td,th){padding:6px;font-size:15px}#main .u51 .phrase span{font-size:13px}#main .u51 figure{padding:11px}}\n@media print{#main .u51 details::details-content{content-visibility:visible}#main .u51 .go{display:none}#main .u51 fieldset{break-inside:avoid}}\n#main .u51 .gridwrap{overflow-x:auto;max-width:100%}\n#main .u51 .gridwrap table{display:table;margin:0;width:100%;min-width:420px}\n#main .u51 .gridwrap tr{display:table-row}\n#main .u51 .gridwrap :is(td,th){display:table-cell}\n#main .u51 .gridwrap thead{display:table-header-group}\n#main .u51 .gridwrap tbody{display:table-row-group}\n#main .u51 p.task{background:#edf3f9;border-left:3px solid #0a223a;padding:12px 16px;margin:6px 0 20px}\n#main .u51 #practica legend{font-weight:normal}\n#main .u51 .gridwrap:focus-visible{outline:2px solid #b00f77;outline-offset:-2px}\n#main .u51 :is(input,textarea,button,summary,th,td,output,legend,label,small){font-family:\"Segoe UI\",Arial,sans-serif}#main .u51 legend del{color:#8e145c} </style>";
 // Secciones 5.1 y 5.2. Las respuestas abiertas se conservan aparte de las puntuaciones.
-for(const id of ['perifrasis-modales','perifrasis-aspectuales','verbos-de-cambio']){
+for(const id of ['perifrasis-modales','perifrasis-aspectuales','verbos-de-cambio','recuerdos-y-expresiones-temporales']){
   const p=window.ISP10_UNITS[5].pages[id];
   p.blocks=isp10Unit5Style+p.blocks;
   p.mount=function({main,state,save,bank,checkAnswer,solution,downloadText,archive,updateProgress}){
@@ -2468,6 +3276,15 @@ for(const id of ['perifrasis-modales','perifrasis-aspectuales','verbos-de-cambio
     const add=(parent,tag,text='',cls='')=>{
       const el=document.createElement(tag);el.className=cls;el.textContent=text;parent.append(el);return el;
     };
+    const coro=root.querySelector('.coro54');
+    if(coro){
+      const buttons=coro.querySelectorAll('button'), panel=coro.querySelector('[aria-live]');
+      const current=panel.innerHTML;
+      buttons.forEach((button,j)=>button.onclick=()=>{
+        buttons.forEach((el,k)=>el.setAttribute('aria-pressed',String(j===k)));
+        panel.innerHTML=j===0?current:'<div class="eje54"><span>Mayo de 2018<br>Ingreso</span><span>Mayo de 2020<br>Actuación</span></div><p>Cuando vino mi hermano, <b>hacía dos años que había entrado</b> en el coro. <b>Llevaba dos años cantando</b> con ellos.</p><p>Cuento desde mi ingreso hasta la actuación.</p>';
+      });
+    }
     const clock=root.querySelector('.reloj');
     if(clock){
       const buttons=clock.querySelectorAll('button');
