@@ -39,6 +39,14 @@ window.ISP10_UNITS[5] = {
       "icon": "▤",
       "index": "5.4",
       "short": "Fechas, duración y puntos de referencia al contar una experiencia"
+    },
+    {
+      "id": "etapas-de-la-vida",
+      "title": "Las etapas de la vida",
+      "type": "Vocabulario",
+      "icon": "▤",
+      "index": "5.5",
+      "short": "Infancia, independencia, vida laboral, jubilación y cambios físicos"
     }
   ],
   "pages": {
@@ -3200,6 +3208,791 @@ window.ISP10_UNITS[5] = {
           "ex": "La película ya estaba en marcha cuando llegué."
         }
       ]
+    },
+    "etapas-de-la-vida": {
+      "blocks": "<style>#main .u55 .gridwrap table{width:100%;min-width:0;table-layout:fixed}#main .u55 .gridwrap th:first-child{width:34%}#main .u55 .gridwrap :is(td,th){overflow-wrap:anywhere;vertical-align:top}#main .u55 .gridwrap button.greek-hint{text-align:left}#main .u55 .def p:last-child{margin-bottom:0}@media(max-width:600px){#main .u55 .gridwrap :is(td,th){padding:9px 5px;font-size:16px;line-height:1.5}#main .u55 .gridwrap th:first-child{width:38%}}</style><div class=\"u51 u55\">\n<section><h2>Tres generaciones en el mismo teatro</h2><p>Lucía, de 16 años, prepara una entrevista para la revista de su instituto. Su abuela Rosa trabajó muchos años en el teatro del barrio. Diego, el padre de Lucía, pasaba allí las tardes con su madre Rosa. Lucía quiere saber qué recuerda cada uno de aquel lugar.</p>\n<figure><b>Del taller al escenario</b><p><strong>Lucía</strong> —Abuela, ¿de pequeña ya querías ser actriz?</p><p><strong>Rosa</strong> —¡Qué va! De niña me encantaba coser. Mi primer trabajo fue en el <button type=\"button\" class=\"greek-hint\" aria-expanded=\"false\" data-greek=\"το εργαστήριο θεατρικών κοστουμιών\">taller de vestuario</button> de este teatro. No pisé el <button type=\"button\" class=\"greek-hint\" aria-expanded=\"false\" data-greek=\"η σκηνή του θεάτρου\">escenario</button> hasta que me jubilé y me apunté a un grupo de teatro.</p><p><strong>Diego</strong> —Y yo pasé media infancia en ese taller. De adolescente empecé a hacer fotos de los ensayos. Aún tengo una de tu abuela con el pelo negro.</p><p><strong>Rosa</strong> —Ahora tengo el pelo blanco y sigo haciendo mis propios trajes. ¿Y tú, Lucía? ¿Cuándo vas a subir al escenario?</p><p><strong>Lucía</strong> —¡Yo prefiero hacer las entrevistas!</p></figure>\n<p>Rosa empezó a actuar después de jubilarse. ¿En qué etapa de su vida empezó Diego a hacer fotos?</p><details><summary>Ver una posible respuesta</summary><p>Diego empezó a hacer fotos <b>en la adolescencia</b>. También puedes decir <b>de adolescente</b> o <b>cuando era adolescente</b>.</p></details></section>\n<section><h2>Cómo hablar de cada etapa</h2><p>Para hablar de una etapa puedes usar su nombre, como <i>la infancia</i>, o una expresión como <i>de niño</i> o <i>de niña</i>.</p>\n<div class=\"gridwrap\" tabindex=\"0\"><table><thead><tr><th>Etapa</th><th>Ejemplo</th></tr></thead><tbody>\n<tr><td>La <button type=\"button\" class=\"greek-hint\" aria-expanded=\"false\" data-greek=\"η παιδική ηλικία\">infancia</button></td><td>Diego pasó parte de su infancia en el teatro. <b>De niño</b> jugaba en el taller.</td></tr>\n<tr><td>La <button type=\"button\" class=\"greek-hint\" aria-expanded=\"false\" data-greek=\"η εφηβεία\">adolescencia</button></td><td><b>De adolescente</b>, Diego hacía fotos. Su hija Lucía es ahora una adolescente.</td></tr>\n<tr><td>La <button type=\"button\" class=\"greek-hint\" aria-expanded=\"false\" data-greek=\"τα νιάτα, η νεότητα\">juventud</button></td><td>Rosa recuerda su primer trabajo. <b>De joven</b> cosía trajes para los actores.</td></tr>\n<tr><td>La <button type=\"button\" class=\"greek-hint\" aria-expanded=\"false\" data-greek=\"η ενήλικη ζωή\">edad adulta</button></td><td>Diego siguió haciendo fotos <b>de adulto</b>. Ahora fotografía a su madre cuando actúa.</td></tr>\n<tr><td>La <button type=\"button\" class=\"greek-hint\" aria-expanded=\"false\" data-greek=\"τα γηρατειά, η τρίτη ηλικία\">vejez</button></td><td>Rosa dice que en la vejez ha descubierto el placer de actuar. Empezó <b>de mayor</b>.</td></tr>\n</tbody></table></div>\n<p>Estas palabras no tienen límites de edad exactos. Para hablar de alguien con respeto, es habitual decir <b>una persona mayor</b>. Llamarla <i>vieja</i> puede sonar despectivo, según el contexto y el tono.</p>\n<div class=\"def\"><b>¿Qué significa «de mayor»?</b><p>Una niña dice «<button type=\"button\" class=\"greek-hint\" aria-expanded=\"false\" data-greek=\"Όταν μεγαλώσω\">De mayor</button> quiero ser actriz». Habla de su futuro como adulta.</p><p>Rosa dice «Empecé a actuar <button type=\"button\" class=\"greek-hint\" aria-expanded=\"false\" data-greek=\"σε μεγαλύτερη ηλικία\">de mayor</button>». Habla de algo que empezó a hacer cuando ya tenía muchos años.</p></div></section>\n<section><h2>Crecer e independizarse</h2><p>Diego tenía dos años cuando su familia se mudó de Cádiz a Sevilla. Ahora cuenta «<b>Nací</b> en Cádiz, pero <b>me crié</b> en Sevilla, en el barrio del teatro».</p>\n<p><b>Crecer</b> y <b><button type=\"button\" class=\"greek-hint\" aria-expanded=\"false\" data-greek=\"μεγαλώνω σε έναν τόπο ή σε ένα οικογενειακό περιβάλλον\">criarse</button></b> pueden expresar una idea parecida. <i>Crecí con mis abuelos</i> y <i>me crié con mis abuelos</i> cuentan con quién pasé mi infancia. Si hablo de las personas que me cuidaron, digo <i>mis abuelos me criaron</i>.</p>\n<p>Al cumplir dieciocho años, Diego pasó a ser <b><button type=\"button\" class=\"greek-hint\" aria-expanded=\"false\" data-greek=\"ενήλικος\">mayor de edad</button></b>. Siguió viviendo con sus padres hasta que encontró trabajo y pudo <b><button type=\"button\" class=\"greek-hint\" aria-expanded=\"false\" data-greek=\"ανεξαρτητοποιούμαι\">independizarse</button></b>.</p>\n<div class=\"def\"><b>Mayor de edad y persona mayor</b><p>Diego ya podía tomar sus propias decisiones como adulto y seguía siendo joven. Cuando decimos que Rosa es <b>una persona mayor</b>, hablamos de su edad avanzada.</p></div>\n<p>Al comparar dos edades usamos <b>mayor que</b>. Por ejemplo, «Mi hermana tiene veinte años y yo, dieciséis. Es cuatro años mayor que yo».</p><p><b>Irse de casa</b> no siempre significa dejar de depender de la familia. «Me fui de casa para estudiar, pero mis padres seguían pagando el alquiler».</p></section>\n<section><h2>La vida laboral y la jubilación</h2><p>Lucía le pide a su abuela que resuma su <b><button type=\"button\" class=\"greek-hint\" aria-expanded=\"false\" data-greek=\"η επαγγελματική πορεία\">trayectoria profesional</button></b>, es decir, los trabajos que ha tenido y cómo ha cambiado su vida laboral.</p>\n<figure><b>Rosa recuerda su trabajo en el teatro</b><p>«<strong>Conseguí mi primer empleo</strong> en el taller de vestuario. Al principio solo arreglaba trajes. Después <strong>me dediqué a diseñar</strong> el vestuario de las obras. Unos años más tarde <strong><button type=\"button\" class=\"greek-hint\" aria-expanded=\"false\" data-greek=\"μου έδωσαν προαγωγή\">me ascendieron</button></strong> y pasé a dirigir el taller. Cuando <strong><button type=\"button\" class=\"greek-hint\" aria-expanded=\"false\" data-greek=\"βγήκα στη σύνταξη\">me jubilé</button></strong>, dejé mi puesto, pero seguí cosiendo en casa».</p></figure>\n<p><b>Me jubilé</b> cuenta qué ocurrió. <b>Estoy jubilada</b> dice cómo es la situación de Rosa ahora. <b>La jubilación</b> es el nombre de ese cambio y también del periodo que empieza entonces.</p>\n<p>Si alguien dice <i>dejé mi trabajo</i>, puede haber cambiado de empresa o haber vuelto a estudiar. Para saber si se jubiló necesitamos más información.</p></section>\n<section><h2>Los cambios físicos</h2><p>Diego enseña a Lucía dos fotos de la familia. En la primera, Lucía tiene doce años. En la segunda, tiene dieciséis. ¿Qué diferencias comentan?</p>\n<figure><b>Al mirar las dos fotos</b><p><strong>Diego</strong> —¡Qué <button type=\"button\" class=\"greek-hint\" aria-expanded=\"false\" data-greek=\"απότομη αύξηση του ύψους\">estirón</button> diste! Antes me llegabas al hombro y ahora eres tan alta como yo.</p><p><strong>Lucía</strong> —Y a ti te han salido unas <button type=\"button\" class=\"greek-hint\" aria-expanded=\"false\" data-greek=\"άσπρες τρίχες\">canas</button> en la barba. La abuela ya tenía el pelo blanco en las dos fotos.</p><p><strong>Diego</strong> —Mira, cuando nos reímos se nos forman las mismas <button type=\"button\" class=\"greek-hint\" aria-expanded=\"false\" data-greek=\"ρυτίδες\">arrugas</button> alrededor de los ojos.</p></figure>\n<p><b>Dar un estirón</b> significa crecer mucho en poco tiempo. Se usa sobre todo en conversaciones. En un texto más formal puedes decir <i>creció mucho en pocos meses</i>.</p>\n<p>Para hablar del cambio decimos <i>a Diego <b>le han salido canas</b></i>. Para describir lo que vemos ahora decimos <i>Diego <b>tiene canas</b></i>. Con una sola cana, el verbo va en singular. Por ejemplo, <i>le ha salido una cana</i>.</p></section>\n<section><h2>Una misma idea en español y en griego</h2><p>En griego, <i lang=\"el\">μεγαλώνω</i> puede servir para contar dónde pasaste la infancia o para hablar de cómo cambia una persona. En español la expresión depende de lo que quieras destacar.</p><p><i lang=\"el\">Μεγάλωσα με τους παππούδες μου.</i> → <b>Me crié con mis abuelos.</b></p><p><i lang=\"el\">Μεγάλωσες πολύ!</i> → <b>¡Cuánto has crecido!</b></p><p><i lang=\"el\">Όταν μεγαλώσω, θέλω να γίνω ηθοποιός.</i> → <b>De mayor quiero ser actriz.</b></p><h3>Dos errores frecuentes</h3><p><del>De mi infancia jugaba aquí.</del> → <b>En mi infancia jugaba aquí.</b> También puedes decir <i>De niña jugaba aquí</i>.</p><p><del>Me ha salido canas.</del> → <b>Me han salido canas.</b> Hablamos de varias canas, por eso decimos <i>han salido</i>.</p></section></div>",
+      "groups": [
+        {
+          "title": "Las etapas de la vida",
+          "instruction": "Lee cada recuerdo y elige la opción que mejor expresa su significado.",
+          "items": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "title": "Palabras que suelen ir juntas",
+          "instruction": "Completa cada frase con una palabra de la lista. Usa cada una una vez.",
+          "items": [
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "intro": "<div class=\"def\">arrugas · edad · empleo · estirón · años · canas</div>"
+        },
+        {
+          "title": "Los significados de «mayor»",
+          "instruction": "Elige qué significa la expresión en cada situación.",
+          "items": [
+            12,
+            13,
+            14,
+            15,
+            16,
+            17
+          ]
+        },
+        {
+          "title": "Nacer, crecer y criarse",
+          "instruction": "Completa con el verbo entre paréntesis en pretérito indefinido. Incluye el pronombre cuando haga falta.",
+          "items": [
+            18,
+            19,
+            20,
+            21,
+            22,
+            23
+          ],
+          "intro": "<figure><b>Ejemplo</b><p>Yo ___ cerca del teatro. (criarse) → Yo <strong>me crié</strong> cerca del teatro.</p></figure>"
+        },
+        {
+          "title": "La trayectoria profesional",
+          "instruction": "Elige la frase que cuenta lo mismo, sin añadir información.",
+          "items": [
+            24,
+            25,
+            26,
+            27,
+            28,
+            29
+          ]
+        },
+        {
+          "title": "Cómo describir un cambio físico",
+          "instruction": "Completa con ha o han. Fíjate en qué ha cambiado en cada frase.",
+          "items": [
+            30,
+            31,
+            32,
+            33,
+            34,
+            35
+          ]
+        },
+        {
+          "title": "Otra manera de decirlo",
+          "instruction": "Reescribe cada frase con la expresión entre paréntesis. Mantén la misma persona y el mismo significado.",
+          "items": [
+            {
+              "q": "Cuando era niña, iba al teatro con mi abuela. (de niña)",
+              "model": "De niña iba al teatro con mi abuela.",
+              "ex": "Con de niña indicas la etapa sin repetir cuando era."
+            },
+            {
+              "q": "Pasé mi infancia en un pueblo de montaña. (criarse)",
+              "model": "Me crié en un pueblo de montaña.",
+              "ex": "Usa me porque hablas de tu propia infancia."
+            },
+            {
+              "q": "De adolescente, mi madre tocaba la guitarra. (adolescencia)",
+              "model": "En la adolescencia, mi madre tocaba la guitarra.",
+              "ex": "También puedes decir «Durante su adolescencia, mi madre tocaba la guitarra»."
+            },
+            {
+              "q": "Mi hijo creció muchísimo en pocos meses. (dar un estirón)",
+              "model": "Mi hijo dio un estirón en pocos meses.",
+              "ex": "Dar un estirón es una forma habitual de hablar de un crecimiento rápido."
+            },
+            {
+              "q": "Mi tía se retiró de la vida laboral y desde entonces tiene más tiempo para leer. (jubilarse)",
+              "model": "Desde que se jubiló, mi tía tiene más tiempo para leer.",
+              "ex": "Se jubiló cuenta el cambio que ocurrió en el pasado."
+            },
+            {
+              "q": "Trabajo diseñando ropa para el teatro. (dedicarse a)",
+              "model": "Me dedico a diseñar ropa para el teatro.",
+              "ex": "Detrás de me dedico a puedes usar un infinitivo."
+            }
+          ],
+          "intro": "<figure><b>Ejemplo</b><p>Cuando sea adulto, quiero viajar. (de mayor)</p><p>→ De mayor quiero viajar.</p></figure>"
+        },
+        {
+          "title": "Revisión de frases",
+          "instruction": "Corrige el error de cada frase y escribe la frase completa. Mantén la idea original.",
+          "items": [
+            {
+              "q": "En niño pasaba las tardes con mi abuelo.",
+              "model": "De niño pasaba las tardes con mi abuelo.",
+              "ex": "También puedes decir «En mi infancia pasaba las tardes con mi abuelo»."
+            },
+            {
+              "q": "Mi hermana y yo nos crecimos en el mismo barrio.",
+              "model": "Mi hermana y yo crecimos en el mismo barrio.",
+              "ex": "Para hablar de la infancia decimos crecimos o nos criamos."
+            },
+            {
+              "q": "Mi prima acaba de cumplir dieciocho años y ya es mayor de la edad.",
+              "model": "Mi prima acaba de cumplir dieciocho años y ya es mayor de edad.",
+              "ex": "La expresión es mayor de edad, sin el artículo la."
+            },
+            {
+              "q": "Mi hermana se dedica diseñar trajes.",
+              "model": "Mi hermana se dedica a diseñar trajes.",
+              "ex": "Usamos dedicarse a + infinitivo."
+            },
+            {
+              "q": "A mi padre le ha salido varias canas.",
+              "model": "A mi padre le han salido varias canas.",
+              "ex": "El verbo va en plural porque hablamos de varias canas."
+            },
+            {
+              "q": "Mi abuela está jubilada desde hace 2015.",
+              "model": "Mi abuela está jubilada desde 2015.",
+              "ex": "Como en la sección 5.4, usamos desde con un año y desde hace con una duración."
+            }
+          ]
+        },
+        {
+          "title": "La voz de la sala · Comprensión lectora",
+          "instruction": "Lee la entrevista que Lucía publica en la revista del instituto. Elige la respuesta que puedas justificar con el texto.",
+          "items": [
+            36,
+            37,
+            38,
+            39,
+            40,
+            41,
+            42
+          ],
+          "intro": "<figure><b>«Mi nieta me oyó antes de que se levantara el telón»</b><p>Lucía escribe para la revista de su instituto. Quiere contar la historia de quienes trabajaron en el teatro del barrio sin salir al escenario. Hoy entrevista a Andrés, antiguo compañero de su abuela Rosa.</p><p><strong>Lucía</strong> —¿Cómo conociste el teatro?</p><p><strong>Andrés</strong> —Mi madre vendía entradas. De niño, al salir de clase, iba a esperarla a la <button type=\"button\" class=\"greek-hint\" aria-expanded=\"false\" data-greek=\"το ταμείο του θεάτρου\">taquilla</button>. Para entretenerme, grababa en casa anuncios de funciones imaginarias. Hace poco encontré esas grabaciones. ¡Casi no reconocí mi voz! Era mucho más <button type=\"button\" class=\"greek-hint\" aria-expanded=\"false\" data-greek=\"ψιλή, οξεία\">aguda</button> antes de que me cambiara la voz en la adolescencia.</p><p><strong>Lucía</strong> —¿Tu primer empleo fue en el teatro?</p><p><strong>Andrés</strong> —No, empecé en una tienda de discos. Unos años después entré en el teatro como técnico de sonido. Una tarde, la compañera que anunciaba el comienzo de la función se quedó <button type=\"button\" class=\"greek-hint\" aria-expanded=\"false\" data-greek=\"βραχνή, σχεδόν χωρίς φωνή\">afónica</button>. Apenas podía hablar. Me pidió que grabara el aviso por ella. Iba a ser solo para esa tarde.</p><p><strong>Lucía</strong> —¿Y cuánto duró «esa tarde»?</p><p><strong>Andrés</strong> —¡Más de treinta años! Me jubilé hace dos años y todavía ponen la misma grabación. El domingo fui al teatro con mi nieta. Estábamos sentados cuando sonó por los <button type=\"button\" class=\"greek-hint\" aria-expanded=\"false\" data-greek=\"τα μεγάφωνα\">altavoces</button> mi aviso de siempre. Mi nieta me miró, sonrió y me dijo al oído «Abuelo, ¿cómo puedes estar aquí y ahí a la vez?».</p></figure>"
+        },
+        {
+          "title": "Del griego al español",
+          "instruction": "Traduce cada mensaje completo. Puedes usar más de una expresión de la sección.",
+          "items": [
+            {
+              "q": "Μεγάλωσα με τους παππούδες μου σε ένα χωριό.",
+              "model": "Me crié con mis abuelos en un pueblo.",
+              "ex": "También vale «Crecí con mis abuelos en un pueblo»."
+            },
+            {
+              "q": "Όταν ήμουν έφηβη, έβγαζα φωτογραφίες στο θέατρο.",
+              "model": "De adolescente hacía fotos en el teatro.",
+              "ex": "También puedes decir «Cuando era adolescente, sacaba fotos en el teatro»."
+            },
+            {
+              "q": "Η κόρη μου έγινε δεκαοχτώ χρονών τον Μάιο.",
+              "model": "Mi hija cumplió dieciocho años en mayo.",
+              "ex": "Para la edad usamos cumplir años. También puedes escribir 18."
+            },
+            {
+              "q": "Ο γιος μου ψήλωσε πολύ μέσα σε λίγους μήνες.",
+              "model": "Mi hijo dio un estirón en pocos meses.",
+              "ex": "También vale «Mi hijo creció mucho en pocos meses»."
+            },
+            {
+              "q": "Μου βγήκαν οι πρώτες άσπρες τρίχες.",
+              "model": "Me salieron las primeras canas.",
+              "ex": "Canas está en plural. También puedes decir «Me han salido las primeras canas»."
+            },
+            {
+              "q": "Η μητέρα μου βγήκε στη σύνταξη πριν από δύο χρόνια.",
+              "model": "Mi madre se jubiló hace dos años.",
+              "ex": "Se jubiló cuenta el cambio. También vale «Hace dos años que mi madre se jubiló»."
+            }
+          ]
+        },
+        {
+          "title": "Historias de vida",
+          "instruction": "Responde como si Lucía te entrevistara para la revista. Escribe una o dos frases por pregunta. Puedes inventar las respuestas.",
+          "items": [
+            {
+              "q": "—¿Dónde te criaste? ¿Qué recuerdas de ese lugar?",
+              "model": "Me crié en una isla. Recuerdo el ruido de los barcos por la mañana.",
+              "ex": "Cuenta dónde pasaste la infancia y añade un recuerdo concreto."
+            },
+            {
+              "q": "—¿Qué querías ser de mayor cuando eras niño o niña?",
+              "model": "De niña quería ser mecánica porque me encantaba arreglar bicicletas.",
+              "ex": "De mayor se refiere al futuro que imaginabas en tu infancia."
+            },
+            {
+              "q": "—¿Qué afición descubriste en la adolescencia?",
+              "model": "De adolescente empecé a tocar la guitarra con mis amigos.",
+              "ex": "Indica la etapa y menciona una actividad."
+            },
+            {
+              "q": "—¿Qué diferencia ves entre una foto tuya de hace años y una de ahora?",
+              "model": "En aquella foto llevaba el pelo corto. Ahora lo llevo largo y me han salido algunas canas.",
+              "ex": "Puedes describir un cambio de peinado o cualquier otra diferencia visible."
+            },
+            {
+              "q": "—¿Qué aprendiste en tu primer empleo o en tus primeros estudios?",
+              "model": "En mi primer empleo aprendí a atender al público.",
+              "ex": "Elige una experiencia y explica qué aprendiste."
+            },
+            {
+              "q": "—¿Conoces a alguien que haya empezado algo nuevo después de jubilarse?",
+              "model": "Sí, mi vecina empezó a estudiar italiano cuando se jubiló.",
+              "ex": "También puedes responder que no y contar qué te gustaría aprender a ti."
+            }
+          ]
+        },
+        {
+          "title": "Autoevaluación",
+          "instruction": "Elige la respuesta que encaje con cada situación.",
+          "items": [
+            43,
+            44,
+            45,
+            46,
+            47,
+            48,
+            49,
+            50,
+            51,
+            52
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "q": "«De niña jugaba a vender entradas para el teatro». ¿De qué etapa habla?",
+          "options": [
+            "La edad adulta.",
+            "La infancia.",
+            "La vejez."
+          ],
+          "answer": 1,
+          "ex": "De niña significa durante la infancia."
+        },
+        {
+          "type": "choice",
+          "q": "«Cuando era adolescente tocaba en un grupo». ¿Qué expresión conserva el sentido?",
+          "options": [
+            "En la adolescencia.",
+            "En la vejez.",
+            "En los primeros meses de vida."
+          ],
+          "answer": 0,
+          "ex": "La adolescencia es la etapa entre la infancia y la edad adulta."
+        },
+        {
+          "type": "choice",
+          "q": "«Recuerdo con cariño mis años de joven». ¿Qué título encaja con este recuerdo?",
+          "options": [
+            "Mi jubilación",
+            "Mis primeros pasos de bebé",
+            "Mi juventud"
+          ],
+          "answer": 2,
+          "ex": "Juventud es el nombre de la etapa que recuerda."
+        },
+        {
+          "type": "choice",
+          "q": "«Aprendí a leer de adulta». ¿Cuándo aprendió a leer?",
+          "options": [
+            "Antes de empezar la escuela infantil.",
+            "En la edad adulta.",
+            "En los primeros años de la infancia."
+          ],
+          "answer": 1,
+          "ex": "De adulta indica que ya era una mujer adulta cuando aprendió."
+        },
+        {
+          "type": "choice",
+          "q": "«A los ochenta años, mi abuelo escribió un libro sobre su vida». ¿Cuándo lo escribió?",
+          "options": [
+            "En la vejez.",
+            "En la infancia.",
+            "En la adolescencia."
+          ],
+          "answer": 0,
+          "ex": "La pregunta se refiere a cuándo escribió el libro, aunque en él cuente toda su vida."
+        },
+        {
+          "type": "choice",
+          "q": "«En el retrato salimos mi abuela, mi padre y yo». ¿Qué reúne la foto?",
+          "options": [
+            "Tres personas de la misma edad.",
+            "Tres hermanos.",
+            "Tres generaciones de una familia."
+          ],
+          "answer": 2,
+          "ex": "La abuela, el padre y quien habla pertenecen a generaciones distintas."
+        },
+        {
+          "type": "fill",
+          "q": "Mi hermana pequeña acaba de cumplir quince ___.",
+          "answers": [
+            "años"
+          ],
+          "ex": "Para decir la edad que alcanzamos usamos cumplir años."
+        },
+        {
+          "type": "fill",
+          "q": "En pocos meses, mi sobrino ha dado un ___ y ya no le sirven los pantalones.",
+          "answers": [
+            "estirón"
+          ],
+          "ex": "Dar un estirón es crecer mucho en poco tiempo."
+        },
+        {
+          "type": "fill",
+          "q": "A mi padre le han salido varias ___ en la barba.",
+          "answers": [
+            "canas"
+          ],
+          "ex": "Las canas son pelos que han perdido su color."
+        },
+        {
+          "type": "fill",
+          "q": "Cuando sonríe, se le forman pequeñas ___ alrededor de los ojos.",
+          "answers": [
+            "arrugas"
+          ],
+          "ex": "Hablamos de las líneas que se forman en la piel."
+        },
+        {
+          "type": "fill",
+          "q": "A los dieciocho años, Diego ya era mayor de ___.",
+          "answers": [
+            "edad"
+          ],
+          "ex": "Mayor de edad significa que ya es adulto ante la ley."
+        },
+        {
+          "type": "fill",
+          "q": "En la entrevista, Rosa contó cómo consiguió su primer ___ en el teatro.",
+          "answers": [
+            "empleo"
+          ],
+          "ex": "Conseguir un empleo significa encontrar trabajo."
+        },
+        {
+          "type": "choice",
+          "q": "Una niña de seis años dice «De mayor quiero vivir cerca del mar».",
+          "options": [
+            "Cuando me jubile.",
+            "Cuando sea adulta.",
+            "Cuando nazca mi hermano."
+          ],
+          "answer": 1,
+          "ex": "La niña imagina su vida de adulta."
+        },
+        {
+          "type": "choice",
+          "q": "«Mi hermano mayor tiene doce años y yo tengo nueve».",
+          "options": [
+            "Tiene más años que yo.",
+            "Ya es adulto.",
+            "Es una persona de edad avanzada."
+          ],
+          "answer": 0,
+          "ex": "Mayor compara aquí la edad de los hermanos."
+        },
+        {
+          "type": "choice",
+          "q": "«Para entrar hay que ser mayor de edad».",
+          "options": [
+            "Hay que ser la persona de más edad del grupo.",
+            "Hay que estar jubilado.",
+            "Hay que haber alcanzado la edad legal para ser adulto."
+          ],
+          "answer": 2,
+          "ex": "La expresión completa es mayor de edad."
+        },
+        {
+          "type": "choice",
+          "q": "«Mi vecina es una persona mayor. Acaba de cumplir ochenta años».",
+          "options": [
+            "Es mayor que su hermana.",
+            "Es una persona de edad avanzada.",
+            "Acaba de alcanzar la mayoría de edad."
+          ],
+          "answer": 1,
+          "ex": "Persona mayor indica aquí una edad avanzada."
+        },
+        {
+          "type": "choice",
+          "q": "«Pablo es dos años mayor que yo».",
+          "options": [
+            "Pablo tiene dos años más que yo.",
+            "Pablo mide dos centímetros más que yo.",
+            "Pablo tiene dos años menos que yo."
+          ],
+          "answer": 0,
+          "ex": "La comparación se refiere a la edad."
+        },
+        {
+          "type": "choice",
+          "q": "«Mi abuela aprendió a nadar de mayor, a los setenta años».",
+          "options": [
+            "Cuando era niña.",
+            "Cuando cumplió dieciocho años.",
+            "Cuando ya tenía una edad avanzada."
+          ],
+          "answer": 2,
+          "ex": "A los setenta años aclara qué significa de mayor en esta frase."
+        },
+        {
+          "type": "fill",
+          "q": "Yo ___ en un hospital de Málaga. (nacer)",
+          "answers": [
+            "nací"
+          ],
+          "ex": "La forma de yo lleva tilde en la í."
+        },
+        {
+          "type": "fill",
+          "q": "Mis hermanas y yo ___ con nuestros abuelos en un pueblo. (criarse)",
+          "answers": [
+            "nos criamos"
+          ],
+          "ex": "El pronombre que corresponde a nosotros es nos."
+        },
+        {
+          "type": "fill",
+          "q": "Mi hijo ___ diez centímetros el verano pasado. (crecer)",
+          "answers": [
+            "creció"
+          ],
+          "ex": "Hablamos de un cambio de altura. La forma de él es creció."
+        },
+        {
+          "type": "fill",
+          "q": "Mis tíos ___ a sus tres hijos cerca del mar. (criar)",
+          "answers": [
+            "criaron"
+          ],
+          "ex": "Mis tíos cuidaron y educaron a los niños. Aquí usamos criar a alguien."
+        },
+        {
+          "type": "fill",
+          "q": "¿En qué barrio ___ tú? (criarse)",
+          "answers": [
+            "te criaste"
+          ],
+          "ex": "Con tú usamos te. El verbo cuenta dónde pasaste tu infancia."
+        },
+        {
+          "type": "fill",
+          "q": "Yo ___ al encontrar un trabajo estable. (independizarse)",
+          "answers": [
+            "me independicé"
+          ],
+          "ex": "Con yo usamos me. La z de independizarse cambia a c delante de é."
+        },
+        {
+          "type": "choice",
+          "q": "Mi primer empleo fue en una librería.",
+          "options": [
+            "Compré una librería.",
+            "Mi primer trabajo fue en una librería.",
+            "Dejé mi primer trabajo en una librería."
+          ],
+          "answer": 1,
+          "ex": "Empleo y trabajo tienen aquí el mismo significado."
+        },
+        {
+          "type": "choice",
+          "q": "Hasta el año pasado era ayudante. Después me ascendieron a encargada del taller.",
+          "options": [
+            "Pasé a ocupar un puesto de mayor responsabilidad.",
+            "Dejé el taller para estudiar.",
+            "Me jubilé el año pasado."
+          ],
+          "answer": 0,
+          "ex": "Un ascenso es un cambio a un puesto superior."
+        },
+        {
+          "type": "choice",
+          "q": "Daniel dejó su puesto en el banco para trabajar en una escuela.",
+          "options": [
+            "Daniel se jubiló.",
+            "Daniel nunca había trabajado antes.",
+            "Daniel cambió de trabajo."
+          ],
+          "answer": 2,
+          "ex": "Dejar un puesto puede significar empezar otro trabajo."
+        },
+        {
+          "type": "choice",
+          "q": "Marta se dedica a restaurar muebles.",
+          "options": [
+            "Marta vende muebles nuevos.",
+            "Marta trabaja restaurando muebles.",
+            "Marta acaba de jubilarse."
+          ],
+          "answer": 1,
+          "ex": "Dedicarse a una actividad puede indicar en qué trabaja alguien."
+        },
+        {
+          "type": "choice",
+          "q": "Mi padre se jubiló en junio. Ahora pinta en casa por afición.",
+          "options": [
+            "Está jubilado y pinta porque le gusta.",
+            "Trabaja como pintor en una empresa.",
+            "En junio consiguió su primer empleo."
+          ],
+          "answer": 0,
+          "ex": "Pintar por afición es hacerlo por gusto."
+        },
+        {
+          "type": "choice",
+          "q": "En la entrevista, Elena habló de su primer empleo y de los distintos puestos que ocupó después.",
+          "options": [
+            "Habló de su infancia.",
+            "Solo habló de su sueldo actual.",
+            "Habló de su trayectoria profesional."
+          ],
+          "answer": 2,
+          "ex": "La trayectoria profesional incluye los trabajos que ha tenido a lo largo del tiempo."
+        },
+        {
+          "type": "fill",
+          "q": "A Luis le ___ salido una cana en la barba.",
+          "answers": [
+            "ha"
+          ],
+          "ex": "Una cana está en singular. Decimos le ha salido una cana."
+        },
+        {
+          "type": "fill",
+          "q": "A mí me ___ salido varias canas este año.",
+          "answers": [
+            "han"
+          ],
+          "ex": "Varias canas está en plural, aunque hable de mí."
+        },
+        {
+          "type": "fill",
+          "q": "Mi hermana ___ dado un estirón este verano.",
+          "answers": [
+            "ha"
+          ],
+          "ex": "Quien ha crecido es mi hermana, una sola persona."
+        },
+        {
+          "type": "fill",
+          "q": "A mi hermano se le ___ formado dos arrugas al sonreír.",
+          "answers": [
+            "han"
+          ],
+          "ex": "Hablamos de dos arrugas. Por eso decimos se le han formado."
+        },
+        {
+          "type": "fill",
+          "q": "Los gemelos ___ crecido mucho desde la última foto.",
+          "answers": [
+            "han"
+          ],
+          "ex": "Los gemelos son dos personas. Decimos han crecido."
+        },
+        {
+          "type": "fill",
+          "q": "A mi primo le ___ cambiado la voz este año.",
+          "answers": [
+            "ha"
+          ],
+          "ex": "La voz está en singular. Decimos le ha cambiado la voz."
+        },
+        {
+          "type": "choice",
+          "q": "¿Para qué habla Lucía con Andrés?",
+          "options": [
+            "Para pedirle un empleo.",
+            "Para conocer la historia de alguien que trabajó en el teatro.",
+            "Para aprender a vender entradas."
+          ],
+          "answer": 1,
+          "ex": "Lucía prepara un artículo para la revista del instituto sobre quienes trabajaron fuera del escenario."
+        },
+        {
+          "type": "choice",
+          "q": "¿Qué relación tenía Andrés con el teatro de niño?",
+          "options": [
+            "Esperaba allí a su madre al salir de clase.",
+            "Trabajaba allí los sábados.",
+            "Actuaba con su madre."
+          ],
+          "answer": 0,
+          "ex": "De niño iba a la taquilla después de las clases para esperar a su madre."
+        },
+        {
+          "type": "choice",
+          "q": "¿Por qué le costaba reconocer su voz en las grabaciones antiguas?",
+          "options": [
+            "Porque las cintas estaban estropeadas.",
+            "Porque oía la voz de su hermano.",
+            "Porque su voz había cambiado durante la adolescencia."
+          ],
+          "answer": 2,
+          "ex": "Andrés explica que antes tenía una voz mucho más aguda."
+        },
+        {
+          "type": "choice",
+          "q": "¿Qué ocurrió antes de que Andrés trabajara en el teatro?",
+          "options": [
+            "Dirigió el teatro.",
+            "Trabajó en una tienda de discos.",
+            "Se jubiló su madre y él ocupó su puesto."
+          ],
+          "answer": 1,
+          "ex": "Su primer empleo fue en la tienda. Entró en el teatro unos años después."
+        },
+        {
+          "type": "choice",
+          "q": "¿Por qué grabó el aviso la primera vez?",
+          "options": [
+            "Una compañera se lo pidió porque estaba afónica.",
+            "Era una prueba para ser actor.",
+            "Quería anunciar su jubilación."
+          ],
+          "answer": 0,
+          "ex": "Su compañera apenas podía hablar y necesitaba que alguien la sustituyera."
+        },
+        {
+          "type": "choice",
+          "q": "¿Qué cambió cuando Andrés se jubiló?",
+          "options": [
+            "Desaparecieron todos los avisos.",
+            "El teatro cerró.",
+            "Dejó de trabajar allí, pero siguieron usando su grabación."
+          ],
+          "answer": 2,
+          "ex": "Andrés ya no trabaja en la sala, pero el público sigue oyendo su voz."
+        },
+        {
+          "type": "choice",
+          "q": "¿Por qué sonríe la nieta al final?",
+          "options": [
+            "Porque ve a su abuelo sobre el escenario.",
+            "Porque oye la voz de su abuelo mientras él está sentado a su lado.",
+            "Porque ha conseguido entradas gratis."
+          ],
+          "answer": 1,
+          "ex": "La misma voz se oye por los altavoces y pertenece a la persona que está junto a ella."
+        },
+        {
+          "type": "choice",
+          "q": "«Nací en Madrid. Desde los dos años hasta que cumplí veinte viví en Toledo». ¿Dónde pasé la mayor parte de mi infancia?",
+          "options": [
+            "En Madrid.",
+            "En Toledo.",
+            "En Madrid y Toledo a partes iguales."
+          ],
+          "answer": 1,
+          "ex": "Nacer indica el lugar de nacimiento. La infancia transcurrió sobre todo en Toledo."
+        },
+        {
+          "type": "choice",
+          "q": "Una niña dice «De mayor quiero trabajar en un teatro». ¿Cuándo quiere hacerlo?",
+          "options": [
+            "Cuando sea adulta.",
+            "Cuando se jubile.",
+            "Cuando nazca su hermano."
+          ],
+          "answer": 0,
+          "ex": "La niña imagina su futuro profesional."
+        },
+        {
+          "type": "choice",
+          "q": "«Mi padre tiene sesenta años y su hermana tiene sesenta y cinco». Su hermana es ___",
+          "options": [
+            "menor que él.",
+            "de la misma edad.",
+            "mayor que él."
+          ],
+          "answer": 2,
+          "ex": "Su hermana tiene cinco años más."
+        },
+        {
+          "type": "choice",
+          "q": "A mi prima le ___ dos canas.",
+          "options": [
+            "ha salido",
+            "han salido",
+            "ha salidos"
+          ],
+          "answer": 1,
+          "ex": "Dos canas está en plural. El participio salido no cambia."
+        },
+        {
+          "type": "choice",
+          "q": "«En unos meses crecí tanto que tuve que cambiar toda mi ropa». ¿Cómo lo dirías en una conversación?",
+          "options": [
+            "Di un estirón.",
+            "Me ascendieron.",
+            "Me independicé."
+          ],
+          "answer": 0,
+          "ex": "Dar un estirón significa crecer mucho en poco tiempo."
+        },
+        {
+          "type": "choice",
+          "q": "En su primer empleo, Clara trabajaba de ayudante. Después pasó a dirigir el equipo. ¿Qué ocurrió?",
+          "options": [
+            "Se jubiló.",
+            "Se fue de casa.",
+            "La ascendieron."
+          ],
+          "answer": 2,
+          "ex": "Pasó a un puesto de mayor responsabilidad."
+        },
+        {
+          "type": "choice",
+          "q": "«A los veinte años me fui a estudiar fuera. Mi familia me pagaba el alquiler». ¿Qué sabemos con seguridad?",
+          "options": [
+            "Ya pagaba todos mis gastos.",
+            "Ya no vivía en casa de mi familia.",
+            "Mi familia había dejado de ayudarme con los gastos."
+          ],
+          "answer": 1,
+          "ex": "Sabemos que se fue de casa. Su familia todavía cubría parte de sus gastos."
+        },
+        {
+          "type": "choice",
+          "q": "¿Cuál es la forma correcta de hablar de la profesión de Eva?",
+          "options": [
+            "Se dedica a diseñar ropa.",
+            "Se dedica diseñar ropa.",
+            "Se dedica a diseña ropa."
+          ],
+          "answer": 0,
+          "ex": "Se dedica a va seguido del infinitivo diseñar."
+        },
+        {
+          "type": "choice",
+          "q": "Rosa trabajó en un taller de vestuario. ¿Qué frase cuenta cuándo terminó su vida laboral?",
+          "options": [
+            "Rosa sigue cosiendo en casa.",
+            "Rosa consiguió un empleo en el taller.",
+            "Rosa se jubiló el año pasado."
+          ],
+          "answer": 2,
+          "ex": "Se jubiló cuenta el cambio y el año pasado indica cuándo ocurrió."
+        },
+        {
+          "type": "choice",
+          "q": "Mi tío se jubiló hace tres años y sigue jubilado. ¿Qué frase dice lo mismo?",
+          "options": [
+            "Mi tío empezó a trabajar hace tres años.",
+            "Mi tío está jubilado desde hace tres años.",
+            "Mi tío se jubilará dentro de tres años."
+          ],
+          "answer": 1,
+          "ex": "Desde hace tres años indica cuánto tiempo lleva jubilado."
+        }
+      ]
     }
   },
   "vocabulary": []
@@ -3207,7 +4000,7 @@ window.ISP10_UNITS[5] = {
 
 const isp10Unit5Style = "<style>#main .u51 button.greek-hint{cursor:pointer;font:inherit;white-space:normal;max-width:100%;overflow-wrap:anywhere;text-align:inherit;text-decoration:underline dotted #990d68;text-underline-offset:.18em}#main[data-unit=\"5\"] .chapter-meta{display:none}\n#main[data-unit=\"5\"]:has(.u51) .page-title{font:600 clamp(32px,4vw,49px)/1.14 \"Segoe UI\",Arial,sans-serif;color:#0a223a}\n#main[data-unit=\"5\"] .u51{font:18px/1.65 \"Segoe UI\",Arial,sans-serif;color:#0a223a;max-width:820px;margin:auto}\n#main .u51 section{padding:24px 0;border-bottom:1px solid #bdcad7}\n#main .u51 h2{font:600 29px/1.2 \"Segoe UI\",Arial,sans-serif;margin:0 0 16px}\n#main .u51 h3,#main .u51 legend{font:bold 19px/1.4 \"Segoe UI\",Arial,sans-serif;margin:18px 0 8px}\n#main .u51 p,#main .u51 label,#main .u51 td{font:inherit;color:inherit;margin:12px 0}\n#main .u51 .def,#main .u51 figure,#main .u51 .parts{background:white;border:1px solid #bdcad7;margin:20px 0;padding:18px}\n#main .u51 .def{background:#edf3f9;border:0;border-left:4px solid #0a223a}\n#main .u51 :is(.def>b,figure>b,.parts strong,summary,.go){display:block;font:bold 16px/1.4 \"Segoe UI\",Arial,sans-serif}\n#main .u51 :is(.foot,small,.phrase span,output,.mark,.note){font:15px/1.5 \"Segoe UI\",Arial,sans-serif;color:#364f65}\n#main .u51 :is(figure>b,.phrase strong,sup,.mark,a){color:#a20d6e}\n#main .u51 .phrase,#main .u51 .parts{display:flex;gap:12px}\n#main .u51 .phrase span{flex:1;text-align:center}\n#main .u51 .phrase strong{display:block;font:normal clamp(21px,3vw,30px) Georgia;border-bottom:1px solid;padding:7px 0}\n#main .u51 .parts>div{flex:1;min-width:0}\n#main .u51 .parts>div+div{border-left:1px solid #bdcad7;padding-left:14px}\n#main .u51 .parts p{font-style:italic}\n#main .u51 table{width:100%;font-size:17px;border-collapse:collapse;table-layout:fixed}\n#main .u51 :is(th,td){display:table-cell;text-align:left;overflow-wrap:anywhere;vertical-align:top;padding:10px;border-bottom:1px solid #bdcad7}\n#main .u51 th{font:bold 16px/1.4 \"Segoe UI\",Arial,sans-serif;background:#edf3f9}\n#main .u51 summary{display:list-item;cursor:pointer;padding:15px 0}\n#main .u51 details{border-top:1px solid #bdcad7}\n#main .u51 .mark{display:block;padding-left:19px}\n#main .u51 fieldset{margin:18px 0;padding:0;border:0;min-width:0}\n#main .u51 legend{padding:0;max-width:100%}\n#main .u51 label{display:block;cursor:pointer;margin:4px 0}\n#main .u51 input{accent-color:#b00f77}\n#main .u51 :is(input[type=text],textarea){width:100%;max-width:100%;font:inherit;border:1px solid #57728a;padding:7px;background:white}\n#main .u51 input[type=text]{max-width:360px}\n#main .u51 output{display:block;margin:6px 0;border-left:3px solid #b00f77;padding-left:10px}\n#main .u51 output:empty{display:none}\n#main .u51 .go{display:inline-block;background:#b00f77;color:white;border:0;padding:10px 15px;cursor:pointer;margin:0 10px 18px 0}\n#main .u51 .save{background:#0a223a}\n@media(max-width:720px){#main .u51 .parts{display:block}#main .u51 .parts>div+div{border:0;border-top:1px solid #bdcad7;padding:12px 0 0;margin-top:12px}#main .u51 :is(td,th){padding:6px;font-size:15px}#main .u51 .phrase span{font-size:13px}#main .u51 figure{padding:11px}}\n@media print{#main .u51 details::details-content{content-visibility:visible}#main .u51 .go{display:none}#main .u51 fieldset{break-inside:avoid}}\n#main .u51 .gridwrap{overflow-x:auto;max-width:100%}\n#main .u51 .gridwrap table{display:table;margin:0;width:100%;min-width:420px}\n#main .u51 .gridwrap tr{display:table-row}\n#main .u51 .gridwrap :is(td,th){display:table-cell}\n#main .u51 .gridwrap thead{display:table-header-group}\n#main .u51 .gridwrap tbody{display:table-row-group}\n#main .u51 p.task{background:#edf3f9;border-left:3px solid #0a223a;padding:12px 16px;margin:6px 0 20px}\n#main .u51 #practica legend{font-weight:normal}\n#main .u51 .gridwrap:focus-visible{outline:2px solid #b00f77;outline-offset:-2px}\n#main .u51 :is(input,textarea,button,summary,th,td,output,legend,label,small){font-family:\"Segoe UI\",Arial,sans-serif}#main .u51 legend del{color:#8e145c} </style>";
 // Secciones 5.1 y 5.2. Las respuestas abiertas se conservan aparte de las puntuaciones.
-for(const id of ['perifrasis-modales','perifrasis-aspectuales','verbos-de-cambio','recuerdos-y-expresiones-temporales']){
+for(const id of ['perifrasis-modales','perifrasis-aspectuales','verbos-de-cambio','recuerdos-y-expresiones-temporales','etapas-de-la-vida']){
   const p=window.ISP10_UNITS[5].pages[id];
   p.blocks=isp10Unit5Style+p.blocks;
   p.mount=function({main,state,save,bank,checkAnswer,solution,downloadText,archive,updateProgress}){
