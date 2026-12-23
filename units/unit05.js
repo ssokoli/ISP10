@@ -2461,7 +2461,7 @@ window.ISP10_UNITS[5] = {
       }
     },
     "recuerdos-y-expresiones-temporales": {
-      "blocks": "<style>#main .u54 .fecha54{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}#main .u54 .fecha54 button{background:white;color:#0a223a;padding:7px 12px;border:1px solid #536e84;font:inherit;cursor:pointer}#main .u54 .fecha54 [aria-pressed=true]{background:#0a223a;color:white}#main .u54 .eje54{display:flex;justify-content:space-between;border-top:4px solid #9c0d69;margin-top:24px;gap:10px;font-size:.92em}#main .u54 .eje54 span{position:relative;padding-top:10px}#main .u54 .eje54 span+span{text-align:right}#main .u54 .eje54 span:before{content:\"\";position:absolute;top:-9px;left:0;background:#9c0d69;border-radius:50%;width:14px;height:14px}#main .u54 .eje54 span+span:before{left:auto;right:0}#main .u54 .fecha54 button:focus-visible{outline:3px solid #9c0d69;outline-offset:3px}</style><div class=\"u51 u54\">\n<section><h2>Una foto sin fecha</h2><p>Al vaciar un cajón, Nora encuentra una foto de su primera actuación con el coro. En el reverso hay una frase de su hermano.</p><figure><i>«Ya llevabas dos años cantando con ellos cuando por fin te oí cantar».</i><p>Nora entró en el coro en mayo de 2018. ¿Cuándo fue su hermano a escucharla?</p><details><summary>Comprobar la fecha</summary><p>En mayo de 2020. Los dos años se cuentan hasta el día de la actuación, aunque Nora encuentre la foto mucho después.</p></details></figure><div class=\"def\">Para interpretar una duración, localiza primero el <b>punto de referencia</b> <button type=\"button\" class=\"greek-hint grammar-hint\" aria-label=\"Punto de referencia en griego\" aria-expanded=\"false\" data-greek=\"Σημείο αναφοράς είναι η στιγμή μέχρι την οποία μετράμε το χρονικό διάστημα.\">ΕΛ</button>. Puede ser el momento de hablar o un momento del relato.</div></section>\n<section><h2>El mismo comienzo, dos puntos de referencia</h2><p>Nora sigue en el coro en mayo de 2024. Elige desde qué momento cuenta su historia y observa qué cambia.</p><figure class=\"coro54\"><div class=\"fecha54\"><button type=\"button\" aria-pressed=\"true\">Hoy, mayo de 2024</button><button type=\"button\" aria-pressed=\"false\">Entonces, mayo de 2020</button></div><div aria-live=\"polite\"><div class=\"eje54\"><span>Mayo de 2018<br>Ingreso</span><span>Mayo de 2024<br>Hoy</span></div><p>Entré en el coro <b>hace seis años</b>. <b>Llevo seis años cantando</b> con ellos.</p><p>Cuento desde mi ingreso hasta hoy.</p></div></figure><p>En los dos relatos, el ingreso ocurrió en 2018. Lo que cambia es el momento hasta el que contamos. La frase <i>llevaba dos años cantando</i> por sí sola no dice si Nora siguió después.</p></section>\n<section><h2>Cuándo empezó y cuánto tiempo lleva</h2><div class=\"gridwrap\" tabindex=\"0\"><table><thead><tr><th>Pregunta</th><th>Respuesta de Nora en mayo de 2024</th></tr></thead><tbody><tr><td>¿Cuándo entraste?</td><td>Entré <b>hace seis años</b>. Sitúo un hecho anterior a hoy.</td></tr><tr><td>¿Desde cuándo cantas aquí?</td><td>Canto aquí <b>desde mayo de 2018</b>. Doy la fecha inicial.</td></tr><tr><td>¿Cuánto tiempo hace que cantas aquí?</td><td>Canto aquí <b>desde hace seis años</b>. Doy la duración.</td></tr><tr><td>¿Cuánto tiempo llevas en el coro?</td><td><b>Llevo seis años</b> en el coro. También puedo decir <i>llevo seis años cantando aquí</i>.</td></tr></tbody></table></div><p><b>Hace seis años que canto aquí</b> expresa continuidad. En cambio, <b>hace seis años que entré</b> localiza el ingreso. Fíjate en el verbo que sigue a <i>que</i>.</p><p>Para un periodo cerrado, Nora dice <i>canté en otro coro durante tres años</i>. Para repasar <i>llevar + gerundio</i>, vuelve a la <a href=\"#perifrasis-aspectuales\">sección 5.2</a>.</p></section>\n<section><h2>Antes y después de un recuerdo</h2><p><i>En 2020 cantamos en el teatro. Dos años <b>antes</b> habíamos fundado el coro. Un año <b>después de la actuación</b> grabamos un disco.</i></p><figure><b>2018 → 2020 → 2021</b><p>Fundación → actuación → grabación</p><p>El relato empieza en 2020. Para poner los hechos en orden, busca a qué acontecimiento se refieren <i>antes</i> y <i>después</i>.</p></figure><p><i>Cuando actuamos, <b>hacía dos años que</b> ensayábamos juntos.</i> También se puede decir <i>ensayábamos juntos <b>desde hacía dos años</b></i>. En ambos casos contamos hasta la actuación.</p><p><i>Hacía meses que <b>no</b> veía a mi hermano.</i> Aquí medimos el tiempo transcurrido sin verlo. En presente, <i>llevo meses sin verlo</i>.</p></section>\n<section><h2>Lo que recuerdo y lo que se me escapa</h2><p><i>Recuerdo el olor del teatro, pero no me acuerdo de la primera canción. Si no recuerdo mal, abrimos con una canción popular. Lo que más echo de menos son los ensayos de los viernes.</i></p><ul><li><b>Recordar algo</b> o <b>recordar que…</b> — Recuerdo que se apagaron las luces.</li><li><b>Acordarse de algo</b> o <b>acordarse de que…</b> — Me acuerdo de que alguien tosió.</li><li><b>Echar de menos</b> — Echo de menos a mis compañeros. Me gustaría volver a estar con ellos.</li></ul><p>Para expresar duda, puedes decir <i>no recuerdo si…</i> o <i>no estoy segura de cuándo…</i>. Para corregirte, <i>ahora que lo pienso…</i>.</p></section>\n<section><h2>Contrastes con el griego</h2><p><i lang=\"el\">Μπήκα στη χορωδία πριν από έξι χρόνια.</i> → Entré en el coro <b>hace seis años</b>.</p><p><i lang=\"el\">Τραγουδάω στη χορωδία εδώ και έξι χρόνια.</i> → Canto en el coro <b>desde hace seis años</b>.</p><p><i lang=\"el\">Θυμάμαι την πρώτη συναυλία.</i> → Recuerdo el primer concierto. También puedes decir <i>me acuerdo del primer concierto</i>. Para <i lang=\"el\">Μου λείπουν οι πρόβες</i>, dirías <i>echo de menos los ensayos</i>.</p></section>\n<section><h2>Errores frecuentes</h2><p><del>Desde hace 2018</del> → <b>Desde 2018</b>. Es una fecha.</p><p><del>Hacen dos años que canto</del> → <b>Hace dos años que canto</b>. El verbo impersonal va en singular.</p><p><del>Me acuerdo a la primera canción</del> → <b>Me acuerdo de la primera canción</b>. Acordarse se construye con de.</p><p><del>Llevo un año sin cantando</del> → <b>Llevo un año sin cantar</b>. Después de <i>sin</i> usamos el infinitivo.</p></section></div>",
+      "blocks": "<div class=\"u51 u54\"><section><h2>¿Cuándo empezaste? ¿Cuánto tiempo llevas?</h2><figure><p>Entré en el coro <b>hace seis años</b>. <button type=\"button\" class=\"greek-hint grammar-hint\" aria-label=\"Traducción al griego\" aria-expanded=\"false\" data-greek=\"Μπήκα στη χορωδία πριν από έξι χρόνια.\">ΕΛ</button></p><p><b>Llevo seis años cantando</b> en el coro. <button type=\"button\" class=\"greek-hint grammar-hint\" aria-label=\"Traducción al griego\" aria-expanded=\"false\" data-greek=\"Τραγουδάω στη χορωδία εδώ και έξι χρόνια.\">ΕΛ</button></p></figure><p>La primera frase dice cuándo empecé. La segunda añade que sigo cantando.</p></section>\n<section><h2>Desde y desde hace</h2><p>Canto en el coro <b>desde septiembre</b>. <button type=\"button\" class=\"greek-hint grammar-hint\" aria-label=\"Traducción al griego\" aria-expanded=\"false\" data-greek=\"Τραγουδάω στη χορωδία από τον Σεπτέμβριο.\">ΕΛ</button></p><p>Canto en el coro <b>desde hace seis años</b>. <button type=\"button\" class=\"greek-hint grammar-hint\" aria-label=\"Traducción al griego\" aria-expanded=\"false\" data-greek=\"Τραγουδάω στη χορωδία εδώ και έξι χρόνια.\">ΕΛ</button></p><div class=\"def\"><b>Desde</b> indica el comienzo. <b>Desde hace</b> indica cuánto tiempo ha pasado.</div><p>También puedes decir <b>hace seis años que canto</b> en el coro. <button type=\"button\" class=\"greek-hint grammar-hint\" aria-label=\"Traducción al griego\" aria-expanded=\"false\" data-greek=\"Εδώ και έξι χρόνια τραγουδάω στη χορωδία.\">ΕΛ</button></p></section>\n<section><h2>Hace y hacía</h2><p><b>Hace dos años que no veo</b> a Ana. <button type=\"button\" class=\"greek-hint grammar-hint\" aria-label=\"Traducción al griego\" aria-expanded=\"false\" data-greek=\"Έχω δύο χρόνια να δω την Άννα.\">ΕΛ</button></p><p>Cuando me llamó, <b>hacía dos años que no la veía</b>. <button type=\"button\" class=\"greek-hint grammar-hint\" aria-label=\"Traducción al griego\" aria-expanded=\"false\" data-greek=\"Όταν μου τηλεφώνησε, είχα δύο χρόνια να τη δω.\">ΕΛ</button></p><p>Usamos <b>hace</b> si hablamos de ahora y <b>hacía</b> si nos situamos en el pasado.</p><p>Cuando conocí a Ana, <b>llevaba poco tiempo viviendo</b> en Madrid. <button type=\"button\" class=\"greek-hint grammar-hint\" aria-label=\"Traducción al griego\" aria-expanded=\"false\" data-greek=\"Όταν γνώρισα την Άννα, ζούσα στη Μαδρίτη λίγο καιρό.\">ΕΛ</button></p><p>Vivía en Madrid <b>desde hacía poco</b>. <button type=\"button\" class=\"greek-hint grammar-hint\" aria-label=\"Traducción al griego\" aria-expanded=\"false\" data-greek=\"Ζούσα στη Μαδρίτη λίγο καιρό.\">ΕΛ</button></p><p>Para repasar <i>llevar + gerundio</i>, vuelve a la <a href=\"#perifrasis-aspectuales\">sección 5.2</a>.</p></section>\n<section><h2>Antes y después</h2><p>Conocí a Ana en un concierto. <b>Una semana antes</b> me había mudado a Madrid. <b>Al día siguiente del concierto</b> fuimos a tomar un café. <button type=\"button\" class=\"greek-hint grammar-hint\" aria-label=\"Traducción al griego\" aria-expanded=\"false\" data-greek=\"Γνώρισα την Άννα σε μια συναυλία. Μια εβδομάδα νωρίτερα είχα μετακομίσει στη Μαδρίτη. Την επόμενη μέρα πήγαμε για καφέ.\">ΕΛ</button></p><p>Primero me mudé, luego conocí a Ana y después fuimos a tomar un café.</p></section>\n<section><h2>Recordar, acordarse de y echar de menos</h2><p><b>Recuerdo</b> el primer concierto. <button type=\"button\" class=\"greek-hint grammar-hint\" aria-label=\"Traducción al griego\" aria-expanded=\"false\" data-greek=\"Θυμάμαι την πρώτη συναυλία.\">ΕΛ</button></p><p><b>Me acuerdo del</b> primer concierto. <button type=\"button\" class=\"greek-hint grammar-hint\" aria-label=\"Traducción al griego\" aria-expanded=\"false\" data-greek=\"Θυμάμαι την πρώτη συναυλία.\">ΕΛ</button></p><p><b>Echo de menos</b> los ensayos. <button type=\"button\" class=\"greek-hint grammar-hint\" aria-label=\"Traducción al griego\" aria-expanded=\"false\" data-greek=\"Μου λείπουν οι πρόβες.\">ΕΛ</button></p><p>Las dos primeras frases expresan el mismo recuerdo. En la tercera, me gustaría volver a ensayar con el grupo.</p><p><b>Si no recuerdo mal</b>, era viernes. <button type=\"button\" class=\"greek-hint grammar-hint\" aria-label=\"Traducción al griego\" aria-expanded=\"false\" data-greek=\"Αν θυμάμαι καλά, ήταν Παρασκευή.\">ΕΛ</button></p><p><b>No me acuerdo de</b> qué canción cantamos. <button type=\"button\" class=\"greek-hint grammar-hint\" aria-label=\"Traducción al griego\" aria-expanded=\"false\" data-greek=\"Δεν θυμάμαι ποιο τραγούδι τραγουδήσαμε.\">ΕΛ</button></p></section>\n<section><h2>Errores frecuentes</h2><p><del>Desde hace 2018</del> → <b>Desde 2018</b>. Es una fecha.</p><p><del>Hacen dos años que canto</del> → <b>Hace dos años que canto</b>. El verbo impersonal va en singular.</p><p><del>Me acuerdo a la primera canción</del> → <b>Me acuerdo de la primera canción</b>. Acordarse se construye con de.</p><p><del>Llevo un año sin cantando</del> → <b>Llevo un año sin cantar</b>. Después de <i>sin</i> usamos el infinitivo.</p></section></div>",
       "groups": [
         {
           "title": "El punto de referencia",
@@ -2503,7 +2503,7 @@ window.ISP10_UNITS[5] = {
         },
         {
           "title": "El orden de los hechos",
-          "instruction": "Elige la secuencia cronológica, del hecho más antiguo al más reciente. Fíjate en el punto de referencia de cada expresión.",
+          "instruction": "Elige el orden en que ocurrieron los hechos.",
           "items": [
             20,
             21,
@@ -2514,50 +2514,38 @@ window.ISP10_UNITS[5] = {
           ]
         },
         {
-          "title": "Reconstrucción de fechas",
-          "instruction": "Escribe solo el año en cifras. Todos los acontecimientos de cada frase ocurren en el mismo mes del año.",
-          "items": [
-            26,
-            27,
-            28,
-            29,
-            30,
-            31
-          ]
-        },
-        {
-          "title": "Un recuerdo contado años después",
-          "instruction": "Cuenta cada situación desde la fecha entre paréntesis. Usa hacía o llevaba y conserva la duración indicada.",
+          "title": "Una frase, dos maneras de decirlo",
+          "instruction": "Expresa la misma idea con las palabras entre paréntesis. Compara después tu frase con el modelo.",
           "items": [
             {
-              "q": "Empecé a tocar el violín en mayo de 2010 y seguí sin interrupción. (mayo de 2015)",
-              "model": "En mayo de 2015 llevaba cinco años tocando el violín.",
-              "ex": "La actividad estaba en curso en 2015."
+              "q": "Canto aquí desde hace un año. (llevar)",
+              "model": "Llevo un año cantando aquí.",
+              "ex": "La actividad continúa."
             },
             {
-              "q": "Abrimos la librería en abril de 2000. (abril de 2012)",
-              "model": "En abril de 2012 hacía doce años que habíamos abierto la librería.",
-              "ex": "La apertura es un hecho anterior al momento del relato."
+              "q": "Llevo meses sin ver a Luis. (hace)",
+              "model": "Hace meses que no veo a Luis.",
+              "ex": "Se mantiene la negación."
             },
             {
-              "q": "Vi a Eva por última vez en marzo de 2017. (marzo de 2020)",
-              "model": "En marzo de 2020 llevaba tres años sin ver a Eva.",
-              "ex": "También vale «hacía tres años que no veía a Eva»."
+              "q": "Recuerdo el viaje. (acordarse)",
+              "model": "Me acuerdo del viaje.",
+              "ex": "De y el forman del."
             },
             {
-              "q": "Nos conocimos en enero de 2005 y seguimos siendo amigos. (enero de 2015)",
-              "model": "En enero de 2015 hacía diez años que nos conocíamos.",
-              "ex": "Conocerse puede expresar una relación que continúa."
+              "q": "Cuando llegué, Ana llevaba una hora esperando. (hacía)",
+              "model": "Cuando llegué, hacía una hora que Ana esperaba.",
+              "ex": "Hacía sitúa la espera en el pasado."
             },
             {
-              "q": "El tren salió a las ocho. Llegué a la estación a las ocho y cuarto. (mi llegada)",
-              "model": "Cuando llegué, hacía un cuarto de hora que había salido el tren.",
-              "ex": "También puedes decir «quince minutos»."
+              "q": "Empecé a estudiar griego hace poco y sigo estudiándolo. (desde hace)",
+              "model": "Estudio griego desde hace poco.",
+              "ex": "Desde hace poco indica que la actividad continúa."
             },
             {
-              "q": "Dejé de fumar en junio de 2018 y no volví a fumar. (junio de 2019)",
-              "model": "En junio de 2019 llevaba un año sin fumar.",
-              "ex": "Sin + infinitivo expresa la ausencia de la actividad."
+              "q": "Me acuerdo de que llovía. (recordar)",
+              "model": "Recuerdo que llovía.",
+              "ex": "Recordar no necesita de en esta frase."
             }
           ]
         },
@@ -2565,12 +2553,12 @@ window.ISP10_UNITS[5] = {
           "title": "Memoria y nostalgia",
           "instruction": "Elige la continuación que encaje con el sentido y la construcción de la frase.",
           "items": [
-            32,
-            33,
-            34,
-            35,
-            36,
-            37
+            26,
+            27,
+            28,
+            29,
+            30,
+            31
           ]
         },
         {
@@ -2613,13 +2601,13 @@ window.ISP10_UNITS[5] = {
           "title": "Las cintas de mi abuela · Comprensión lectora",
           "instruction": "Lee el testimonio de Inés. Elige la respuesta que puedas justificar con el texto.",
           "items": [
-            38,
-            39,
-            40,
-            41,
-            42,
-            43,
-            44
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38
           ],
           "intro": "<figure><b>La etiqueta equivocada</b><p>En 2018, unas semanas antes del cumpleaños de mi padre, decidí darle una sorpresa. Quería que volviera a oír la voz de su madre. Hacía veinte años que mi abuela y yo habíamos grabado nuestra primera cinta, pero no me acordaba de dónde la habíamos guardado.</p><p>Encontré una caja en el altillo. Reconocí la letra de mi padre en las etiquetas. En una ponía «Navidad» y di por hecho que la habíamos grabado en diciembre. Sin embargo, al final de la primera canción se oye a mi abuela decir al fondo «¡Felices ocho años, Inés!». Cumplo años el 12 de agosto. Era la cinta de aquella primera tarde.</p><p>Al pasarla al ordenador, estuve a punto de borrar el ruido de los platos. Lo dejé. En cuanto lo oí, volví a estar en la cocina, con los codos sobre el mantel de cuadros. La voz de mi abuela la recuerdo perfectamente. Lo que echo de menos es que nos sentáramos todos juntos a comer los domingos.</p></figure>"
         },
@@ -2699,16 +2687,16 @@ window.ISP10_UNITS[5] = {
           "title": "Autoevaluación",
           "instruction": "Elige una respuesta por pregunta. Antes de corregir, comprueba desde qué momento se cuenta el tiempo.",
           "items": [
+            39,
+            40,
+            41,
+            42,
+            43,
+            44,
             45,
             46,
             47,
-            48,
-            49,
-            50,
-            51,
-            52,
-            53,
-            54
+            48
           ]
         }
       ],
@@ -2915,14 +2903,14 @@ window.ISP10_UNITS[5] = {
         },
         {
           "type": "choice",
-          "q": "Elena volvió a casa una semana antes de mi boda. Dos días después de volver, encontró trabajo.",
+          "q": "Elena volvió a casa antes de mi boda. En la boda conoció a quien más tarde le ofreció trabajo.",
           "options": [
-            "Regreso → boda → empleo",
+            "Regreso → empleo → boda",
             "Empleo → regreso → boda",
-            "Regreso → empleo → boda"
+            "Regreso → boda → empleo"
           ],
           "answer": 2,
-          "ex": "Consiguió trabajo cinco días antes de la boda."
+          "ex": "Primero volvió, después asistió a la boda y más tarde recibió la oferta."
         },
         {
           "type": "choice",
@@ -2948,62 +2936,14 @@ window.ISP10_UNITS[5] = {
         },
         {
           "type": "choice",
-          "q": "El jueves recogí la bici. La había encargado el lunes y pagado dos días después del encargo.",
+          "q": "Encargué la bici por internet. La pagué antes de ir a recogerla, justo después de hacer el pedido.",
           "options": [
             "Encargo → recogida → pago",
             "Pago → encargo → recogida",
             "Encargo → pago → recogida"
           ],
           "answer": 2,
-          "ex": "Dos días después del lunes es miércoles."
-        },
-        {
-          "type": "fill",
-          "q": "En 2019 llevaba cuatro años en el equipo. Entré en ___.",
-          "answers": [
-            "2015"
-          ],
-          "ex": "Se restan cuatro años a 2019."
-        },
-        {
-          "type": "fill",
-          "q": "El festival nació en 2008. Tres años después se trasladó al puerto. El traslado fue en ___.",
-          "answers": [
-            "2011"
-          ],
-          "ex": "El traslado es posterior a la fundación."
-        },
-        {
-          "type": "fill",
-          "q": "En 2022 hacía seis años que no nos veíamos. El último encuentro había sido en ___.",
-          "answers": [
-            "2016"
-          ],
-          "ex": "Los seis años sin vernos se cuentan hacia atrás desde 2022."
-        },
-        {
-          "type": "fill",
-          "q": "El teatro cerró en 2017 y reabrió cinco años después. Dos años tras la reapertura, actué allí. Fue en ___.",
-          "answers": [
-            "2024"
-          ],
-          "ex": "Reabrió en 2022 y la actuación fue dos años más tarde."
-        },
-        {
-          "type": "fill",
-          "q": "Cuando llegué en 2020, Ana llevaba tres años en el barrio. Yo me había marchado dos años antes de que ella llegara. Me fui en ___.",
-          "answers": [
-            "2015"
-          ],
-          "ex": "Ana llegó en 2017. La marcha ocurrió dos años antes."
-        },
-        {
-          "type": "fill",
-          "q": "En 2023 celebramos diez años de la revista. El primer número salió un año después de fundar la asociación. La fundamos en ___.",
-          "answers": [
-            "2012"
-          ],
-          "ex": "El primer número apareció en 2013, un año después de la fundación."
+          "ex": "El pago fue posterior al pedido y anterior a la recogida."
         },
         {
           "type": "choice",
@@ -3084,14 +3024,14 @@ window.ISP10_UNITS[5] = {
         },
         {
           "type": "choice",
-          "q": "¿En qué año se hizo la primera grabación?",
+          "q": "¿Cuánto tiempo había pasado desde la primera grabación cuando Inés buscó la cinta?",
           "options": [
-            "1998",
-            "2008",
-            "2018"
+            "Veinte años.",
+            "Ocho años.",
+            "Unas semanas."
           ],
           "answer": 0,
-          "ex": "En 2018 habían pasado veinte años desde aquella tarde."
+          "ex": "Inés dice que hacía veinte años que habían grabado la primera cinta."
         },
         {
           "type": "choice",
@@ -3150,14 +3090,14 @@ window.ISP10_UNITS[5] = {
         },
         {
           "type": "choice",
-          "q": "El museo abrió en 2010. En 2015, ¿cuánto tiempo llevaba abierto?",
+          "q": "¿Qué frase indica cuándo empezó la actividad?",
           "options": [
-            "Quince años.",
-            "Cinco años.",
-            "Diez años."
+            "Trabajo aquí desde hace años.",
+            "Trabajo aquí desde enero.",
+            "Llevo años trabajando aquí."
           ],
           "answer": 1,
-          "ex": "Contamos desde 2010 hasta 2015."
+          "ex": "Enero indica el comienzo. Las otras respuestas dan una duración aproximada."
         },
         {
           "type": "choice",
@@ -3249,14 +3189,14 @@ window.ISP10_UNITS[5] = {
         },
         {
           "type": "choice",
-          "q": "Hoy es viernes. El miércoles pasado me dijo que había llegado dos días antes. ¿Cuándo llegó?",
+          "q": "Cuando llegué, la película ya había empezado. ¿Qué ocurrió primero?",
           "options": [
-            "El viernes de esta semana.",
-            "El martes de esta semana.",
-            "El lunes de esta semana."
+            "Llegué al cine.",
+            "Ocurrieron a la vez.",
+            "Empezó la película."
           ],
           "answer": 2,
-          "ex": "Dos días antes se cuenta desde el miércoles, no desde hoy."
+          "ex": "Ya había empezado indica una acción anterior a mi llegada."
         }
       ]
     }
@@ -3276,15 +3216,6 @@ for(const id of ['perifrasis-modales','perifrasis-aspectuales','verbos-de-cambio
     const add=(parent,tag,text='',cls='')=>{
       const el=document.createElement(tag);el.className=cls;el.textContent=text;parent.append(el);return el;
     };
-    const coro=root.querySelector('.coro54');
-    if(coro){
-      const buttons=coro.querySelectorAll('button'), panel=coro.querySelector('[aria-live]');
-      const current=panel.innerHTML;
-      buttons.forEach((button,j)=>button.onclick=()=>{
-        buttons.forEach((el,k)=>el.setAttribute('aria-pressed',String(j===k)));
-        panel.innerHTML=j===0?current:'<div class="eje54"><span>Mayo de 2018<br>Ingreso</span><span>Mayo de 2020<br>Actuación</span></div><p>Cuando vino mi hermano, <b>hacía dos años que había entrado</b> en el coro. <b>Llevaba dos años cantando</b> con ellos.</p><p>Cuento desde mi ingreso hasta la actuación.</p>';
-      });
-    }
     const clock=root.querySelector('.reloj');
     if(clock){
       const buttons=clock.querySelectorAll('button');
